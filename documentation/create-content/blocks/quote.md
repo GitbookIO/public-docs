@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: >-
   Add a quote block to a page to highlight copy you’re adding from elsewhere, or
   to draw attention to a specific part of your text

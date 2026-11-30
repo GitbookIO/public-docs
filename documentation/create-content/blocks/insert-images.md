@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: >-
   Add an image or a gallery of images to a page, add image variants for dark
   mode, and resize and align images to your needs

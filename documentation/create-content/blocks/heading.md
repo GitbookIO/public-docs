@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: Add heading blocks to a page to organize your content and improve SEO
 ---
 

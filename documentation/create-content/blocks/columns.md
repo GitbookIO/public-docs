@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: Add a column to create different layouts in your documentation.
 ---
 

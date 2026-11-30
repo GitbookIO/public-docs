@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: Embed videos, music and more directly into your page with a URL
 ---
 

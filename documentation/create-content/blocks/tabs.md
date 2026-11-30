@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: >-
   Add tabs so you can display large blocks of related information without
   creating a long, hard-to-navigate page

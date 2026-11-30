@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: Add a paragraph block to insert formatted text, inline images and more
 ---
 

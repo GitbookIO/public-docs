@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: Manage and add files to your site such as PDFs, videos, documents and more
 ---
 

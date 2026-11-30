@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: "Display information more dynamically with a set of cards —\_with or without images"
 ---
 

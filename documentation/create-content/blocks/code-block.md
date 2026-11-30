@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: >-
   Add a code block to a page to include sample code, configurations, code
   snippets and more

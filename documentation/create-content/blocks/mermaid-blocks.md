@@ -1,5 +1,4 @@
 ---
-hidden: true
 description: Add a Mermaid block to create diagrams in GitBook using Mermaid syntax
 ---
 
