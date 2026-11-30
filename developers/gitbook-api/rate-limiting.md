@@ -10,7 +10,7 @@ The GitBook API limits how many requests each API token can make in a given wind
 
 Most API operations share one default limit: **5,000 requests per hour per token**. Read and write requests count the same. GitBook counts requests in a sliding window, so capacity returns gradually as older requests age out of the hour.
 
-GitBook doesn't publish a separate limit for each endpoint, and the OpenAPI specification doesn't list rate limits. Limits can differ by token type and can change as GitBook protects the API, so don't hard-code a number in your client. Read the headers below instead. Every response includes the limit that applied to that request.
+GitBook doesn't publish a table of limits for every endpoint, and the OpenAPI specification doesn't list rate limits. A few operations have their own limits, which are described where they apply. For example, [inviting members through the GitBook MCP server](https://gitbook.com/docs/docs-as-code/gitbook-mcp) is limited to 2 invites per minute. Limits can differ by token type and can change as GitBook protects the API, so don't hard-code a number in your client. Read the headers below instead. Every response includes the limit that applied to that request.
 
 ## Rate limit headers
 
