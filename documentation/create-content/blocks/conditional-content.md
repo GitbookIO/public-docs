@@ -21,13 +21,13 @@ The examples below use a URL parameter linked from the button to control which c
 {% if visitor.claims.unsigned.example_attribute_A %}
 This block is only visible to users **with** attribute A.
 
-<a href="https://gitbook.com/docs/create-content/interactive-blocks/conditional-content?visitor.example_attribute_A=false" class="button primary">View without attribute A</a>
+<a href="https://gitbook.com/docs/create-content/blocks/conditional-content?visitor.example_attribute_A=false" class="button primary">View without attribute A</a>
 {% endif %}
 
 {% if !visitor.claims.unsigned.example_attribute_A %}
 This block is only visible to users **without** attribute A.
 
-<a href="https://gitbook.com/docs/create-content/interactive-blocks/conditional-content?visitor.example_attribute_A=true" class="button primary">View with attribute A</a>
+<a href="https://gitbook.com/docs/create-content/blocks/conditional-content?visitor.example_attribute_A=true" class="button primary">View with attribute A</a>
 {% endif %}
 
 ## Representation in Markdown
@@ -37,11 +37,11 @@ This block is only visible to users **without** attribute A.
 
 {% if visitor.claims.unsigned.example_attribute_A %}
 This block is only visible to users **with** attribute A.
-<a href="https://gitbook.com/docs/create-content/interactive-blocks/conditional-content?visitor.example_attribute_A=false" class="button primary">View without attribute A</a>
+<a href="https://gitbook.com/docs/create-content/blocks/conditional-content?visitor.example_attribute_A=false" class="button primary">View without attribute A</a>
 {% endif %}
 
 {% if !visitor.claims.unsigned.example_attribute_A %}
 This block is only visible to users **without** attribute A.
-<a href="https://gitbook.com/docs/create-content/interactive-blocks/conditional-content?visitor.example_attribute_A=true" class="button primary">View with attribute A</a>
+<a href="https://gitbook.com/docs/create-content/blocks/conditional-content?visitor.example_attribute_A=true" class="button primary">View with attribute A</a>
 {% endif %}
 ```
