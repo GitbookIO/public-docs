@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: >-
   Add a hint to a page to draw your reader’s attention to specific pieces of
   important information.

@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: "Add a step-by-step guide to a page —\_perfect for guides, walkthroughs and technical troubleshooting processes"
 ---
 

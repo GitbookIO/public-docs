@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: >-
   Add an expandable block to a page to keep your pages shorter, hide longer
   content, or create FAQs

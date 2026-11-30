@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: Add a task list to display tasks that can be completed
 ---
 

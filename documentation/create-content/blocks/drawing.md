@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: Create drawings within GitBook and add them to your page
 ---
 

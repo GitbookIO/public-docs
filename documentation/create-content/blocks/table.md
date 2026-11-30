@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: Keep information organized and make documenting data easier with tables
 ---
 

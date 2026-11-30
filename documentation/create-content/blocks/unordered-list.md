@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: Add an unordered list block to create bullet point lists
 ---
 

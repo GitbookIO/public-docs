@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: >-
   Add a mathTeX block to a page when you want to display a mathematical formula
   in your documentation

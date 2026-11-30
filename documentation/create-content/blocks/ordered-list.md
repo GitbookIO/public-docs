@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: Add an ordered or numbered list to a page
 ---
 

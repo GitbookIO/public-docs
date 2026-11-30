@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: Add a page link block to show relations between pages in your section.
 ---
 

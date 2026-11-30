@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: "Add one or more updates to a page —\_perfect for adding a changelog to your site"
 ---
 

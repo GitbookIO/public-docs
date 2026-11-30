@@ -1,4 +1,5 @@
 ---
+hidden: true
 description: Add a prompt block to a page to share reusable AI prompts
 ---
 
