@@ -218,4 +218,4 @@ Your agent or script can do the following:
 
 When you or an AI tool edit a page through the GitBook MCP server, GitBook keeps the page’s existing hyperlinks. Internal links use stable references, so they survive the edit instead of turning into new broken links.
 
-If you edit content through the API, a link to a page that doesn’t exist is left as plain text and doesn’t cause the update to fail, so read the page back and check your links. To avoid overwriting someone else’s edits, include the revision you read as `expectedRevision`. See the [API reference](https://gitbook.com/docs/developers/gitbook-api/api-reference) for how to link to other pages.
+If you add links to other pages when you update change request content through the API, read the page back and check that each link works. See the [API reference](https://gitbook.com/docs/developers/gitbook-api/api-reference) for how to link to other pages.
