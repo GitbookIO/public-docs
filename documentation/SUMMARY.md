@@ -58,15 +58,18 @@
     * [Tags](create-content/content-structure/page/tags.md)
   * [All content](create-content/content-structure/all-content.md)
 * [Version control](create-content/version-control.md)
-* [Document an API](create-content/openapi/README.md)
-  * [Add an OpenAPI specification](create-content/openapi/add-an-openapi-specification.md)
-    * [Integrating with CI/CD](create-content/openapi/guides/support-for-ci-cd-with-api-blocks.md)
-  * [Insert API reference in your docs](create-content/openapi/insert-api-reference-in-your-docs.md)
-    * [OpenAPI layouts](create-content/openapi/guides/openapi-layouts.md)
-    * [Structure your API reference](create-content/openapi/guides/structuring-your-api-reference.md)
-  * [Extensions reference](create-content/openapi/extensions-reference.md)
-    * [Customize your endpoints](create-content/openapi/guides/customize-endpoints.md)
-    * [Configure the “Test it” button](create-content/openapi/guides/configuring-the-test-it-button.md)
+
+## Document an API <a href="#document-an-api" id="document-an-api"></a>
+
+* [Overview](create-content/openapi/README.md)
+* [Add an OpenAPI specification](create-content/openapi/add-an-openapi-specification.md)
+  * [Integrating with CI/CD](create-content/openapi/guides/support-for-ci-cd-with-api-blocks.md)
+* [Insert API reference in your docs](create-content/openapi/insert-api-reference-in-your-docs.md)
+  * [OpenAPI layouts](create-content/openapi/guides/openapi-layouts.md)
+  * [Structure your API reference](create-content/openapi/guides/structuring-your-api-reference.md)
+* [Extensions reference](create-content/openapi/extensions-reference.md)
+  * [Customize your endpoints](create-content/openapi/guides/customize-endpoints.md)
+  * [Configure the “Test it” button](create-content/openapi/guides/configuring-the-test-it-button.md)
 
 ## GitBook Agent
 
