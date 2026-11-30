@@ -26,7 +26,7 @@ Sites using [adaptive content](../../publish/adaptive-content/enabling-adaptive-
 
 ## Time periods and comparisons
 
-Use the time filter in any report to switch between the last 24 hours, 7 days, 30 days, or 3 months. Click **Custom range** to pick your own period in the calendar. Reports include today’s data as it arrives.
+Use the time filter in any report to switch between the last 24 hours, 7 days, 30 days, or 3 months. Click **Custom range** to pick your own period in the calendar. Reports end with the last full day, in UTC, rather than including today’s partial data. When a range covers only part of a week or month, its label shows how many days it includes.
 
 Each figure at the top of a report compares itself to the period before, so you can see what’s moving without setting anything up. To compare a whole report, open the comparison picker next to the time filter and choose **Previous period** or **Same period last year**. With a comparison on, the report changes in three ways:
 

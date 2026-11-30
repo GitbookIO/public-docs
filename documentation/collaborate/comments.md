@@ -17,7 +17,7 @@ If you have the `comment` role, you can comment directly on pages and blocks. Yo
 You can tag teammates by typing the `@` symbol followed by their name.
 
 {% hint style="info" %}
-Guests can comment directly, but they can't see or mention other people in the organization.
+Guests can comment directly. They can see the members of your organization, but not other guests.
 {% endhint %}
 
 ### Comment threads
