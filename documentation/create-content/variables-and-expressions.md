@@ -45,3 +45,7 @@ In expressions, section-scoped variables live under `space.vars` — the GitBook
 ### Update a variable
 
 You can update a variable at any point when within a change request. Updating its value will update the value across any expression blocks referencing it. The changed variable will go live to any published site once the change request is merged.
+
+### Use variables through the API
+
+You can also create, update, and delete variables in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request).

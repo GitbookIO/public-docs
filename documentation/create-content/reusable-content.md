@@ -74,6 +74,10 @@ You can delete reusable content from your section entirely, if you wish. Find th
 
 Deleting reusable content will **delete it from all pages it is used in**. This action cannot be undone.
 
+## With the API
+
+You can also create, update, and delete reusable content in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request).
+
 ## Syncing with GitHub & GitLab
 
 Reusable content is fully supported when syncing to GitHub & GitLab. Your reusable content will be exported to a dedicated `includes` folder, each block as a separate Markdown file.
