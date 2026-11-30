@@ -4,7 +4,7 @@ description: >-
   runner, and proxy requests when your API blocks browser calls
 ---
 
-# Configure Test it
+# Configure the “Test it” button
 
 The **Test it** button and its request window let readers try your API from the docs. Several OpenAPI extensions control what the runner shows and where it sends requests.
 

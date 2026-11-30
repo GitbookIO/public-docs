@@ -8,7 +8,7 @@ You can enhance your OpenAPI specification using extensions—custom fields that
 
 GitBook allows you to adjust how your API looks and works on your published site through a range of different extensions you can add to your OpenAPI spec.
 
-To see these extensions in use, read [Structure your API reference](guides/structuring-your-api-reference.md), [Customize your endpoints](customize-endpoints.md), and [Configure Test it](configure-test-it.md).
+To see these extensions in use, read [Customize your endpoints](guides/customize-endpoints.md) and [Configure the “Test it” button](guides/configuring-the-test-it-button.md), or see [Structure your API reference](guides/structuring-your-api-reference.md) for tag extensions.
 
 <details>
 
@@ -196,7 +196,7 @@ paths:
 ```
 {% endcode %}
 
-Read more in [Configure Test it](configure-test-it.md#fix-cors-errors-with-the-proxy).
+Read more in [Configure the “Test it” button](guides/configuring-the-test-it-button.md#fix-cors-errors-with-the-proxy).
 
 </details>
 

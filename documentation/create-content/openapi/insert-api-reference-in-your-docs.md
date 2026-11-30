@@ -30,7 +30,7 @@ From here, click **OpenAPI Reference**.
 {% step %}
 **Choose your OpenAPI spec**
 
-Choose your previously uploaded OpenAPI spec. Then choose a **Page structure**. To compare the two options, see [Choose a page structure](#choose-a-page-structure).
+Choose your previously uploaded OpenAPI spec. Then choose a **Page structure**:
 
 * **One page per tag**
 * **One page per operation**
@@ -43,44 +43,9 @@ You can also choose to add a models page and a download link. Click **Insert** t
 
 GitBook will automatically generate pages based on your OpenAPI spec and the tags set inside its definition. If you choose **One page per operation**, GitBook groups the generated operation pages by tag.
 
-Head to [Structure your API reference](guides/structuring-your-api-reference.md) to organize pages with tags.
+Head to [OpenAPI layouts](guides/openapi-layouts.md) to compare layouts, or [Structuring your API reference](guides/structuring-your-api-reference.md) to organize pages with tags.
 {% endstep %}
 {% endstepper %}
-
-### Choose a page structure
-
-Choose the structure that matches how people browse your API. In both, GitBook uses your OpenAPI tags to organize the reference.
-
-Both structures start from the same OpenAPI data:
-
-{% code title="openapi.yaml" %}
-```yaml
-paths:
-  /users:
-    get:
-      tags:
-        - users
-      summary: List users
-    post:
-      tags:
-        - users
-      summary: Create user
-```
-{% endcode %}
-
-#### One page per tag
-
-**One page per tag** creates one page for each tag, and each page lists all operations with that tag. With this structure, both operations appear on the same generated page for the `users` tag.
-
-Use it when each tag represents a clear section of your API. It works well when you want overview pages, fewer entries in the navigation, and related endpoints on the same page.
-
-#### One page per operation
-
-**One page per operation** creates one page for each operation, and GitBook groups those pages by tag in the table of contents. With this structure, GitBook creates one page for `GET /users` and one page for `POST /users`, both under the `users` tag group.
-
-Use it when you want direct links to individual endpoints. It works well for large APIs, or when each endpoint needs its own page in the navigation.
-
-To control order, hierarchy, page titles, icons, and descriptions, see [Structure your API reference](guides/structuring-your-api-reference.md).
 
 ### Add an individual OpenAPI block
 

@@ -1,10 +1,10 @@
 ---
-description: Text blocks cover everyday writing: paragraphs, headings, quotes, and callouts.
+description: Text blocks cover everyday writing, including paragraphs, headings, quotes, and callouts.
 ---
 
 # Text blocks
 
-Text blocks cover everyday writing: paragraphs, headings, quotes, and callouts.
+Text blocks cover everyday writing, including paragraphs, headings, quotes, and callouts.
 
 * [Paragraphs](paragraph.md) — Insert formatted text, inline images, and more.
 * [Headings](heading.md) — Organize a page and improve SEO.

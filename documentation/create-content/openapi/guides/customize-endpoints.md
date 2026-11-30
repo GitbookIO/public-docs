@@ -8,7 +8,7 @@ description: >-
 
 GitBook renders your OpenAPI spec as it's written, and reads `x-` extensions in the spec to change how individual endpoints appear. Use them to show your own code samples, explain enum values, flag unstable or deprecated operations, and keep internal operations out of the reference.
 
-For the full list of supported extensions, see the [Extensions reference](extensions-reference.md).
+For the full list of supported extensions, see the [Extensions reference](../extensions-reference.md).
 
 ### Add custom code samples
 
@@ -175,7 +175,7 @@ Add the `x-hideSample: true` attribute to a response object to exclude it from t
 
 GitBook supports OpenAPI 3.1, including webhook endpoints.
 
-The `webhooks` field is part of OpenAPI 3.1, so your specification must declare an OpenAPI 3.1 version. You can define webhooks directly in your OpenAPI file, and GitBook renders them alongside your other API operations. For version support across OpenAPI docs, see [OpenAPI compatibility](./#openapi-compatibility).
+The `webhooks` field is part of OpenAPI 3.1, so your specification must declare an OpenAPI 3.1 version. You can define webhooks directly in your OpenAPI file, and GitBook renders them alongside your other API operations. For version support across OpenAPI docs, see [OpenAPI compatibility](../#openapi-compatibility).
 
 {% code title="openapi.yaml" %}
 ```yaml

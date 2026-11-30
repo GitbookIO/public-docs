@@ -8,7 +8,7 @@ description: >-
 
 GitBook does more than just render your OpenAPI spec. It lets you customize your API reference for better clarity, navigation, and branding.
 
-To choose between **One page per tag** and **One page per operation**, see [Choose a page structure](../insert-api-reference-in-your-docs.md#choose-a-page-structure).
+To choose between **One page per tag** and **One page per operation**, see [OpenAPI layouts](openapi-layouts.md).
 
 This page explains how to control the generated navigation with tags.
 
