@@ -8,7 +8,7 @@ You can enhance your OpenAPI specification using extensions—custom fields that
 
 GitBook allows you to adjust how your API looks and works on your published site through a range of different extensions you can add to your OpenAPI spec.
 
-Head to our [guides section](guides/) to learn more about using OpenAPI extensions to configure your documentation.
+To see these extensions in use, read [Customize your endpoints](guides/customize-endpoints.md) and [Configure the “Test it” button](guides/configuring-the-test-it-button.md), or see [Structure your API reference](guides/structuring-your-api-reference.md) for tag extensions.
 
 <details>
 
@@ -196,7 +196,7 @@ paths:
 ```
 {% endcode %}
 
-Read more in [Using OpenAPI proxy](guides/using-openapi-proxy.md).
+Read more in [Configure the “Test it” button](guides/configuring-the-test-it-button.md#fix-cors-errors-with-the-proxy).
 
 </details>
 
@@ -372,6 +372,70 @@ paths:
       parameters: [...]
       deprecated: true
       x-deprecated-sunset: 2030-12-05
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-hideSample</code></summary>
+
+Exclude a response from the response samples section.
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+tags: [...]
+paths:
+  /example:
+    get:
+      summary: Example summary
+      operationId: examplePath
+      responses:
+        200:
+          x-hideSample: true
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-prefix</code></summary>
+
+Set the prefix shown before the token for an authentication scheme, for example `Token`. It isn't supported for `http` security schemes.
+
+{% code title="openapi.yaml" %}
+```yaml
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: Authorization
+      x-gitbook-prefix: Token
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-token-placeholder</code></summary>
+
+Set the placeholder token value shown for an authentication scheme.
+
+{% code title="openapi.yaml" %}
+```yaml
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: Authorization
+      x-gitbook-token-placeholder: YOUR_CUSTOM_TOKEN
 ```
 {% endcode %}
 
