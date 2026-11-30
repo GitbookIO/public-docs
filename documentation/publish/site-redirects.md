@@ -124,14 +124,14 @@ If your CSV includes duplicate source values, only the first row is processed. T
 
 If any rows fail, an error CSV is available from the bottom-right toast. It includes source, destination, and a short explanation of each error so you can fix those rows, delete the errors column, and re-import.
 
-#### CSV examples
-
 ## About automatic redirects
 
 Whenever pages are moved or renamed, their canonical URL changes with them. To keep your content accessible, GitBook automatically creates an [HTTP 307](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/307) redirect from the old URL to the new one.
 
-Every time a URL is loaded, GitBook resolves it through the following steps:
+When someone opens a URL, GitBook checks it in this order:
 
-1. Site content is resolved to its canonical URL by following any of the automatically created redirects.
-2. If the URL cannot be resolved, the URL is checked against section-level redirects, defined in your repository's `.gitbook.yaml` file.
-3. Finally, the URL is checked against site-level redirects, created via [the process above](site-redirects.md#creating-redirects).
+1. A page that exists at that URL.
+2. Site redirects set up in your site's settings.
+3. Space redirects: the automatic redirects created when pages are moved or renamed, and Git Sync redirects defined in your repository's `.gitbook.yaml` file.
+
+A page that exists at a URL always takes priority, so no redirect can override it. A site redirect takes priority over automatic and Git Sync redirects for the same URL. If a site redirect points back to the same URL, or to content the visitor can't access, GitBook ignores it and moves on to step 3.
