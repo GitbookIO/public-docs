@@ -45,3 +45,9 @@ In expressions, section-scoped variables live under `space.vars` — the GitBook
 ### Update a variable
 
 You can update a variable at any point when within a change request. Updating its value will update the value across any expression blocks referencing it. The changed variable will go live to any published site once the change request is merged.
+
+### Create and edit variables through the API
+
+You can create, update, and delete variables in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request). In a batch of changes, use `insert_variables`, `update_variable`, and `delete_variable`. They apply to section variables, or to a single page's variables when you pass the page.
+
+Deleting a variable keeps the expressions that reference it, so remove them from those pages too. To set a page's variables when you create or update the page, use the `variables` field or the `vars` frontmatter of a Markdown document. Either one replaces all of that page's variables.
