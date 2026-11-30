@@ -26,6 +26,8 @@ The first page in your table of contents is always your section's landing page, 
 
 Or hover between pages in the table of contents and click the **+** icon that appears.
 
+You can also create and edit pages in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request).
+
 <figure><img src="../../../.gitbook/assets/25_12_10_creating_content_content_structure_page@2x.png" alt="A GitBook screenshot showing an empty page listed in the table of contents"><figcaption><p>An empty page in GitBook. You can see it listed in the table of contents on the left-hand side.</p></figcaption></figure>
 
 ### New page option missing

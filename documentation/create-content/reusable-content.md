@@ -76,9 +76,7 @@ Deleting reusable content will **delete it from all pages it is used in**. This 
 
 ## With the API
 
-You can create, update, and delete reusable content in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request). In a batch of changes, use `insert_reusable_contents`, `update_reusable_content`, and `delete_reusable_content`.
-
-Pages in the same batch can include reusable content you create. Updating reusable content keeps its ID, so every page that includes it shows the change. Deleting reusable content leaves its includes unresolved in pages, so remove them from those pages too.
+You can also create, update, and delete reusable content in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request).
 
 ## Syncing with GitHub & GitLab
 
