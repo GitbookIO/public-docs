@@ -14,7 +14,9 @@ When you add a heading to a page, it creates an anchor link. You can then link d
 
 #### Link to an anchor
 
-You can see anchor links in public content, or private content in read-only mode, by hovering over the title and clicking the `#` that appears next to it. This will update the URL in your browser’s top bar, so you can copy it to use elsewhere.
+You can see anchor links in public content, or private content in read-only mode, by hovering over the heading and clicking the `#` link icon that appears to its left. This will update the URL in your browser’s top bar, so you can copy it to use elsewhere.
+
+If the `#` icon doesn't appear on a published page, check that **Show anchor links** is turned on in the page's [layout options](../content-structure/page/#layout).
 
 If you want to link to a particular anchor from a page within your section, you can use a [relative link](../formatting/inline.md#relative-links), which will update if you change the heading to prevent the link from breaking.
 

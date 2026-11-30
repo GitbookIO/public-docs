@@ -107,7 +107,9 @@ Page link titles are optional — if you don't add one, the page uses its standa
 
 Page groups bring related pages together within a section's table of contents. You can add an icon to each page group.
 
-If you’re using Git Sync, add a new line and a level-two heading in `SUMMARY.md`:&#x20;
+Page groups can be collapsed and expanded in the table of contents, in both the GitBook app and your published site. Click the chevron to the right of a page group's title to collapse or expand it.
+
+If you’re using Git Sync, add a new line and a level-two heading in `SUMMARY.md`:
 
 {% code title="" lineNumbers="true" expandable="true" %}
 ```markdown
@@ -186,6 +188,8 @@ Tag a page with one or more tags from **Library** → **Tags**. Turn on **Show t
 
 Set your page's global width from this menu, too. Choosing **Wide** gives blocks such as tables, cards, and code blocks more space on the published page. Use this for eye-catching landing pages.
 
+Use the **Anchor links** section to control whether the published page shows link icons next to headings and other linkable blocks. Turn **Show anchor links** on to show them, or off to hide them. Readers use these icons to copy a link to a specific part of the page — see [Anchor links](../../blocks/heading.md#anchor-links).
+
 #### Visibility
 
 Choose which pages to show or hide in your published documentation, and whether each page appears in your site's search and in search engines.
@@ -238,7 +242,7 @@ keywords:
 <strong>---
 </strong></code></pre>
 
-You can also set keywords through page updates in [GitBook MCP](../../../docs-as-code/gitbook-mcp.md "mention"), so agents can add them for you. GitBook Agent can read the Search report and add keywords based on what it finds.
+You can also set keywords through page updates in [gitbook-mcp.md](../../../docs-as-code/gitbook-mcp.md "mention"), so agents can add them for you. GitBook Agent can read the Search report and add keywords based on what it finds.
 
 #### Metadata (SEO)
 
@@ -262,21 +266,27 @@ GitBook doesn't currently support moving individual pages between sections in th
 
 ### Page covers
 
-Set a page cover for each page of your documentation. When you click the **Page cover** <picture><source srcset="../../../.gitbook/assets/25_01_10_image_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_image_icon_light.svg" alt="The Page cover icon in GitBook"></picture> option, GitBook adds a default cover immediately. The ideal cover image size is 1990 × 480 pixels — covers are locked to this aspect ratio, so the proportions are maintained across screen sizes. From here, you can:
+Set a page cover for each page of your documentation. Hover over the page title and click **Add cover** <picture><source srcset="../../../.gitbook/assets/25_01_10_image_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_image_icon_light.svg" alt="The Page cover icon in GitBook"></picture> above it. GitBook adds a default cover immediately. The ideal cover image size is 1990 × 480 pixels — covers are locked to this aspect ratio, so the proportions are maintained across screen sizes.
+
+To change the cover, hover over it and click **Cover options**. From here, you can:
 
 * **Change the cover image**
-  1. Hover over the page cover and click **Change cover**.
-  2. Choose or upload an image. The ideal size is 1990 × 480 pixels.
+  1. Click **Change image**.
+  2. Choose **Set light mode cover**, **Set dark mode cover**, or **Set cover applied on both**.
+  3. Choose or upload an image. The ideal size is 1990 × 480 pixels.
 * **Reposition the cover image**
-  1. Hover over the page cover and open the **Action menu** <picture><source srcset="../../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture>.
-  2. Click **Reposition**.
-  3. Drag the image into place and click **Save**.
-* **Remove the cover image**
-  1. Hover over the page cover and open the **Action menu** <picture><source srcset="../../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture>.
-  2. Click **Remove**.
-*   **Full width and hero width**
+  1. Click **Reposition**.
+  2. Drag the image into place and click **Save**.
+*   **Choose a placement**
 
-    Change the style of your page cover to span the full width of your screen or just the width of your content.
+    Under **Placement**, choose how the cover sits on the page:
 
-    1. Hover over the page cover and open the **Action menu** <picture><source srcset="../../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture>.
-    2. Click your preferred option.
+    * **Default** — the cover spans the width of your content.
+    * **Full width** — the cover spans the full width of the screen.
+    * **Background** — the cover sits behind the page title and description. Use **Background** → **Text color** to show the title and description in **Black** (the default) or **White**, so they stay readable on your image.
+*   **Add a mask**
+
+    Under **Mask**, choose **Radial** to apply a radial mask to the cover, or **None** (the default) to show the image without one.
+*   **Remove the cover image**
+
+    Click **Remove cover**.
