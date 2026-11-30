@@ -8,6 +8,17 @@ GitBook is a block-based editor, meaning you can add different kinds of blocks t
 
 <figure><img src="../../.gitbook/assets/25_12_10_creating_content_blocks@2x.png" alt="A GitBook screenshot showing the available content blocks"><figcaption><p>GitBook's built-in content blocks.</p></figcaption></figure>
 
+### Block types
+
+Blocks fall into six groups:
+
+* [Text blocks](text-blocks.md): paragraphs, headings, quotes, hints, page links, and icons.
+* [List blocks](list-blocks.md): bulleted, numbered, and task lists.
+* [Media blocks](media-blocks.md): images, files, embedded URLs, drawings, and Mermaid diagrams.
+* [Layout blocks](layout-blocks.md): columns, tables, cards, tabs, expandable sections, and steppers.
+* [Interactive blocks](interactive-blocks.md): buttons, prompts, updates, and conditional content.
+* [Technical blocks](technical-blocks.md): code blocks, math and TeX, expressions, and custom blocks.
+
 ### Inserting a new content block
 
 You can insert a new content block below an existing block using your mouse:

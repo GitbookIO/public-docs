@@ -4,11 +4,11 @@ description: >-
   descriptions
 ---
 
-# Structuring your API reference
+# Structure your API reference
 
 GitBook does more than just render your OpenAPI spec. It lets you customize your API reference for better clarity, navigation, and branding.
 
-To choose between **One page per tag** and **One page per operation**, see [OpenAPI layouts](openapi-layouts.md).
+To choose between **One page per tag** and **One page per operation**, see [Choose a page structure](../insert-api-reference-in-your-docs.md#choose-a-page-structure).
 
 This page explains how to control the generated navigation with tags.
 
@@ -124,32 +124,5 @@ tags:
           {% openapi-schemas spec="petstore" schemas="Pet" grouped="false" %}
               The Pet object
           {% endopenapi-schemas %}
-```
-{% endcode %}
-
-### Document a webhook endpoint
-
-GitBook supports OpenAPI 3.1, including webhook endpoints.
-
-The `webhooks` field is part of OpenAPI 3.1, so your specification must declare an OpenAPI 3.1 version. You can define webhooks directly in your OpenAPI file, and GitBook renders them alongside your other API operations. For version support across OpenAPI docs, see [OpenAPI compatibility](../#openapi-compatibility).
-
-{% code title="openapi.yaml" %}
-```yaml
----
-openapi: 3.1.0 # Webhooks are available starting from OpenAPI 3.1
-
-webhooks:
-  newPet:
-    post:
-      summary: New pet event
-      description: Information about a new pet in the system
-      requestBody:
-        content:
-          application/json:
-            schema:
-              $ref: "#/components/schemas/Pet"
-      responses:
-        "200":
-          description: Return a 200 status to indicate that the data was received successfully
 ```
 {% endcode %}
