@@ -208,25 +208,25 @@ Hiding **Page title** or **Page description** only hides the page header in publ
 
 #### Search keywords
 
-Search keywords are extra terms that help readers find a page in your site's search. Add the words readers type that don't appear in the page's title or text, such as an old product name, a synonym, or an abbreviation.
+Search keywords are extra terms that help readers find a page in your site’s search. Add the words readers type that don’t appear in the page’s title or text, such as an old product name, a synonym, or an abbreviation.
 
 To add keywords to a page:
 
-1. Open **Page options** and go to **Visibility**.
+1. Open **Page options → Visibility**.
 2. In **Search keywords**, add each keyword.
 3. Publish your changes.
 
 Keywords take effect after you publish. You can add up to 20 keywords per page.
 
-Keywords match exactly as you write them, so version numbers (`v2.1`), dotted names (`config.json`), and camelCase names (`getUserById`) work as typed. A keyword raises a page in the results for that search, but it doesn't count as a title match. A page whose title matches the search exactly still ranks first.
+Keywords match exactly as you write them, so version numbers (`v2.1`), dotted names (`config.json`), and camelCase names (`getUserById`) work as typed. A keyword raises a page in the results for that search, but it doesn’t count as a title match. A page whose title matches the search exactly still ranks first.
 
 Published pages also include their keywords in the page metadata.
 
 {% hint style="info" %}
-If a reader reports that searching for a term doesn't find the right page, add that term as a keyword on the page. To find which searches need keywords, use the [Search report](../../../analytics/insights/traffic.md#search) in Insights.
+If a reader reports that searching for a term doesn’t find the right page, add that term as a keyword on the page. To find which searches need keywords, use the [Search report](../../../analytics/insights/traffic.md#search) in Insights.
 {% endhint %}
 
-If you're using Git Sync, keywords are stored in the page front matter:
+If you’re using Git Sync, keywords are stored in the page front matter:
 
 <pre class="language-markdown" data-title="page.md"><code class="lang-markdown">---
 keywords:
