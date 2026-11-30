@@ -61,7 +61,7 @@ Add your expandable body text here. This expandable is collapsed by default.
 There are some limitations on which blocks you can create inside of an expandable block. You can insert the following types of content into expandable blocks:
 
 * Paragraphs
-* Headings (1, 2, and 3)
+* Headings (1, 2, 3, and 4)
 * Unordered, ordered, and task lists
 * Inline images
 * Files
