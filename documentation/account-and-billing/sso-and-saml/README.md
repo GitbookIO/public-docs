@@ -19,7 +19,7 @@ To configure email domains:
 
 Only work email domains are accepted. Personal email domains, such as `gmail.com`, can’t be added.
 
-<figure><img src="/broken/files/24MDcfP7o1mWV965PxTc" alt="The Access management settings showing allowed email domains, the default role for new members, and the option to register a SAML identity provider"><figcaption><p>Set up SSO for your organization.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/25_01_10_sso.svg" alt="The Access management settings showing allowed email domains, the default role for new members, and the option to register a SAML identity provider"><figcaption><p>Set up SSO for your organization.</p></figcaption></figure>
 
 {% hint style="info" %}
 The default role also applies to members who join through your identity provider. You can change a member’s role at any time under **Organization → Members**.

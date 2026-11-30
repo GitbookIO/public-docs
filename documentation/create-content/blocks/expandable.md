@@ -62,5 +62,7 @@ There are some limitations on which blocks you can create inside of an expandabl
 * Headings (1, 2, and 3)
 * Unordered, ordered, and task lists
 * Inline images
+* Files
+* Tabs
 
 To check the full list at any time, start a new line in an expandable block and press `/` to bring up the insert palette.

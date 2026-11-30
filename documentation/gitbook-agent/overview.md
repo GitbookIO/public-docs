@@ -25,7 +25,7 @@ GitBook Agent can:
 * **Summon from a comment:** Add a comment to any block on your page, type `@gitbook`, and tell GitBook Agent what you need.
 * **Review change requests:** Add GitBook Agent as a reviewer on your change request. It can act as a docs linter, flag style guide issues, and suggest or fix errors.
 
-#### Automatic documentation suggestions
+#### Content gaps
 
 {% hint style="warning" %}
 **Content gaps is in beta.**

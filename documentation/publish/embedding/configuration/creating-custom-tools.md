@@ -174,7 +174,7 @@ window.GitBook("configure", {
       },
       confirmation: { icon: "circle-question", label: "Open Support Chat" },
       execute: (input) => {
-        // Close GitBook Assistant
+        // Close AI Assistant
         window.GitBook('close');
      
         // Examples:

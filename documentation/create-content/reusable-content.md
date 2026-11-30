@@ -26,10 +26,6 @@ Sections support both editorial workflows and security. Because GitBook enforces
 
 ### Known limitations
 
-#### Integrations
-
-Blocks provided by integrations are not supported in reusable content. This is because integrations in GitBook are installed per section, and limiting access ensures that third-party integrations only have the permissions you grant. Referencing reusable content across sections would break this security boundary.
-
 #### Search
 
 Currently, reusable content only appears in search results within its parent section. We're actively working to remove this limitation so that reusable content shows up in search results wherever it's referenced.

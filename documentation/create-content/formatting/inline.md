@@ -188,7 +188,7 @@ Send readers to another page or an external URL:<a href="../../ai-for-your-reade
 
 Open search with an optional preset query: <button type="button" class="button primary" data-action="search" data-icon="magnifying-glass">Search...</button>
 
-#### **Add an Ask AI/GitBook Assistant bar**
+#### **Add an AI Assistant bar**
 
 Open AI Assistant with an optional preset prompt: <button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question...</button>
 

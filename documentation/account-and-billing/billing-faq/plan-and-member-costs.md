@@ -6,7 +6,7 @@ description: How GitBook charges for sites and members
 
 ### Do I have to pay to publish a site?
 
-GitBook offers unlimited basic sites for free. If you plan to use custom domains, advanced customizations, or other premium features, you’ll need to upgrade the site to a paid plan.
+GitBook offers unlimited Free sites. If you plan to use custom domains, advanced customizations, or other premium features, you’ll need to upgrade the site to a paid plan.
 
 Your content itself is free — you can create as much as you like, and you’re only charged when it’s published as part of a paid site.
 
