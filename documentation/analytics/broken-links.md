@@ -213,3 +213,18 @@ Your agent or script can do the following:
 * Create the suggested redirect for an inbound broken link. Each finding with a match includes the suggested source and destination in its `brokenLinkAction` field.
 * [Resolve, ignore, or reopen a finding](https://gitbook.com/docs/developers/gitbook-api/api-reference/docs-sites/site-context/apply-an-action-to-a-finding).
 * Ask GitBook Agent to fix an outbound broken link by generating change requests, as **Create change request(s)** does in the app, and [list the change requests](https://gitbook.com/docs/developers/gitbook-api/api-reference/docs-sites/site-context/list-content-fixes-already-proposed-for-a-documentation-issue) already created for a finding.
+
+### Keep links intact when your agent edits content
+
+When you or an AI tool edit a page through the GitBook MCP server, GitBook keeps the page’s existing hyperlinks. Internal links use stable references, so they survive the edit instead of turning into new broken links.
+
+If you edit change request content through the API, write links to other pages in the page’s Markdown using one of these forms:
+
+* The page ID, such as `/pages/<pageId>`, with an optional `#anchor`.
+* The page’s slug path, such as `/pages/<parent-slug>/<slug>`.
+* The page’s Markdown file path, such as `/pages/<slug>.md`.
+* A relative Markdown link, such as `../other.md`.
+
+External URLs are kept as they are. A link to a page that doesn’t exist in the change request is left as plain text and doesn’t cause the update to fail, so read the page back after an update and check that every link still points where you expect.
+
+To avoid overwriting someone else’s edits, include the revision you read in the update as `expectedRevision`. GitBook applies the update only if the change request is still at that revision. If it has changed, GitBook rejects the whole update with an HTTP 409 error and applies none of it. The GitBook MCP server guides AI tools through these checked updates.
