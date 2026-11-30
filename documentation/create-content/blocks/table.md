@@ -30,6 +30,10 @@ Merging works with **Text** and **Number** cells only. GitBook blocks merging fo
 
 Merges use native `colspan` and `rowspan` when you use Git Sync. Merges are positional: the anchor cell and spans follow the table’s current row order and visible-column order.
 
+### Copying and pasting cells
+
+Select a range of cells to copy, cut, or paste them, instead of moving content one cell at a time. You can paste copied cells into any table row. If the cells you paste run past the edge of the table, the table grows to fit them.
+
 Version one doesn't support rectangular merges, such as a `2x2` selection. When you merge cells, select the value to keep. GitBook clears the other values. Unmerging doesn't restore cleared values.
 
 ### Changing a column type
@@ -72,6 +76,14 @@ Hover over the row and click the **Row options** <picture><source srcset="../../
 * **Insert above/below:** Add a new row above or below the currently-selected row.
 * **Add column:** Add a new column on the right of the table.
 * **Delete row:** Permanently remove all the data in the row from your table.
+
+### Searching tables
+
+Large tables on your published site automatically include a search bar, so readers can filter the rows to find what they need.
+
+To turn the search bar on or off for a table, open the **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> to the left of the table, then toggle **Show search** under **Table layout**.
+
+In Markdown, add `data-search="false"` to the `<table>` element to hide the search bar.
 
 ### Images in tables
 

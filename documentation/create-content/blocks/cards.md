@@ -48,6 +48,23 @@ If you want your cards to adapt their layout depending on the screen size, we’
 
 You can select the card size by opening the **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> to the left of your card block. The **Medium** option creates three cards in one horizontal line, while the **Large** option shows two larger cards on each line.
 
+### Showing cards in a carousel
+
+By default, cards wrap onto as many lines as they need. You can also show them in a single row that readers scroll horizontally, like a carousel. This presents grouped content in a more compact view.
+
+To change how cards wrap, open the **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> to the left of your card block, then go to **Cards display** → **Wrap** and choose:
+
+* **Wrap** (default) — cards wrap onto multiple lines.
+* **No wrap** — cards show as a scrolling carousel.
+
+In Markdown, add `data-card-wrap="false"` to the `<table>` element to show the cards as a carousel.
+
+### Searching cards
+
+Large card blocks on your published site automatically include a search bar, so readers can filter the cards to find what they need.
+
+To turn the search bar on or off for a card block, open the **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> to the left of your card block, then toggle **Show search** under **Cards display**.
+
 ### Representation in Markdown
 
 ```markdown
