@@ -28,6 +28,16 @@ Click the `+` below the step numbers or hit `Enter` twice to add another step to
 {% endstep %}
 {% endstepper %}
 
+### Split and merge steppers
+
+To split a stepper into two, go to the body of a step and press `Enter` three times. This creates an empty block between the steps, and the steps after it become a separate stepper.
+
+To merge two steppers, remove the empty block between them.
+
+### Link to a step
+
+Headings inside a step get their own [anchor links](heading.md#anchor-links), so you can link readers straight to a specific step.
+
 ## Representation in Markdown
 
 ```markdown

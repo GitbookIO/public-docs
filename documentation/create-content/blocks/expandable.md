@@ -10,6 +10,8 @@ Expandable blocks are helpful in condensing what could otherwise be a lengthy pa
 
 By default, expandable blocks will be collapsed on your published docs site. If you want an expandable block to be expanded by default, open the block’s **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt=""></picture> and choose **Expanded by default**.
 
+Each expandable block has its own anchor link, so you can link readers directly to a specific expandable section on your page.
+
 ### Example
 
 <details open>
