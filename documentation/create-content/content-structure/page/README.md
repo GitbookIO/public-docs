@@ -125,7 +125,7 @@ If you’re using Git Sync, add a new line and a level-two heading in `SUMMARY.m
 Every top-level link after that heading belongs to the group until the next page-group heading or a `***` separator.
 
 {% hint style="info" %}
-Page groups organize pages within one section. Section groups organize sections in site navigation. They are different objects, even though both are called groups. See [collection.md](../collection.md "mention").
+Page groups organize pages within one section. Section groups organize sections in site navigation. They are different objects, even though both are called groups. See [section-group.md](../section-group.md "mention").
 {% endhint %}
 
 Create a page group by clicking **Add new...** > **Group** at the bottom of your table of contents.
