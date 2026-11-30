@@ -11,7 +11,7 @@ To add an embedded URL, paste the link of the content you want to embed and pres
 {% embed url="https://www.youtube.com/watch?v=D_uLM5i0Z4c" %}
 
 {% hint style="info" %}
-**Note:** You can choose to auto-play and loop YouTube and Vimeo embeds by adding `?autoplay=1&loop=1` to the end of your video’s URL.
+**Note:** You can choose to auto-play and loop YouTube and Vimeo embeds by adding `?autoplay=1&_loop=1` to the end of your video’s URL.
 {% endhint %}
 
 #### Video files
