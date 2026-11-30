@@ -13,7 +13,7 @@
 
 * [Content structure](create-content/content-structure/README.md)
   * [Sections](create-content/content-structure/space.md)
-  * [Groups](create-content/content-structure/collection.md)
+  * [Groups](create-content/content-structure/section-group.md)
   * [Pages](create-content/content-structure/page/README.md)
     * [Tags](create-content/content-structure/page/tags.md)
   * [All content](create-content/content-structure/all-content.md)
