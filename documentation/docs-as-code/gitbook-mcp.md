@@ -31,11 +31,11 @@ tags:
 
 GitBook exposes an MCP server that lets AI tools act on content in your organization.
 
-Tools like Claude Code, Codex, Cursor, and other MCP clients can use it to create and configure sites, open change requests, draft content, edit pages, and restructure docs.
+Tools like Claude Code, Codex, Grok Build (formerly Cursor), and other MCP clients can use it to create and configure sites, open change requests, draft content, edit pages, and restructure docs.
 
 <p align="center">Install our official plugins:</p>
 
-<p align="center"><a href="https://claude.ai/directory/connectors/gitbook-mcp" class="button secondary" data-icon="claude">Install Claude plugin</a> <a href="https://chatgpt.com/apps/gitbook/asdk_app_6a576f075ec4819196c203b7049542be" class="button secondary" data-icon="openai">Install ChatGPT plugin</a> <a href="https://cursor.com/marketplace/gitbook" class="button secondary" data-icon="cursor">Install Cursor plugin</a></p>
+<p align="center"><a href="https://claude.ai/directory/connectors/gitbook-mcp" class="button secondary" data-icon="claude">Install Claude plugin</a> <a href="https://chatgpt.com/apps/gitbook/asdk_app_6a576f075ec4819196c203b7049542be" class="button secondary" data-icon="openai">Install ChatGPT plugin</a> <a href="https://cursor.com/marketplace/gitbook" class="button secondary" data-icon="cursor">Install Grok Build plugin</a></p>
 
 {% hint style="info" %}
 Need a read-only MCP server for a published docs site? GitBook creates one for you automatically — see [MCP servers for published docs](../ai-for-your-readers/mcp-servers-for-published-docs.md) to find out more.
@@ -102,10 +102,10 @@ enabled = true
 ```
 {% endtab %}
 
-{% tab title="Cursor" icon="cursor" %}
-Install the official GitBook plugin for Cursor:
+{% tab title="Grok Build" icon="cursor" %}
+Install the official GitBook plugin for Grok Build:
 
-<a href="https://cursor.com/marketplace/gitbook" class="button secondary" data-icon="cursor">Install Cursor plugin</a>
+<a href="https://cursor.com/marketplace/gitbook" class="button secondary" data-icon="cursor">Install Grok Build plugin</a>
 
 Or add the server to `~/.cursor/mcp.json`, or to your project at `.cursor/mcp.json`:
 
@@ -119,7 +119,7 @@ Or add the server to `~/.cursor/mcp.json`, or to your project at `.cursor/mcp.js
 }
 ```
 
-Then sign in when Cursor prompts you.
+Then sign in when Grok Build prompts you.
 {% endtab %}
 
 {% tab title="VS Code" icon="vscode" %}
