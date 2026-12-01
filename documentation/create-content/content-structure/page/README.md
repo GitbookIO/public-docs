@@ -26,6 +26,8 @@ The first page in your table of contents is always your section's landing page, 
 
 Or hover between pages in the table of contents and click the **+** icon that appears.
 
+You can also create and edit pages in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request).
+
 <figure><img src="../../../.gitbook/assets/25_12_10_creating_content_content_structure_page@2x.png" alt="A GitBook screenshot showing an empty page listed in the table of contents"><figcaption><p>An empty page in GitBook. You can see it listed in the table of contents on the left-hand side.</p></figcaption></figure>
 
 ### New page option missing
@@ -105,7 +107,9 @@ Page link titles are optional — if you don't add one, the page uses its standa
 
 Page groups bring related pages together within a section's table of contents. You can add an icon to each page group.
 
-If you’re using Git Sync, add a new line and a level-two heading in `SUMMARY.md`:&#x20;
+Page groups can be collapsed and expanded in the table of contents, in both the GitBook app and your published site. Click the chevron to the right of a page group's title to collapse or expand it.
+
+If you’re using Git Sync, add a new line and a level-two heading in `SUMMARY.md`:
 
 {% code title="" lineNumbers="true" expandable="true" %}
 ```markdown
@@ -125,7 +129,7 @@ If you’re using Git Sync, add a new line and a level-two heading in `SUMMARY.m
 Every top-level link after that heading belongs to the group until the next page-group heading or a `***` separator.
 
 {% hint style="info" %}
-Page groups organize pages within one section. Section groups organize sections in site navigation. They are different objects, even though both are called groups. See [collection.md](../collection.md "mention").
+Page groups organize pages within one section. Section groups organize sections in site navigation. They are different objects, even though both are called groups. See [section-group.md](../section-group.md "mention").
 {% endhint %}
 
 Create a page group by clicking **Add new...** > **Group** at the bottom of your table of contents.
@@ -184,6 +188,8 @@ Tag a page with one or more tags from **Library** → **Tags**. Turn on **Show t
 
 Set your page's global width from this menu, too. Choosing **Wide** gives blocks such as tables, cards, and code blocks more space on the published page. Use this for eye-catching landing pages.
 
+Use the **Anchor links** section to control whether the published page shows link icons next to headings and other linkable blocks. Turn **Show anchor links** on to show them, or off to hide them. Readers use these icons to copy a link to a specific part of the page — see [Anchor links](../../blocks/heading.md#anchor-links).
+
 #### Visibility
 
 Choose which pages to show or hide in your published documentation, and whether each page appears in your site's search and in search engines.
@@ -205,6 +211,38 @@ hidden: true
 {% hint style="warning" %}
 Hiding **Page title** or **Page description** only hides the page header in published content. It doesn't remove headings inside the page body. Learn more about heading levels in Headings.
 {% endhint %}
+
+#### Search keywords
+
+Search keywords are extra terms that help readers find a page in your site’s search. Add the words readers type that don’t appear in the page’s title or text, such as an old product name, a synonym, or an abbreviation.
+
+To add keywords to a page:
+
+1. Open **Page options → Visibility**.
+2. In **Search keywords**, add each keyword.
+3. Publish your changes.
+
+Keywords take effect after you publish. You can add up to 20 keywords per page.
+
+Keywords match exactly as you write them, so version numbers (`v2.1`), dotted names (`config.json`), and camelCase names (`getUserById`) work as typed. A keyword raises a page in the results for that search, but it doesn’t count as a title match. A page whose title matches the search exactly still ranks first.
+
+Published pages also include their keywords in the page metadata.
+
+{% hint style="info" %}
+If a reader reports that searching for a term doesn’t find the right page, add that term as a keyword on the page. To find which searches need keywords, use the [Search report](../../../analytics/insights/traffic.md#search) in Insights.
+{% endhint %}
+
+If you’re using Git Sync, keywords are stored in the page front matter:
+
+<pre class="language-markdown" data-title="page.md"><code class="lang-markdown">---
+keywords:
+  - v2.1
+  - getUserById
+  - API token
+<strong>---
+</strong></code></pre>
+
+You can also set keywords through page updates in [gitbook-mcp.md](../../../docs-as-code/gitbook-mcp.md "mention"), so agents can add them for you. GitBook Agent can read the Search report and add keywords based on what it finds.
 
 #### Metadata (SEO)
 
@@ -228,21 +266,27 @@ GitBook doesn't currently support moving individual pages between sections in th
 
 ### Page covers
 
-Set a page cover for each page of your documentation. When you click the **Page cover** <picture><source srcset="../../../.gitbook/assets/25_01_10_image_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_image_icon_light.svg" alt="The Page cover icon in GitBook"></picture> option, GitBook adds a default cover immediately. The ideal cover image size is 1990 × 480 pixels — covers are locked to this aspect ratio, so the proportions are maintained across screen sizes. From here, you can:
+Set a page cover for each page of your documentation. Hover over the page title and click **Add cover** <picture><source srcset="../../../.gitbook/assets/25_01_10_image_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_image_icon_light.svg" alt="The Page cover icon in GitBook"></picture> above it. GitBook adds a default cover immediately. The ideal cover image size is 1990 × 480 pixels — covers are locked to this aspect ratio, so the proportions are maintained across screen sizes.
+
+To change the cover, hover over it and click **Cover options**. From here, you can:
 
 * **Change the cover image**
-  1. Hover over the page cover and click **Change cover**.
-  2. Choose or upload an image. The ideal size is 1990 × 480 pixels.
+  1. Click **Change image**.
+  2. Choose **Set light mode cover**, **Set dark mode cover**, or **Set cover applied on both**.
+  3. Choose or upload an image. The ideal size is 1990 × 480 pixels.
 * **Reposition the cover image**
-  1. Hover over the page cover and open the **Action menu** <picture><source srcset="../../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture>.
-  2. Click **Reposition**.
-  3. Drag the image into place and click **Save**.
-* **Remove the cover image**
-  1. Hover over the page cover and open the **Action menu** <picture><source srcset="../../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture>.
-  2. Click **Remove**.
-*   **Full width and hero width**
+  1. Click **Reposition**.
+  2. Drag the image into place and click **Save**.
+*   **Choose a placement**
 
-    Change the style of your page cover to span the full width of your screen or just the width of your content.
+    Under **Placement**, choose how the cover sits on the page:
 
-    1. Hover over the page cover and open the **Action menu** <picture><source srcset="../../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture>.
-    2. Click your preferred option.
+    * **Default** — the cover spans the width of your content.
+    * **Full width** — the cover spans the full width of the screen.
+    * **Background** — the cover sits behind the page title and description. Use **Background** → **Text color** to show the title and description in **Black** (the default) or **White**, so they stay readable on your image.
+*   **Add a mask**
+
+    Under **Mask**, choose **Radial** to apply a radial mask to the cover, or **None** (the default) to show the image without one.
+*   **Remove the cover image**
+
+    Click **Remove cover**.

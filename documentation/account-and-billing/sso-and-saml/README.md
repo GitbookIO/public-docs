@@ -19,11 +19,25 @@ To configure email domains:
 
 Only work email domains are accepted. Personal email domains, such as `gmail.com`, can’t be added.
 
-<figure><img src="/broken/files/24MDcfP7o1mWV965PxTc" alt="The Access management settings showing allowed email domains, the default role for new members, and the option to register a SAML identity provider"><figcaption><p>Set up SSO for your organization.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/25_01_10_sso.svg" alt="The Access management settings showing allowed email domains, the default role for new members, and the option to register a SAML identity provider"><figcaption><p>Set up SSO for your organization.</p></figcaption></figure>
 
 {% hint style="info" %}
 The default role also applies to members who join through your identity provider. You can change a member’s role at any time under **Organization → Members**.
 {% endhint %}
+
+### Verify your domain
+
+Adding an allowed email domain doesn’t verify that your organization owns it. To verify ownership, an organization admin verifies the domain in **Settings → Access**. After verification, other organizations can’t use that domain.
+
+Domain verification helps prevent people with your company email domain from creating or joining a separate organization. This avoids duplicate-organization sign-in and review confusion.
+
+Verifying a domain doesn’t replace or override your identity provider (IdP) or SSO configuration. It only stops other organizations from adding or claiming the domain.
+
+To claim a domain exclusively for your organization:
+
+1. Add the domain under **Allowed email domains**.
+2. If you don’t want people with that domain to join automatically, turn off auto-join.
+3. Verify the domain.
 
 ## SAML single sign-on
 
@@ -48,7 +62,10 @@ To configure SAML:
 1. In the organization menu, click **Settings**.
 2. Under **Organization**, select **Access**.
 3. Under **SAML**, click **Register identity provider** and enter the details from your IdP.
-4. Save the configuration, then share the SSO sign-in URL with your members.
+4. Associate each verified email domain with the identity provider.
+5. Save the configuration, then share the SSO sign-in URL with your members.
+
+Associating a verified domain covers it with your organization’s SSO configuration. It also limits the identity provider to your domains: if your IdP were ever compromised, it couldn’t be used to create sessions for users from other domains. Registering an identity provider doesn’t verify domain ownership.
 
 GitBook doesn't send an announcement email after you save the configuration.
 

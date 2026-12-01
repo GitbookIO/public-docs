@@ -8,7 +8,7 @@ Shortcut keys allow easy and quick methods for navigating or editing content.
 
 ## In published documentation
 
-<table><thead><tr><th width="270.3294270833333">Description</th><th>Mac</th><th>Windows</th></tr></thead><tbody><tr><td>Open the <strong>Ask or search</strong> panel</td><td><kbd>⌘</kbd>+<kbd>K</kbd></td><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td></tr><tr><td>Open the <strong>GitBook Assistant</strong> chat window</td><td><kbd>⌘</kbd>+<kbd>I</kbd></td><td><kbd>Ctrl</kbd>+<kbd>I</kbd></td></tr><tr><td>Close the <strong>Ask or search</strong> or <strong>GitBook Assistant</strong> panels</td><td><kbd>Esc</kbd></td><td><kbd>Esc</kbd></td></tr></tbody></table>
+<table><thead><tr><th width="270.3294270833333">Description</th><th>Mac</th><th>Windows</th></tr></thead><tbody><tr><td>Open the <strong>Ask or search</strong> panel</td><td><kbd>⌘</kbd>+<kbd>K</kbd></td><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td></tr><tr><td>Open the <strong>AI Assistant</strong> chat window</td><td><kbd>⌘</kbd>+<kbd>I</kbd></td><td><kbd>Ctrl</kbd>+<kbd>I</kbd></td></tr><tr><td>Close the <strong>Ask or search</strong> or <strong>AI Assistant</strong> panels</td><td><kbd>Esc</kbd></td><td><kbd>Esc</kbd></td></tr></tbody></table>
 
 ## In the GitBook app <a href="#editing" id="editing"></a>
 
@@ -18,7 +18,7 @@ Shortcut keys allow easy and quick methods for navigating or editing content.
 
 #### Paragraph & heading blocks
 
-<table><thead><tr><th width="269.7669270833333">Description</th><th>Mac</th><th>Windows</th></tr></thead><tbody><tr><td>Insert a soft line break in a paragraph</td><td><kbd>Shift</kbd> + <kbd>Enter</kbd></td><td><kbd>Shift</kbd> + <kbd>Enter</kbd></td></tr><tr><td>Turn into a paragraph</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>0</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>0</kbd></td></tr><tr><td>Turn into a heading 1</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>1</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>1</kbd></td></tr><tr><td>Turn into a heading 2</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>2</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>2</kbd></td></tr><tr><td>Turn into a heading 3</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>3</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>3</kbd></td></tr></tbody></table>
+<table><thead><tr><th width="269.7669270833333">Description</th><th>Mac</th><th>Windows</th></tr></thead><tbody><tr><td>Insert a soft line break in a paragraph</td><td><kbd>Shift</kbd> + <kbd>Enter</kbd></td><td><kbd>Shift</kbd> + <kbd>Enter</kbd></td></tr><tr><td>Turn into a paragraph</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>0</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>0</kbd></td></tr><tr><td>Turn into a heading 1</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>1</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>1</kbd></td></tr><tr><td>Turn into a heading 2</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>2</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>2</kbd></td></tr><tr><td>Turn into a heading 3</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>3</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>3</kbd></td></tr><tr><td>Turn into a heading 4</td><td><kbd>⌘</kbd> + <kbd>⌥</kbd> + <kbd>4</kbd></td><td><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>4</kbd></td></tr></tbody></table>
 
 #### Table blocks
 

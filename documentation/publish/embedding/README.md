@@ -4,15 +4,15 @@ description: Embed your documentation in your product or website using the Docs 
 
 # Embed in your product
 
-The Docs Embed is a powerful window into your product knowledge that you can add to any product or website. Users can ask questions to the [GitBook Assistant](../../ai-for-your-readers/gitbook-ai-assistant.md), search your docs, or browse pages directly, without leaving your product. You can open the embed with a button, put it in any component you want, or control it completely programmatically.
+The Docs Embed is a powerful window into your product knowledge that you can add to any product or website. Users can ask questions to the [AI Assistant](../../ai-for-your-readers/gitbook-ai-assistant.md), search your docs, or browse pages directly, without leaving your product. You can open the embed with a button, put it in any component you want, or control it completely programmatically.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/25_10_21_emebeddable_assistant.png" alt="Embed GitBook Assistant into your product or website"><figcaption><p>Embed your docs into your product or website</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/25_10_21_emebeddable_assistant.png" alt="Embed AI Assistant into your product or website"><figcaption><p>Embed your docs into your product or website</p></figcaption></figure></div>
 
 ## Overview
 
 The Docs Embed can contain three tabs:
 
-* **Assistant**: The [GitBook Assistant](../../ai-for-your-readers/gitbook-ai-assistant.md) — an AI-powered chat interface to help users find answers
+* **Assistant**: The [AI Assistant](../../ai-for-your-readers/gitbook-ai-assistant.md) — an AI-powered chat interface to help users find answers
 * **Search**: A search-focused surface for quickly finding pages and asking scoped questions
 * **Docs**: A browser for navigating your documentation site
 
@@ -32,14 +32,14 @@ Before embedding your docs, ensure:
 2. **You have retrieved the embed script URL** from your site settings (Settings → AI & MCP → Embed).
 
 {% hint style="info" %}
-If you want to use the Assistant tab, [GitBook Assistant must be enabled](../../ai-for-your-readers/gitbook-ai-assistant.md) for your docs site (Settings → AI & MCP).
+If you want to use the Assistant tab, [AI Assistant must be enabled](../../ai-for-your-readers/gitbook-ai-assistant.md) for your docs site (Settings → AI & MCP).
 {% endhint %}
 {% endstep %}
 
 {% step %}
 **Implementation**
 
-Use our skill to quickly implement GitBook Assistant into your product using your existing stack.
+Use our skill to quickly implement AI Assistant into your product using your existing stack.
 
 {% file src="../../.gitbook/assets/GITBOOK_ASSISTANT_SKILL.md" %}
 

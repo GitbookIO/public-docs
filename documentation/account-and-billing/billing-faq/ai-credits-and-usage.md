@@ -12,7 +12,7 @@ AI credits are how GitBook charges for AI features like AI Assistant and auto-up
 
 Every plan includes AI-ready publishing. Each published site automatically gets Markdown versions of its pages, `llms.txt` and `llms-full.txt` files, and its own MCP server, so LLMs and AI tools can read your docs.
 
-Essential adds AI Assistant Ask, so your readers can get AI answers from your docs. Ultimate includes everything in Essential, plus AI Assistant Chat, AI insights, and Slack, GitHub, and Linear channels.
+Essential adds AI Assistant Ask, so your readers can get AI answers from your docs. Ultimate includes everything in Essential, plus AI Assistant Chat, AI Assistant report, and Slack, GitHub, and Linear channels.
 
 ## How many credits are included in my plan?
 

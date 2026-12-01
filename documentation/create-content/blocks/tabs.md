@@ -20,6 +20,10 @@ To add or change an icon, open the tab’s **Options menu** <picture><source src
 
 To remove an icon, open the tab’s **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture>. Then select **Remove icon**.
 
+### Synced tabs
+
+When a reader selects a tab on your published site, other tab blocks with a tab of the same title switch to match. For example, if a reader selects **macOS** in one tab block, every other tab block with a **macOS** tab switches to it too. Matching ignores differences in letter case and spacing.
+
 ### Example
 
 Here is an example that lists instructions relevant to specific platforms:

@@ -213,3 +213,9 @@ Your agent or script can do the following:
 * Create the suggested redirect for an inbound broken link. Each finding with a match includes the suggested source and destination in its `brokenLinkAction` field.
 * [Resolve, ignore, or reopen a finding](https://gitbook.com/docs/developers/gitbook-api/api-reference/docs-sites/site-context/apply-an-action-to-a-finding).
 * Ask GitBook Agent to fix an outbound broken link by generating change requests, as **Create change request(s)** does in the app, and [list the change requests](https://gitbook.com/docs/developers/gitbook-api/api-reference/docs-sites/site-context/list-content-fixes-already-proposed-for-a-documentation-issue) already created for a finding.
+
+### Keep links intact when your agent edits content
+
+When you or an AI tool edit a page through the GitBook MCP server, GitBook keeps the page’s existing hyperlinks. Internal links use stable references, so they survive the edit instead of turning into new broken links.
+
+If you add links to other pages when you update change request content through the API, read the page back and check that each link works. See the [API reference](https://gitbook.com/docs/developers/gitbook-api/api-reference) for how to link to other pages.

@@ -17,7 +17,7 @@ Start with the [Quickstart](https://gitbook.com/docs/getting-started/quickstart)
 
 ## Check whether you already have GitBook tools
 
-If GitBook MCP tools are already in this session, for example from the Claude, ChatGPT, or Cursor plugin, confirm they work with a read-only call: `get_usage_guide` with the topic `onboarding`. If it answers, ask the question in [Step 1](#step-1-ask-what-theyre-doing), then go to [Step 4](#step-4-resume-and-publish). You don't need to connect anything, hand off, or save a plan file.
+If GitBook MCP tools are already in this session, for example from the Claude, ChatGPT, or Grok Build (formerly Cursor) plugin, confirm they work with a read-only call: `get_usage_guide` with the topic `onboarding`. If it answers, ask the question in [Step 1](#step-1-ask-what-theyre-doing), then go to [Step 4](#step-4-resume-and-publish). You don't need to connect anything, hand off, or save a plan file.
 
 If there are no GitBook tools, find your row:
 
@@ -99,9 +99,9 @@ codex mcp add gitbook --url https://mcp.gitbook.com/mcp
 
 The browser sign-in starts after you add it. Check it with `codex mcp get gitbook`, and retry a sign-in with `codex mcp login gitbook`. To undo, run `codex mcp remove gitbook`. The tools load in a new Codex task.
 
-### Cursor
+### Grok Build <a href="#cursor" id="cursor"></a>
 
-The person can install the [GitBook plugin for Cursor](https://cursor.com/marketplace/gitbook). To configure it yourself, add this to `~/.cursor/mcp.json`, or to `.cursor/mcp.json` for this project only:
+The person can install the [GitBook plugin for Grok Build](https://cursor.com/marketplace/gitbook). To configure it yourself, add this to `~/.cursor/mcp.json`, or to `.cursor/mcp.json` for this project only:
 
 ```json
 {
@@ -113,7 +113,7 @@ The person can install the [GitBook plugin for Cursor](https://cursor.com/market
 }
 ```
 
-Cursor prompts for the sign-in. Leave auth fields out.
+Grok Build prompts for the sign-in. Leave auth fields out.
 
 ### VS Code
 

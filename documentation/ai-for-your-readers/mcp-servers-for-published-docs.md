@@ -8,7 +8,7 @@ description: >-
 
 Every published GitBook site automatically includes a Model Context Protocol (MCP) server.
 
-AI tools can use it to read your published docs directly. This works with Claude, Claude Code, Cursor, Codex, VS Code, and other MCP clients.
+AI tools can use it to read your published docs directly. This works with Claude, Claude Code, Grok Build (formerly Cursor), Codex, VS Code, and other MCP clients.
 
 ### Choose the right endpoint <a href="#choose-the-right-endpoint" id="choose-the-right-endpoint"></a>
 
@@ -84,7 +84,7 @@ Replace `my-docs` with any server name you want.
 If your site uses the authenticated public endpoint, replace the URL suffix with `/~gitbook/mcp/auth`.
 {% endtab %}
 
-{% tab title="Cursor" %}
+{% tab title="Grok Build" %}
 Open **Settings** → **MCP**.
 
 Click **Add new MCP server**. Then paste `{docs-site-url}/~gitbook/mcp`.

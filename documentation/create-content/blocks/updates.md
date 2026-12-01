@@ -16,6 +16,12 @@ To change the date format, click the date in the block. You can display the full
 
 Each update can have its own tags. Use the tag picker below the date to add, remove, or reorder them.
 
+On your published site, readers can filter the updates by tag, so they can find the type of update they're looking for.
+
+### Link to an update
+
+Each update has its own anchor link based on its date. Use it to link readers straight to a specific update in a longer changelog. Headings inside an update get their own anchor links too.
+
 ### RSS feed
 
 Any page with an updates block automatically gets an RSS feed — no extra setup required.
