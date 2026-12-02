@@ -27,6 +27,71 @@ tags:
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-02" tags="new-releases,improvements,fixes" %}
+## Faster site search you can tune
+
+Search on published sites is now noticeably faster for everyone, because visitors’ browsers query GitBook’s search directly. If a network blocks GitBook’s API, search falls back to your site’s own domain. Keyword search also stays fast while its index catches up after a large content update.
+
+You can now shape the results too. Add search keywords to a page in the editor, through Git Sync, or with MCP, and site search matches them, so readers find the page with the words they use. Published pages also include the keywords in their metadata. The new Search report in [Insights](https://gitbook.com/docs/analytics/insights) shows how often visitors search, which results they open, and the positions they click.
+
+## Security alerts for admins
+
+Organization admins now get an email and an in-app notification when someone changes a critical security setting. Alerts cover Security Assertion Markup Language (SAML) sign-in and SSO enforcement, admin roles, email domain joining rules and the default member role, invite links that grant admin access, and a site’s audience or Git Sync repository. Alerts about a site also go to that site’s admins. Each alert says who made the change and when, so you can review it quickly.
+
+You can turn these alerts on or off under Critical security setting changed in your [notification settings](https://gitbook.com/docs/collaborate/notifications).
+
+## Heading 4 blocks
+
+You can now add [Heading 4](https://gitbook.com/docs/create-content/blocks/heading) blocks to your pages, giving long, detailed pages one more level of structure. Git Sync imports and exports them, and published sites display them.
+
+
+
+### Improvements
+
+* You can now use relative links, such as `./faq` or `../guides/install#setup`, and the link picker suggests paths and headings. They’re especially useful in [reusable content](https://gitbook.com/docs/create-content/reusable-content), where each link points to the matching page or heading in every space that uses the content.
+* You can sign in with a passkey straight from the first sign-in screen, without entering your email.
+* When you publish a site for the first time, GitBook asks you to choose its audience, so you know who can see it.
+* The [tag](https://gitbook.com/docs/create-content/content-structure/page/tags) picker groups tags by category, matching the tag library. Search results show each tag’s category and parent, so you can tell apart tags with the same name. The tag library also stays fast on spaces with hundreds of tags.
+* The site structure editor is now searchable, so you can filter the site’s content.
+* The editor’s link picker now has filters, so you can show only content from the current site and hide drafts.
+* In organization settings, you can see and switch between the versions of an [OpenAPI](https://gitbook.com/docs/create-content/openapi) specification and link to a specific version. A specification with one version shows it as plain text. OpenAPI tag pages that use one page per operation now list their operations, with each HTTP method, after the tag description.
+* In AI Assistant analytics, you can step through questions with previous and next arrows, then go back to the same place in the questions table. Analytics filters, such as a campaign filter, now stay in place when you move between reports.
+* [Enterprise audit logs](https://gitbook.com/docs/account-and-billing/audit-logs/actions) now record space moves, reordering, and transfers to another organization through collections, member removals after account deletion, default team grants on first SAML sign-in, and changes to site ads status and topic.
+* Published pages with more than 50 entries in a single [Updates block](https://gitbook.com/docs/create-content/blocks/updates) now show 20 entries per page, so long changelogs load without stalling the browser. Tag filters, links to an entry, RSS, and Markdown keep working.
+* [Broken links](https://gitbook.com/docs/analytics/broken-links) settings explain what each level does, and GitBook explains when it leaves a broken link open.
+* When you skip importing content during onboarding, your new site starts from the sample site template.
+* The Docs Embed now sends a navigate event to the page that hosts it.
+* After you copy a new API token, the copy button shows a check mark.
+* Sites can now have up to 50,000 redirects, up from 15,000, and you can import up to 50,000 redirects at once from a CSV file. We plan to raise this limit further.
+* Change request lists load faster in large spaces.
+
+### Fixes
+
+* Editing and navigating large content is faster. Typing no longer lags in large tables, very long lists, or very long pages, and moving between pages from the table of contents is faster in large spaces.
+* The editor no longer crashes when you apply or remove formatting, paste a link, or triple-click text while blocks are selected, or when you use a keyboard shortcut such as Select All before placing the cursor.
+* Redirects to adaptive content variants that a visitor can’t access no longer loop. Links and redirects use a site’s active custom domain, and links to `/pages/<pageId>` on published sites open the page instead of a 404 error.
+* Subpages of a site’s first page no longer show “Page not found” when a site section’s current or previous slug matches that page’s path.
+* Links to GitBook pages in OpenAPI schema descriptions open the published page instead of the GitBook editor. You can pick YAML files directly when you upload an OpenAPI specification, and dropping something that isn’t a file on the upload field no longer causes an error. Failed OpenAPI imports show an error in the space instead of “No pages” or a status stuck on “Updating”.
+* Edits are no longer lost when someone else saves or merges the same space at the same time.
+* The site preview refreshes after a change request is merged.
+* The reviewer picker loads more members as you scroll instead of listing only the first eight.
+* Forms no longer submit twice, which crashed requests for a change request review.
+* In narrow windows, breadcrumbs no longer overlap the tabs and buttons in the change request header.
+* The mention menu in comments no longer fails with “Error while loading actions” on sites that contain a space you can’t access.
+* Connections with revoked credentials or a wrong setting fail right away and say what to fix. Connections with a missing tag, a website that blocks crawling, or an unreachable URL also explain what to change.
+* MCP sign-in works for visitors to authenticated sites served through a proxy, such as a custom subdirectory.
+* Agents using MCP no longer lose page title changes made while editing the page’s content.
+* File imports and uploads work on networks that block Cloudflare’s storage endpoint.
+* The AI search index now keeps the full text of dense page sections.
+* New organizations no longer show “Organization not found” for their site right after creation. 
+* Site Insights can filter by a visitor attribute name without that attribute in the results.
+* Integration blocks that fail to load a dependency show the error inside the block.
+* Wide content stays inside the columns of an Updates block instead of overflowing into the page outline.
+* Copying a code block from the in-app site preview works.
+* Sub-menus close when the pointer leaves their row or they lose focus.
+* Screen readers link popover, dialog, and menu buttons to what they open, and announce the icon picker as a dialog.
+* Tables with missing or duplicate row positions recover without losing cell contents.
+{% endupdate %}
 {% update date="2026-11-25" tags="new-releases,improvements,fixes" %}
 ## Organize tags with categories and nested tags
 
