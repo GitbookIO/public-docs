@@ -2,7 +2,7 @@
 description: Authenticate your requests with your user account when using the GitBook API
 ---
 
-# Authentication
+# Authentication and API tokens
 
 The GitBook API uses personal access tokens to authenticate requests.
 

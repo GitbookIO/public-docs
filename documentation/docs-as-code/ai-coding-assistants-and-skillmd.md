@@ -2,6 +2,8 @@
 description: >-
   Add GitBook skills to AI coding assistants like Claude Code, Grok Build (formerly Cursor), or Codex
   so they can work with GitBook pages, sites, and workflows
+keywords:
+  - SKILL.md
 ---
 
 # Agent skills
