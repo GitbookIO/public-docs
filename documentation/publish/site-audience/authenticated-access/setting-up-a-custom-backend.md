@@ -79,6 +79,8 @@ If your backend can set a cookie for your [custom docs domain](../../custom-doma
 
 #### Pass the JWT in a signed cookie
 
+To pass the JWT in a signed cookie, follow these steps:
+
 1. After authenticating the visitor, set a `gitbook-visitor-token` cookie from your backend with the signed JWT as its value. Use `Secure`, `HttpOnly`, and a cookie lifetime no longer than the JWT’s expiry. For a top-level browser sign-in, use `SameSite=Lax`.
 2. Use the narrowest domain and path that cover your docs site. If the login callback runs on the docs hostname, omit `Domain` to make the cookie host-only. If the backend and docs are on sibling hostnames, a shared parent domain allows the browser to send the cookie to other matching subdomains. Use it only if you trust those subdomains.
 3. Redirect the visitor to your docs URL without a `jwt_token` query parameter. See the [signed cookie example](../../adaptive-content/enabling-adaptive-content/cookies.md#signed-cookie).
@@ -131,7 +133,7 @@ This endpoint clears the session cookie set by GitBook. If your backend set its 
 
 GitBook redirects visitors to the login URL to sign in: on a private site when they aren’t signed in, and on any site when they use a sign-in link.
 
-This URL should point to a handler in your custom backend that authenticates visitors, passes the signed JWT to GitBook, and redirects visitors back to your docs site.
+This URL points to a handler in your custom backend that authenticates visitors, passes the signed JWT to GitBook, and redirects them back to your docs site.
 
 For instance, if your login screen is located at `https://example.com/login`, you should include this value as the login URL.
 
@@ -156,7 +158,7 @@ This endpoint redirects the visitor to the authentication backend configured for
 
 This is useful for header links and other entry points where you want to send visitors back to the same page after sign-in.
 
-Treat `location` as an untrusted site-relative path. Resolve it against your configured docs URL and verify that the resulting URL has the same HTTPS origin and stays under your site’s base path. If it is missing or fails validation, redirect to the docs home page. If you use `jwt_token`, add it only after validating the destination.
+`location` is a site-relative path that may start with `/` and include a query string. Treat it as untrusted: validate it before redirecting, and redirect to the docs home page if it's missing or invalid. See [OWASP's guidance on unvalidated redirects](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html).
 
 {% hint style="warning" %}
 Because GitBook relies on the `location` search param, you cannot use it in your login URL. For example, `https://auth.gitbook.com/?location=something` is not a valid login URL.
@@ -189,7 +191,7 @@ https://<publishedSiteURL>/~gitbook/oauth2/v1/<site-id>/authorize?gb_oauth_state
 
 If you want a sign-out link on your published site, link to `<publishedSiteURL>/~gitbook/auth/logout`.
 
-This endpoint signs the visitor out of their GitBook session.
+This endpoint signs the visitor out of their GitBook session. If your backend set a `gitbook-visitor-token` cookie, also expire it. See [Log visitors out of their GitBook session](setting-up-a-custom-backend.md#log-visitors-out-of-their-gitbook-session).
 
 ### 4. Set up multi-tenant authenticated access (optional)
 
@@ -219,6 +221,8 @@ To support multiple tenants, your authentication backend needs to know which Git
 
 So for example, you could set up the login URLs for each site as follows:
 
+`https://example.com/login?site=customer-a`
+
 After checking that the visitor has access to the requested tenant, use that tenant’s signing key and docs URL:
 
 ```javascript
@@ -239,7 +243,7 @@ To preserve a deep link, validate `location` against the selected tenant’s doc
 
 ### 5. Configure your backend for adaptive content (optional)
 
-To leverage the Adaptive Content capability in your authenticated access setup, you can include additional user attributes (claims) in the payload of the JWT that your custom backend generates and includes in the URL when redirecting the user to the site.
+To use adaptive content in your authenticated access setup, include additional visitor attributes (claims) in the JWT your backend generates. Pass that JWT to GitBook in a signed cookie or a `jwt_token` query parameter, as described earlier on this page.
 
 These claims when included in the JWT are used by GitBook to [adapt content](../../adaptive-content/adapting-your-content.md) dynamically for your site visitors.
 
@@ -290,5 +294,7 @@ export async function handleAppLoginRequest(req: Request, res: Response) {
 }
 ```
 {% endcode %}
+
+This example uses `jwt_token`. If you can set a cookie for the docs domain, use a signed cookie instead.
 
 After setting up and configuring the right claims to send to GitBook, head to “[Adapting your content](../../adaptive-content/adapting-your-content.md)” to continue configuring your site. For a full walkthrough on a public site, see [how-to-show-private-content-to-signed-in-visitors-on-a-public-docs-site.md](../../../../guides/docs-personalization-and-authentication/how-to-show-private-content-to-signed-in-visitors-on-a-public-docs-site.md "mention").
