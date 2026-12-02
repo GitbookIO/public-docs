@@ -1,12 +1,25 @@
 ---
 description: >-
-  Add an OpenAPI spec to a page and let your visitors test endpoints right on
-  the page with interactive blocks.
+  Add an OpenAPI spec, insert your API reference, and let visitors test
+  endpoints on the page with interactive blocks.
 ---
 
 # Document an API
 
-Manually writing REST API documentation can be a time-consuming process. Fortunately, GitBook streamlines this task by allowing you to import OpenAPI documents, which detail your API’s structure and functionality.
+To document an API in GitBook, add your OpenAPI specification, insert the reference into your site, and customize how it looks and behaves. GitBook turns the spec into interactive, testable API blocks and keeps them in sync when the spec changes.
+
+### How to document your API
+
+1. [Add an OpenAPI specification](add-an-openapi-specification.md) by uploading a file, linking to a hosted URL, or publishing with the CLI.
+2. [Insert API reference in your docs](insert-api-reference-in-your-docs.md) to generate pages for your endpoints, or add individual operations to any page.
+3. [Structure your API reference](guides/structuring-your-api-reference.md) with tags, and choose between [one page per tag or one page per operation](guides/openapi-layouts.md).
+4. [Customize your endpoints](guides/customize-endpoints.md) with custom code samples, enum descriptions, and stability or deprecation labels.
+5. [Configure the “Test it” button](guides/configuring-the-test-it-button.md) so readers can try your API from the page.
+6. [Automate updates with CI/CD](guides/support-for-ci-cd-with-api-blocks.md) to keep the reference current when your spec changes.
+
+For every supported extension, see the [Extensions reference](extensions-reference.md).
+
+### About OpenAPI specs
 
 The OpenAPI Specification (OAS) is a framework that developers use to document REST APIs. Written in JSON or YAML, it outlines all your endpoints, parameters, schemas, and authentication schemes.
 
