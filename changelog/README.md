@@ -22,6 +22,8 @@ layout:
     visible: true
 tags:
   - changelog
+keywords:
+  - changelog
 ---
 
 # Product updates

@@ -2,7 +2,7 @@
 description: Embed videos, music and more directly into your page with a URL
 ---
 
-# Embedded URLs
+# Embed a URL
 
 To add an embedded URL, paste the link of the content you want to embed and press `Enter`.
 

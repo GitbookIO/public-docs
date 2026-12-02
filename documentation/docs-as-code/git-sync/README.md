@@ -4,7 +4,7 @@ description: >-
   bi-directional integration
 ---
 
-# GitHub & GitLab Sync
+# Git Sync
 
 <figure><img src="../../.gitbook/assets/Site-wide Git Sync.png" alt="A GitBook screenshot showing the Git Sync setup"><figcaption><p>Set up Git Sync for your GitBook docs.</p></figcaption></figure>
 
