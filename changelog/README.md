@@ -34,21 +34,17 @@ Search on published sites is now noticeably faster for everyone, because visitor
 
 You can now shape the results too. Add search keywords to a page in the editor, through Git Sync, or with MCP, and site search matches them, so readers find the page with the words they use. Published pages also include the keywords in their metadata. The new Search report in [Insights](https://gitbook.com/docs/analytics/insights) shows how often visitors search, which results they open, and the positions they click.
 
-<!-- Image placeholder: the Search report in Insights -->
-
 ## Security alerts for admins
 
 Organization admins now get an email and an in-app notification when someone changes a critical security setting. Alerts cover Security Assertion Markup Language (SAML) sign-in and SSO enforcement, admin roles, email domain joining rules and the default member role, invite links that grant admin access, and a site’s audience or Git Sync repository. Alerts about a site also go to that site’s admins. Each alert says who made the change and when, so you can review it quickly.
 
 You can turn these alerts on or off under Critical security setting changed in your [notification settings](https://gitbook.com/docs/collaborate/notifications).
 
-<!-- Image placeholder: a security alert email showing who changed a setting and when -->
-
 ## Heading 4 blocks
 
 You can now add [Heading 4](https://gitbook.com/docs/create-content/blocks/heading) blocks to your pages, giving long, detailed pages one more level of structure. Git Sync imports and exports them, and published sites display them.
 
-<!-- Image placeholder: the block menu with the Heading 4 option -->
+
 
 ### Improvements
 
@@ -66,7 +62,7 @@ You can now add [Heading 4](https://gitbook.com/docs/create-content/blocks/headi
 * When you skip importing content during onboarding, your new site starts from the sample site template.
 * The Docs Embed now sends a navigate event to the page that hosts it.
 * After you copy a new API token, the copy button shows a check mark.
-* Sites can now have up to 50,000 redirects, up from 15,000, and you can import up to 50,000 redirects at once from a CSV file. We plan to raise this limit further in the coming weeks.
+* Sites can now have up to 50,000 redirects, up from 15,000, and you can import up to 50,000 redirects at once from a CSV file. We plan to raise this limit further.
 * Change request lists load faster in large spaces.
 
 ### Fixes
@@ -82,13 +78,12 @@ You can now add [Heading 4](https://gitbook.com/docs/create-content/blocks/headi
 * Forms no longer submit twice, which crashed requests for a change request review.
 * In narrow windows, breadcrumbs no longer overlap the tabs and buttons in the change request header.
 * The mention menu in comments no longer fails with “Error while loading actions” on sites that contain a space you can’t access.
-* Git Sync setup no longer gets stuck on Connect after you install the GitHub App. Table of contents links in a Git-synced space keep pointing to their page when its file is renamed.
 * Connections with revoked credentials or a wrong setting fail right away and say what to fix. Connections with a missing tag, a website that blocks crawling, or an unreachable URL also explain what to change.
 * MCP sign-in works for visitors to authenticated sites served through a proxy, such as a custom subdirectory.
 * Agents using MCP no longer lose page title changes made while editing the page’s content.
 * File imports and uploads work on networks that block Cloudflare’s storage endpoint.
 * The AI search index now keeps the full text of dense page sections.
-* New organizations no longer show “Organization not found” for their site right after creation. Creating many documents at once for the same content no longer blocks document creation for about 30 seconds.
+* New organizations no longer show “Organization not found” for their site right after creation. 
 * Site Insights can filter by a visitor attribute name without that attribute in the results.
 * Integration blocks that fail to load a dependency show the error inside the block.
 * Wide content stays inside the columns of an Updates block instead of overflowing into the page outline.
