@@ -32,33 +32,33 @@ tags:
 
 Search on published sites is now noticeably faster for everyone, because visitors’ browsers query GitBook’s search directly. If a network blocks GitBook’s API, search falls back to your site’s own domain. Keyword search also stays fast while its index catches up after a large content update.
 
-You can now shape the results too. Add search keywords to a page in the editor, through Git Sync, or with MCP, and site search matches them, so readers find the page with the words they use. Published pages also include the keywords in their metadata. The new Search report in [Insights](https://gitbook.com/docs/analytics/insights) shows how often visitors search, which results they open, and the positions they click.
+You can now shape the results too. Add search keywords to a page in the editor, through Git Sync, or with MCP, and site search matches them, so readers find the page with the words they use. Published pages also include the keywords in their metadata. The new Search report in [Insights](../documentation/analytics/insights/) shows how often visitors search, which results they open, and the positions they click.
 
 ## Security alerts for admins
 
 Organization admins now get an email and an in-app notification when someone changes a critical security setting. Alerts cover Security Assertion Markup Language (SAML) sign-in and SSO enforcement, admin roles, email domain joining rules and the default member role, invite links that grant admin access, and a site’s audience or Git Sync repository. Alerts about a site also go to that site’s admins. Each alert says who made the change and when, so you can review it quickly.
 
-You can turn these alerts on or off under Critical security setting changed in your [notification settings](https://gitbook.com/docs/collaborate/notifications).
+You can turn these alerts on or off under Critical security setting changed in your [notification settings](../documentation/collaborate/notifications.md).
 
 ## Heading 4 blocks
 
-You can now add [Heading 4](https://gitbook.com/docs/create-content/blocks/heading) blocks to your pages, giving long, detailed pages one more level of structure. Git Sync imports and exports them, and published sites display them.
+You can now add [Heading 4](../documentation/create-content/blocks/heading.md) blocks to your pages, giving long, detailed pages one more level of structure. Git Sync imports and exports them, and published sites display them.
 
 <figure><img src=".gitbook/assets/26_12_02_h4_header@2x.png" alt=""><figcaption></figcaption></figure>
 
 ### Improvements
 
-* You can now use relative links, such as `./faq` or `../guides/install#setup`, and the link picker suggests paths and headings. They’re especially useful in [reusable content](https://gitbook.com/docs/create-content/reusable-content), where each link points to the matching page or heading in every space that uses the content.
+* You can now use relative links, such as `./faq` or `../guides/install#setup`, and the link picker suggests paths and headings. They’re especially useful in [reusable content](../documentation/create-content/reusable-content.md), where each link points to the matching page or heading in every space that uses the content.
 * You can sign in with a passkey straight from the first sign-in screen, without entering your email.
 * When you publish a site for the first time, GitBook asks you to choose its audience, so you know who can see it.
-* The [tag](https://gitbook.com/docs/create-content/content-structure/page/tags) picker groups tags by category, matching the tag library. Search results show each tag’s category and parent, so you can tell apart tags with the same name. The tag library also stays fast on spaces with hundreds of tags.
+* The [tag](../documentation/create-content/content-structure/page/tags.md) picker groups tags by category, matching the tag library. Search results show each tag’s category and parent, so you can tell apart tags with the same name. The tag library also stays fast on spaces with hundreds of tags.
 * The site structure editor is now searchable, so you can filter the site’s content.
 * The editor’s link picker now has filters, so you can show only content from the current site and hide drafts.
-* In organization settings, you can see and switch between the versions of an [OpenAPI](https://gitbook.com/docs/create-content/openapi) specification and link to a specific version. A specification with one version shows it as plain text. OpenAPI tag pages that use one page per operation now list their operations, with each HTTP method, after the tag description.
+* In organization settings, you can see and switch between the versions of an [OpenAPI](../documentation/create-content/openapi/) specification and link to a specific version. A specification with one version shows it as plain text. OpenAPI tag pages that use one page per operation now list their operations, with each HTTP method, after the tag description.
 * In AI Assistant analytics, you can step through questions with previous and next arrows, then go back to the same place in the questions table. Analytics filters, such as a campaign filter, now stay in place when you move between reports.
-* [Enterprise audit logs](https://gitbook.com/docs/account-and-billing/audit-logs/actions) now record space moves, reordering, and transfers to another organization through collections, member removals after account deletion, default team grants on first SAML sign-in, and changes to site ads status and topic.
-* Published pages with more than 50 entries in a single [Updates block](https://gitbook.com/docs/create-content/blocks/updates) now show 20 entries per page, so long changelogs load without stalling the browser. Tag filters, links to an entry, RSS, and Markdown keep working.
-* [Broken links](https://gitbook.com/docs/analytics/broken-links) settings explain what each level does, and GitBook explains when it leaves a broken link open.
+* [Enterprise audit logs](../documentation/account-and-billing/audit-logs/actions.md) now record space moves, reordering, and transfers to another organization through collections, member removals after account deletion, default team grants on first SAML sign-in, and changes to site ads status and topic.
+* Published pages with more than 50 entries in a single [Updates block](../documentation/create-content/blocks/updates.md) now show 20 entries per page, so long changelogs load without stalling the browser. Tag filters, links to an entry, RSS, and Markdown keep working.
+* [Broken links](../documentation/analytics/broken-links.md) settings explain what each level does, and GitBook explains when it leaves a broken link open.
 * When you skip importing content during onboarding, your new site starts from the sample site template.
 * The Docs Embed now sends a navigate event to the page that hosts it.
 * After you copy a new API token, the copy button shows a check mark.
