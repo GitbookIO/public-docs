@@ -29,25 +29,12 @@ Most of this skill — editing the OpenAPI YAML/JSON itself — is transport-agn
 
 The steps below are described as outcomes ("add the spec", "generate the reference pages") rather than tied to one transport, so they apply whichever you use. If GitBook MCP tools are connected, call those directly — their own schemas describe their parameters. If you're on the REST API path instead, the exact endpoints and request bodies are in "Add or update a specification" below.
 
-- **GitBook MCP** — covers the same capabilities described below, but writes go through `invoke_operation` rather than named tools. If it isn't connected yet and the task is substantial enough to benefit (publishing a new spec, generating a full reference — not a one-off tweak), offer to set it up: `claude mcp add --transport http gitbook-mcp https://mcp.gitbook.com/mcp` (then `/mcp` to complete OAuth sign-in — or append `--header "Authorization: Bearer $GITBOOK_TOKEN"` to skip the browser flow). Codex equivalent: `codex mcp add gitbook-mcp --url https://mcp.gitbook.com/mcp`. Note: this is a different server from GitBook's separate, read-only "published docs" MCP, which only exposes already-published content.
-- **REST API** (`https://api.gitbook.com/v1`) — the fallback when MCP isn't connected, or for anything MCP doesn't cover. Needs `GITBOOK_TOKEN` as a bearer header on every request.
+- **GitBook MCP** — covers the same capabilities described below, but writes go through `invoke_operation` rather than named tools. If it isn't connected yet and the task is substantial enough to benefit (publishing a new spec, generating a full reference — not a one-off tweak), offer to set it up: `claude mcp add --transport http gitbook-mcp https://mcp.gitbook.com/mcp` (then `/mcp` to sign in with OAuth). Codex equivalent: `codex mcp add gitbook-mcp --url https://mcp.gitbook.com/mcp`. Note: this is a different server from GitBook's separate, read-only "published docs" MCP, which only exposes already-published content.
+- **REST API** (`https://api.gitbook.com/v1`) — the fallback when MCP isn't connected, or for anything MCP doesn't cover. It requires a GitBook personal access token, created at https://app.gitbook.com/account/developer (see https://gitbook.com/docs/developers/gitbook-api/authentication).
 
-The same personal access token (from https://app.gitbook.com/account/developer) works as the bearer token for both. MCP additionally supports OAuth as a friendlier alternative to pasting a token.
+Never write a token to a file, never echo it back in a response, never commit it.
 
-**If you end up needing a token** (REST API path, or MCP without OAuth), check for it at the start of the session:
-
-```bash
-[ -n "$GITBOOK_TOKEN" ] && echo "Token found" || echo "GITBOOK_TOKEN is not set"
-```
-
-If `GITBOOK_TOKEN` is not set, ask the user directly:
-1. Tell them they need a GitBook personal access token. Direct them to **https://app.gitbook.com/account/developer** to create one.
-2. Ask them to paste the token into the conversation. Immediately export it as an environment variable (`export GITBOOK_TOKEN=<pasted value>`) and don't repeat it back in your response.
-3. Do not proceed with any API calls until the token is confirmed present in the environment.
-
-Never write the token to a file, never echo it back in a response, never commit it.
-
-The GitBook CLI's `gitbook openapi publish` command (see "Add or update a specification" below) reaches the same underlying capability as the API and MCP — it's a convenience wrapper, not a separate feature set, and authenticates with the same `GITBOOK_TOKEN`.
+The GitBook CLI's `gitbook openapi publish` command (see "Add or update a specification" below) reaches the same underlying capability as the API and MCP — it's a convenience wrapper, not a separate feature set, and also requires a personal access token.
 
 ## Key facts to know first
 
@@ -81,23 +68,16 @@ A spec must exist in the organization before any block or page can reference it.
 
 **GitBook MCP** — if connected, there is no dedicated OpenAPI tool: find the operation with `search`, inspect it with `describe_operation`, and run it with `invoke_operation` (`createOpenAPISpec` to create, `createOrUpdateOpenAPISpecBySlug` to create-or-replace by slug). Both take the source as a URL or as the spec text.
 
-**REST API** — create with a URL source:
+**REST API** — the same operations. Create with `POST /orgs/{organizationId}/openapi` and a URL source:
 
-```bash
-curl -s -X POST -H "Authorization: Bearer $GITBOOK_TOKEN" \
-  -H "Content-Type: application/json" \
-  -d '{"slug": "<spec-name>", "source": {"url": "<hosted-url>"}}' \
-  https://api.gitbook.com/v1/orgs/$ORG_ID/openapi
+```json
+{"slug": "<spec-name>", "source": {"url": "<hosted-url>"}}
 ```
 
-or from the spec text (there is no multipart file upload; `source` is either `{"url": ...}` or `{"text": ...}`):
+or with the spec text (there is no multipart file upload; `source` is either `{"url": ...}` or `{"text": ...}`):
 
-```bash
-jq -n --arg slug "<spec-name>" --rawfile text ./openapi.yaml \
-  '{slug: $slug, source: {text: $text}}' |
-curl -s -X POST -H "Authorization: Bearer $GITBOOK_TOKEN" \
-  -H "Content-Type: application/json" -d @- \
-  https://api.gitbook.com/v1/orgs/$ORG_ID/openapi
+```json
+{"slug": "<spec-name>", "source": {"text": "<contents of openapi.yaml>"}}
 ```
 
 Create or replace a spec by slug with `PUT /v1/orgs/{orgId}/openapi/{specSlug}` and body `{"source": {"url": ...}}` or `{"source": {"text": ...}}` (`createOrUpdateOpenAPISpecBySlug`). Don't use `PATCH` for this: `PATCH .../openapi/{specSlug}` only changes the spec's visibility (`updateOpenAPISpecBySlug`).
@@ -295,40 +275,6 @@ paths:
 
 ## Automate with CI/CD
 
-Publish the spec from any pipeline with the CLI. Set `GITBOOK_TOKEN` as a secret, then run `openapi publish` against a file (generated during the build) or a URL (forces a refresh after a release).
+Publish the spec from any pipeline with the GitBook CLI: run `gitbook openapi publish --spec <spec-name> --organization <organization-id>` against a file (generated during the build) or a URL (forces a refresh after a release). The pipeline needs a GitBook personal access token stored as one of its secrets. `gitbook login` opens a browser, so it doesn't work in CI, over SSH, or in agent sandboxes.
 
-```bash
-export GITBOOK_TOKEN=<api-token>
-gitbook openapi publish \
-  --spec <spec-name> \
-  --organization <organization-id> \
-  example.openapi.yaml
-```
-
-GitHub Actions example, triggered on spec changes to `main`:
-
-```yaml
-name: Publish OpenAPI to GitBook
-on:
-  push:
-    branches: ["main"]
-    paths: ["**/*.yaml", "**/*.yml", "**/*.json"]
-  workflow_dispatch:
-jobs:
-  publish:
-    runs-on: ubuntu-latest
-    env:
-      GITBOOK_TOKEN: ${{ secrets.GITBOOK_TOKEN }}
-      GITBOOK_SPEC_NAME: ${{ vars.GITBOOK_SPEC_NAME }}
-      GITBOOK_ORGANIZATION_ID: ${{ vars.GITBOOK_ORGANIZATION_ID }}
-    steps:
-      - uses: actions/checkout@v4
-      - name: Publish spec to GitBook
-        run: |
-          npx -y @gitbook/cli@latest openapi publish \
-            --spec "$GITBOOK_SPEC_NAME" \
-            --organization "$GITBOOK_ORGANIZATION_ID" \
-            <path_to_spec>
-```
-
-Authenticate the CLI with `gitbook auth --token <token>` (or set `GITBOOK_TOKEN`). `gitbook login` opens a browser, so it doesn't work in CI, over SSH, or in agent sandboxes.
+For the token setup and a complete GitHub Actions workflow, point the user to GitBook's guide: https://gitbook.com/docs/api-references/guides/support-for-ci-cd-with-api-blocks.
