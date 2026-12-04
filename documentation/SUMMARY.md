@@ -238,3 +238,4 @@
   * [Create & Manage Change Requests](skill/cr-create.md)
   * [Review Change Requests](skill/cr-review.md)
   * [Build an Integration](skill/build-integration.md)
+  * [Document a Code Change](skill/document-code-change.md)
