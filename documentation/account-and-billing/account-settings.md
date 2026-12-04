@@ -79,7 +79,7 @@ On this page you can manage and create personal access tokens for the [GitBook A
 2. Enter a **Label** so you can recognize the token later.
 3. Choose its **Access**: **Read & write** (the default) or **Read only**. Choose read only unless the token needs to make changes.
 4. Choose an **Expiration**: 7, 30, 60, or 90 days, a **Custom** date, or **No expiration**. New tokens expire after 90 days by default.
-5. Optionally, click **Add rule** under **IP restrictions**, choose **Allow** or **Deny**, and enter an IP address or CIDR range. [Learn more about IP restrictions](https://app.gitbook.com/s/2SyQSbIa1iYS7z6Dx5di/gitbook-api/authentication#restrict-a-token-by-ip-address).
+5. Optionally, click **Add rule** under **IP restrictions**, choose **Allow** or **Deny**, and enter an IP address or CIDR range. [Learn more about IP restrictions](../../developers/gitbook-api/authentication.md#restrict-a-token-by-ip-address).
 6. Create the token and store it somewhere secure.
 
 If you choose **No expiration**, GitBook warns you that the token will never expire, and that anyone who obtains it keeps access until you delete it. Set an expiration date unless you have a strong reason not to, such as a long-running integration that’s hard to update.

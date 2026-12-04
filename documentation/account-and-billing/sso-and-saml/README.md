@@ -8,36 +8,32 @@ Control organization access with email domains or SAML single sign-on (SSO). Con
 
 ## Single sign-on via email domain
 
-Add email domains to let people with matching verified email addresses join your organization when they sign in.
+Add a domain to let people with matching email addresses join your organization when they sign in.
 
-To configure email domains:
+To add a domain:
 
-1. In the organization menu, click **Settings**.
-2. Under **Organization**, select **Access**.
-3. Under **Allowed email domains**, add each domain you want to allow, such as `mycompany.com`.
-4. Under **New members**, choose the **Default role** for people who join automatically.
+1. In **Settings → Access → Domains**, select **Add domain**.
+2. Enter the domain, such as `mycompany.com`.
+3. Add a DNS TXT record with the **Name** and **Value** that GitBook shows. The value starts with `gitbook-verification=`.
+4. Select **Check again**.
+
+The domain status is **Pending** until GitBook finds the record. DNS changes can take up to 48 hours. When GitBook finds the record, the status becomes **Verified**.
+
+![The Access page in organization settings, with a verified domain, an Okta identity provider connection, and the Enforce SSO login switch.](../../.gitbook/assets/11-access-management-configured.png)
+
+Each domain has an **Auto-join** switch. It lets anyone signing in with an email address on that domain automatically join the organization. Each domain has its own **Role** and **Team**. Auto-join doesn’t work until the domain is verified.
 
 Only work email domains are accepted. Personal email domains, such as `gmail.com`, can’t be added.
 
-<figure><img src="../../.gitbook/assets/25_01_10_sso.svg" alt="The Access management settings showing allowed email domains, the default role for new members, and the option to register a SAML identity provider"><figcaption><p>Set up SSO for your organization.</p></figcaption></figure>
-
-{% hint style="info" %}
-The default role also applies to members who join through your identity provider. You can change a member’s role at any time under **Organization → Members**.
-{% endhint %}
+In **Settings → Access → New members**, set the **Default role** for new members who join automatically through an allowed email domain or the identity provider.
 
 ### Verify your domain
 
-Adding an allowed email domain doesn’t verify that your organization owns it. To verify ownership, an organization admin verifies the domain in **Settings → Access**. After verification, other organizations can’t use that domain.
+Adding a domain doesn’t verify that your organization owns it. To verify ownership, an organization admin verifies the domain in **Settings → Access**. After verification, other organizations can’t use that domain.
 
 Domain verification helps prevent people with your company email domain from creating or joining a separate organization. This avoids duplicate-organization sign-in and review confusion.
 
 Verifying a domain doesn’t replace or override your identity provider (IdP) or SSO configuration. It only stops other organizations from adding or claiming the domain.
-
-To claim a domain exclusively for your organization:
-
-1. Add the domain under **Allowed email domains**.
-2. If you don’t want people with that domain to join automatically, turn off auto-join.
-3. Verify the domain.
 
 ## SAML single sign-on
 
@@ -59,36 +55,38 @@ You must be an [organization admin](../../collaborate/member-management/roles.md
 
 To configure SAML:
 
-1. In the organization menu, click **Settings**.
-2. Under **Organization**, select **Access**.
-3. Under **SAML**, click **Register identity provider** and enter the details from your IdP.
-4. Associate each verified email domain with the identity provider.
-5. Save the configuration, then share the SSO sign-in URL with your members.
+1. In **Settings → Access → Identity providers**, select **Add identity provider**.
+2. Enter a **Name**. Members see this name on the sign-in button.
+3. Choose **Okta**, **Entra ID**, or **Other IdP**, then select **Set up**.
+4. Choose the **Email domains**. You can select only verified domains.
+5. Under **SAML sign-in**, select **Set up**.
+6. Copy the **ACS URL**, **Entity ID**, **Name ID format**, and optional **Start URL** into your identity provider.
+7. Under “Then paste the details from” your provider, enter the **Single sign-on URL** and **Issuer (entity ID)**. Upload the **X.509 certificate** as a `.cer`, `.cert`, `.crt`, `.key`, or `.pem` file.
+8. Select **Save**.
 
-Associating a verified domain covers it with your organization’s SSO configuration. It also limits the identity provider to your domains: if your IdP were ever compromised, it couldn’t be used to create sessions for users from other domains. Registering an identity provider doesn’t verify domain ownership.
+![The Set up SAML sign-in dialog for Okta with the single sign-on URL, issuer, and certificate filled in.](../../.gitbook/assets/09-okta-saml-setup-filled.png)
 
-GitBook doesn't send an announcement email after you save the configuration.
+The setup buttons stay disabled until you choose a verified domain. GitBook shows “Add a verified email domain first.”
 
-{% hint style="info" %}
-Organization admins can still sign in with non-SSO methods, even with **Enforce SSO** enabled. You might still see Google, GitHub, or email options.
+SAML sign-in shows **Pending** with “Waiting for the first sign-in.” It shows **Ready** after the first member signs in. To check the setup, select **Test sign-in** in the connection menu.
 
-This prevents a lockout from your organization after a bad SSO setup. Admins can always sign in and remove or fix SSO settings.
-{% endhint %}
+Below the **Identity providers** table, use the **Login URL** to let your team sign in. Select **Copy** to copy it.
 
-You need these details from your IdP:
-
-* **Label** — displayed on the sign-in page.
-* **Entity ID**.
-* **Single Sign On URL**.
-* **X.509 certificate** — include the complete certificate.
-
-### Set up the IdP <a href="#setup-on-the-idp" id="setup-on-the-idp"></a>
-
-Most SAML 2.0-compliant IdPs need service provider details. In GitBook, open **Settings → Organization → Access** and find the values for your organization under **SAML**.
-
-Copy those values into your IdP to finish the SAML configuration.
+Each connection has a **Default role** and **Default team** for people who join through it. GitBook sets the role when they join and doesn’t update it afterward.
 
 GitBook needs the **NameID** to contain the member’s email address. Use `urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress` for the NameID format. Many IdPs offer this format as **EMAIL**.
+
+### Enforce SSO login
+
+**Enforce SSO login** requires members to sign in through SAML. Organization admins can still use other sign-in methods.
+
+The switch is off and disabled until a connection exists. Before you enable it, sign in with SSO to verify the SAML configuration. Until your account is linked to SSO, the panel shows a **Sign in with** button for your provider.
+
+GitBook pauses enforcement and shows a warning in these situations:
+
+* Your plan doesn’t include SAML.
+* No connection has an active SAML setup.
+* No enabled organization admin has linked their account through SSO.
 
 ### Custom attributes
 

@@ -1,12 +1,15 @@
 ---
-hidden: true
 name: write-docs
 metadata:
-  version: "1.0"
-description: "Write, author, edit, and format GitBook documentation pages in Git-synced repos, IDEs, or any text editor. Use whenever a task involves creating or editing a GitBook markdown page, writing or updating a README.md or SUMMARY.md, inserting a hint, tab, stepper, card, or other GitBook block, configuring page frontmatter or layout options, setting up variables or expressions, or formatting content for GitBook outside the GitBook UI."
+  version: '1.0'
+description: >-
+  Write, author, edit, and format GitBook documentation pages in Git-synced
+  repos, IDEs, or any text editor. Use whenever a task involves creating or
+  editing a GitBook markdown page, writing or updating
+hidden: true
 ---
 
-# Write GitBook docs
+# Write & Edit Docs
 
 ### When to Use This Skill
 
@@ -93,26 +96,26 @@ layout:
 
 ### When to Use Which Block
 
-| Need | Use | Why |
-|---|---|---|
-| Sequential, ordered instructions | `{% stepper %}` | Clear step progression |
-| Alternative options (languages, platforms) | `{% tabs %}` | User chooses without page clutter |
-| Optional or detailed information | `<details>` | Keeps page scannable |
-| Important warnings or tips | `{% hint %}` | Colored callout (info/warning/danger/success) |
-| Side-by-side comparisons | `{% columns %}` | Parallel layout (max 2 columns) |
-| Timeline or changelog | `{% updates %}` | Dated entries with tag filtering |
-| Visual navigation cards | `<table data-view="cards">` | Clickable card grid |
-| Downloadable files | `{% file %}` | File with caption |
-| Call-to-action links | `<a class="button">` | Primary or secondary button |
-| Reusable content across pages | `{% include %}` | Single source of truth |
-| Dynamic content | `<code class="expression">` | Renders variable values |
+| Need                                       | Use                         | Why                                           |
+| ------------------------------------------ | --------------------------- | --------------------------------------------- |
+| Sequential, ordered instructions           | `{% stepper %}`             | Clear step progression                        |
+| Alternative options (languages, platforms) | `{% tabs %}`                | User chooses without page clutter             |
+| Optional or detailed information           | `<details>`                 | Keeps page scannable                          |
+| Important warnings or tips                 | `{% hint %}`                | Colored callout (info/warning/danger/success) |
+| Side-by-side comparisons                   | `{% columns %}`             | Parallel layout (max 2 columns)               |
+| Timeline or changelog                      | `{% updates %}`             | Dated entries with tag filtering              |
+| Visual navigation cards                    | `<table data-view="cards">` | Clickable card grid                           |
+| Downloadable files                         | `{% file %}`                | File with caption                             |
+| Call-to-action links                       | `<a class="button">`        | Primary or secondary button                   |
+| Reusable content across pages              | `{% include %}`             | Single source of truth                        |
+| Dynamic content                            | `<code class="expression">` | Renders variable values                       |
 
 **Variable scope:**
 
-| If variable is... | Define in... | Access with... |
-|---|---|---|
+| If variable is...          | Define in...          | Access with...            |
+| -------------------------- | --------------------- | ------------------------- |
 | Used across multiple pages | `/.gitbook/vars.yaml` | `space.vars.variableName` |
-| Specific to one page | Frontmatter `vars:` | `page.vars.variableName` |
+| Specific to one page       | Frontmatter `vars:`   | `page.vars.variableName`  |
 
 ### Working with Existing Content
 
@@ -162,25 +165,17 @@ When GitBook is synced with Git, changes flow in both directions — Git changes
 
 #### Previewing a pushed branch
 
-The two-link rule below covers content pushed through a change request. When you push
-through **Git** instead, the equivalent is the commit status: opening a pull/merge request —
-or pushing to a branch that already has one — makes GitBook import that branch and post a
-status linking a preview of the rendered site. **Give the user that link whenever you push
-docs changes, without being asked.** Read it off the commit status rather than building a
-URL: the revision id is minted at import time and can't be derived from the branch or the PR,
-and every push mints a new one, so an earlier link goes stale. See
-`references/git-sync-previews.md` for the GitHub and GitLab commands and what to do while the
-import is still running.
+The two-link rule below covers content pushed through a change request. When you push through **Git** instead, the equivalent is the commit status: opening a pull/merge request — or pushing to a branch that already has one — makes GitBook import that branch and post a status linking a preview of the rendered site. **Give the user that link whenever you push docs changes, without being asked.** Read it off the commit status rather than building a URL: the revision id is minted at import time and can't be derived from the branch or the PR, and every push mints a new one, so an earlier link goes stale. See `references/git-sync-previews.md` for the GitHub and GitLab commands and what to do while the import is still running.
 
 #### Choosing Git Sync vs. a change-request content push
 
-When a space has Git Sync configured and you have (or can get) a local checkout of the synced repo, **prefer editing the files directly and committing/pushing** — Git Sync propagates the change to GitBook. This holds even in an MCP session where a change-request content-push tool (e.g. `updateChangeRequestContent`) is available and connected: the tool being one call away isn't a reason to bypass Git as the source of truth. An agent that discovers it *can* push straight into a CR should still check whether Git Sync is set up and reachable before doing so.
+When a space has Git Sync configured and you have (or can get) a local checkout of the synced repo, **prefer editing the files directly and committing/pushing** — Git Sync propagates the change to GitBook. This holds even in an MCP session where a change-request content-push tool (e.g. `updateChangeRequestContent`) is available and connected: the tool being one call away isn't a reason to bypass Git as the source of truth. An agent that discovers it _can_ push straight into a CR should still check whether Git Sync is set up and reachable before doing so.
 
 Reach for the change-request content-push path instead (the `updateChangeRequestContent` operation via the MCP's `invoke_operation`, or the REST `POST .../change-requests/<cr>/content` endpoint — see the `cr-create` skill) when:
 
-- the space has no Git Sync configured yet (e.g. a brand-new space still mid-setup),
-- there's no local Git checkout available in the current environment (no filesystem access to the synced repo), or
-- the change is small and targeted (a typo, one paragraph, one field) — opening a CR is proportionate, and a full clone/commit/push cycle isn't worth it for that.
+* the space has no Git Sync configured yet (e.g. a brand-new space still mid-setup),
+* there's no local Git checkout available in the current environment (no filesystem access to the synced repo), or
+* the change is small and targeted (a typo, one paragraph, one field) — opening a CR is proportionate, and a full clone/commit/push cycle isn't worth it for that.
 
 For anything larger — a new page tree, a multi-page rewrite, a migration — prefer Git Sync, even if that means pausing to confirm the repo is cloned locally first. Don't default to the change-request tool just because it's the first one that worked.
 
@@ -190,12 +185,12 @@ When the space API shows `editMode: "locked"` and `gitSync` is configured/active
 
 **Rules for locked + synced spaces:**
 
-- **Prefer git push** for content and structure when you have a checkout of the synced repo (same preference as above). Change requests still work for small targeted edits when a checkout is unavailable.
-- **Do not call** `POST /spaces/{spaceId}/git/import` or `…/git/export` when Git Sync is already configured — those endpoints return **400** (`Cannot use git API when space has a git sync configured`). The managed sync webhook handles import/export.
-- **After `git push`**, wait for the webhook import to finish. Poll space Git Sync status (e.g. `GET /spaces/{spaceId}/git/info` → `operation.state` / `direction`) rather than assuming the published site updated instantly. See `references/git-sync-previews.md` for branch-preview timing.
-- **Space variables** live in `/.gitbook/vars.yaml` (or the Library UI). They are **not** settable via change-request content ops (`updateChangeRequestContent` has no variables change). Push `vars.yaml` through Git Sync (or edit in the UI).
-- **Expressions:** published `.md` keeps `<code class="expression">…</code>` as source and does **not** inline resolved values. To verify variables/expressions rendered, check published **HTML**, the site preview, or the GitBook UI — not the `.md` export alone.
-- **Bidirectional sync:** merging a change request can export back to the GitHub/GitLab repo. Pull (or keep a clean working tree) before more local commits so Git Sync export does not clobber WIP.
+* **Prefer git push** for content and structure when you have a checkout of the synced repo (same preference as above). Change requests still work for small targeted edits when a checkout is unavailable.
+* **Do not call** `POST /spaces/{spaceId}/git/import` or `…/git/export` when Git Sync is already configured — those endpoints return **400** (`Cannot use git API when space has a git sync configured`). The managed sync webhook handles import/export.
+* **After `git push`**, wait for the webhook import to finish. Poll space Git Sync status (e.g. `GET /spaces/{spaceId}/git/info` → `operation.state` / `direction`) rather than assuming the published site updated instantly. See `references/git-sync-previews.md` for branch-preview timing.
+* **Space variables** live in `/.gitbook/vars.yaml` (or the Library UI). They are **not** settable via change-request content ops (`updateChangeRequestContent` has no variables change). Push `vars.yaml` through Git Sync (or edit in the UI).
+* **Expressions:** published `.md` keeps `<code class="expression">…</code>` as source and does **not** inline resolved values. To verify variables/expressions rendered, check published **HTML**, the site preview, or the GitBook UI — not the `.md` export alone.
+* **Bidirectional sync:** merging a change request can export back to the GitHub/GitLab repo. Pull (or keep a clean working tree) before more local commits so Git Sync export does not clobber WIP.
 
 #### Two links are mandatory whenever a change request is involved
 
@@ -218,9 +213,9 @@ This has already failed silently in practice: an edit was pushed and merged with
 
 Load these on demand when the task requires deeper detail:
 
-- `references/blocks.md` — full syntax and worked examples for every GitBook block type: tabs, steppers, hints, expandable, columns, updates, cards, embeds, files, buttons, icons, reusable content, and OpenAPI blocks. **Load when authoring non-trivial pages or when the quick-reference above isn't enough.**
-- `references/frontmatter.md` — all frontmatter fields with descriptions, YAML quoting rules, cover images, adaptive content (`if:`), and the variables/expressions deep-dive. **Load when configuring page layout, covers, conditional visibility, or variables.**
-- `references/markdown.md` — standard markdown, code blocks with titles, math/TeX, Mermaid diagram types and examples, and SVG handling quirks. **Load when working with diagrams, math, or SVG assets.**
-- `references/configuration.md` — `.gitbook.yaml` options, the `.gitbook/` directory structure (assets, includes, vars, tags), and SUMMARY.md grammar rules in full. **Load when setting up a space, adding redirects, or authoring/editing SUMMARY.md.**
-- `references/git-sync-serialisation.md` — what GitBook rewrites when it exports a space back to the repo: `description:` scalar style, cross-space link URL form, block re-serialisation, and the rule that you lint for validity rather than for form. **Load when a Git Sync diff contains changes nobody made by hand, or before writing any check or build step that validates docs frontmatter or links.**
-- `references/git-sync-previews.md` — getting a preview link for a branch pushed through Git Sync: reading the GitBook commit status on GitHub and GitLab, telling the site preview from the editor diff, and handling an import that's still running. **Load whenever you push docs changes to a branch with a pull/merge request open.**
+* `references/blocks.md` — full syntax and worked examples for every GitBook block type: tabs, steppers, hints, expandable, columns, updates, cards, embeds, files, buttons, icons, reusable content, and OpenAPI blocks. **Load when authoring non-trivial pages or when the quick-reference above isn't enough.**
+* `references/frontmatter.md` — all frontmatter fields with descriptions, YAML quoting rules, cover images, adaptive content (`if:`), and the variables/expressions deep-dive. **Load when configuring page layout, covers, conditional visibility, or variables.**
+* `references/markdown.md` — standard markdown, code blocks with titles, math/TeX, Mermaid diagram types and examples, and SVG handling quirks. **Load when working with diagrams, math, or SVG assets.**
+* `references/configuration.md` — `.gitbook.yaml` options, the `.gitbook/` directory structure (assets, includes, vars, tags), and SUMMARY.md grammar rules in full. **Load when setting up a space, adding redirects, or authoring/editing SUMMARY.md.**
+* `references/git-sync-serialisation.md` — what GitBook rewrites when it exports a space back to the repo: `description:` scalar style, cross-space link URL form, block re-serialisation, and the rule that you lint for validity rather than for form. **Load when a Git Sync diff contains changes nobody made by hand, or before writing any check or build step that validates docs frontmatter or links.**
+* `references/git-sync-previews.md` — getting a preview link for a branch pushed through Git Sync: reading the GitBook commit status on GitHub and GitLab, telling the site preview from the editor diff, and handling an import that's still running. **Load whenever you push docs changes to a branch with a pull/merge request open.**
