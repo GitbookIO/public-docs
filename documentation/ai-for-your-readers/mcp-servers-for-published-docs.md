@@ -185,7 +185,7 @@ The `askQuestion` tool uses your site’s AI, so it’s only available when AI i
 
 Use the endpoint from [Choose the right endpoint](mcp-servers-for-published-docs.md#choose-the-right-endpoint).
 
-The MCP server gives read-only access to your published docs.
+The MCP server gives read-only access to your published docs. The one exception is the `sendFeedback` tool, which lets an AI agent report a problem it finds on a page, such as outdated or contradictory content, so your team can fix it. It never changes your content.
 
 Hidden pages remain available through MCP. Hiding a page only removes it from the published table of contents.
 
