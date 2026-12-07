@@ -212,6 +212,23 @@ hidden: true
 Hiding **Page title** or **Page description** only hides the page header in published content. It doesn't remove headings inside the page body. Learn more about heading levels in Headings.
 {% endhint %}
 
+#### Expand sub-pages
+
+By default, the published table of contents shows a page's sub-pages only while a reader is on that page or one of its sub-pages. To show them from the start, so readers see what a section contains without opening it:
+
+1. Open **Page options → Visibility**.
+2. Turn on **Expand sub-pages**.
+3. Publish your changes.
+
+Readers can still collapse the page in the table of contents. Page groups are already expanded by default.
+
+If you're using Git Sync, the setting is stored in the page front matter:
+
+<pre class="language-markdown" data-title="page.md"><code class="lang-markdown">---
+expanded: true
+<strong>---
+</strong></code></pre>
+
 #### Search keywords
 
 Search keywords are extra terms that help readers find a page in your site’s search. Add the words readers type that don’t appear in the page’s title or text, such as an old product name, a synonym, or an abbreviation.
