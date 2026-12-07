@@ -15,7 +15,7 @@ It wraps the GitBook API as a set of commands, so you can list organizations, in
 The CLI is built for two kinds of use:
 
 * **Human-driven** — you type commands in your terminal to look things up, script one-off tasks, or manage integrations by hand. Output is formatted for readability in an interactive shell.
-* **Agentic coding** — an AI coding agent (Claude Code, Codex, Cursor, and similar) runs the CLI on your behalf as part of a larger task. Machine-readable output (`--json`) and predictable command structure make it easy for an agent to call commands, parse results, and chain them together.
+* **Agentic coding** — an AI coding agent, such as Claude Code, Codex, or Grok Build (formerly Cursor), runs the CLI on your behalf as part of a larger task. Machine-readable output (`--json`) and predictable command structure make it easy for an agent to call commands, parse results, and chain them together.
 
 {% hint style="info" %}
 If you want an AI agent to create and edit content through GitBook’s API using a purpose-built protocol, see [GitBook MCP](gitbook-mcp.md). The CLI is a good fit when you want scriptable commands, integration development, or an agent that already works comfortably in a terminal.

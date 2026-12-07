@@ -18,23 +18,10 @@ There's more than one way to drive GitBook — GitBook's MCP server and the REST
 
 The steps in this skill are described as outcomes ("list the orgs", "create the site", "add a section") rather than tied to one transport, so they apply whichever you use. If GitBook MCP tools are connected, call those directly — their own schemas describe their parameters. If you're on the REST API path instead, the exact endpoints, request bodies, and expected responses for each step are in `references/api-cheatsheet.md`.
 
-- **GitBook MCP** — covers the same capabilities described below, but most writes go through `invoke_operation` (find the operation with `search`, inspect with `describe_operation`) rather than named tools. If it isn't connected yet and the task is substantial enough to benefit (a full site build, ongoing restructuring — not a one-off tweak), offer to set it up: `claude mcp add --transport http gitbook-mcp https://mcp.gitbook.com/mcp` (then `/mcp` to complete OAuth sign-in — or append `--header "Authorization: Bearer $GITBOOK_TOKEN"` to skip the browser flow). Codex equivalent: `codex mcp add gitbook-mcp --url https://mcp.gitbook.com/mcp`. Note: this is a different server from GitBook's separate, read-only "published docs" MCP, which only exposes already-published content.
-- **REST API** (`https://api.gitbook.com/v1`) — the fallback when MCP isn't connected, or for anything MCP doesn't cover. Needs `GITBOOK_TOKEN` as a bearer header on every request.
+- **GitBook MCP** — covers the same capabilities described below, but most writes go through `invoke_operation` (find the operation with `search`, inspect with `describe_operation`) rather than named tools. If it isn't connected yet and the task is substantial enough to benefit (a full site build, ongoing restructuring — not a one-off tweak), offer to set it up: `claude mcp add --transport http gitbook-mcp https://mcp.gitbook.com/mcp` (then `/mcp` to sign in with OAuth). Codex equivalent: `codex mcp add gitbook-mcp --url https://mcp.gitbook.com/mcp`. Note: this is a different server from GitBook's separate, read-only "published docs" MCP, which only exposes already-published content.
+- **REST API** (`https://api.gitbook.com/v1`) — the fallback when MCP isn't connected, or for anything MCP doesn't cover. It requires a GitBook personal access token, created at https://app.gitbook.com/account/developer (see https://gitbook.com/docs/developers/gitbook-api/authentication).
 
-The same personal access token (from https://app.gitbook.com/account/developer) works as the bearer token for both. MCP additionally supports OAuth as a friendlier alternative to pasting a token.
-
-**If you end up needing a token** (REST API path, or MCP without OAuth), check for it at the start of the session:
-
-```bash
-[ -n "$GITBOOK_TOKEN" ] && echo "Token found" || echo "GITBOOK_TOKEN is not set"
-```
-
-If `GITBOOK_TOKEN` is not set, ask the user directly:
-1. Tell them they need a GitBook personal access token. Direct them to **https://app.gitbook.com/account/developer** to create one.
-2. Ask them to paste the token into the conversation. Immediately export it as an environment variable (`export GITBOOK_TOKEN=<pasted value>`) and don't repeat it back in your response.
-3. Do not proceed with any API calls until the token is confirmed present in the environment.
-
-Never write the token to a file, never echo it back in a response, never commit it.
+Never write a token to a file, never echo it back in a response, never commit it.
 
 ## The fundamental constraint
 
@@ -481,7 +468,7 @@ This is the part that has to feel polished. Once the repo is pushed and the site
 
 ## Reference files
 
-- `references/api-cheatsheet.md` — the complete set of API calls used by this skill, with curl-style request bodies and expected responses
+- `references/api-cheatsheet.md` — the complete set of API operations used by this skill, with request bodies and expected responses
 - `references/site-structure-design.md` — heuristics and worked examples for going from raw inputs to a space/section/page plan
 - `references/migration-from-other-platforms.md` — pre-flight, source-platform mappings (Mintlify, Docusaurus, GitBook v1, RTD), anchor-pages strategy, format-pass, internal-link sweep. **Read this before any migration build, not after.**
 - `references/block-ecosystem.md` — which GitBook block to reach for in which content situation, with a decision table and worked examples (Updates, Mermaid, OpenAPI auto-gen, layout flags, card-tables, conditional content, includes, vars). **Read this before generating any non-trivial page.**
@@ -492,4 +479,4 @@ This is the part that has to feel polished. Once the repo is pushed and the site
 - `references/example-site/customization.json` — the customization export from that site, illustrating a complete real-world branding payload
 - `references/example-site/structure.json` — the structure export, showing sections, section-groups, and multi-language site-spaces (English git-synced + auto-translated)
 
-For token auth, the MCP Bearer header and the published-docs MCP, see `references/mcp-and-api-auth.md`.
+For MCP setup, the REST API and the published-docs MCP, see `references/mcp-and-api-auth.md`.

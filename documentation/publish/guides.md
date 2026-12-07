@@ -52,10 +52,10 @@ This guide covers audience settings, share links, and authenticated access.
 
 <summary>How do I measure docs site performance?</summary>
 
-Site insights show how visitors use your documentation and where they need help.
+Site analytics shows how visitors use your documentation and where they need help.
 
 This guide covers traffic, page feedback, search, and AI questions.
 
-<button type="button" class="button secondary" data-action="ask" data-query="How do I measure my GitBook docs site performance? Show me how to use site insights to review traffic, page feedback, search, and AI questions. Include links to the relevant docs pages." data-icon="gitbook-assistant">Open guide</button>
+<button type="button" class="button secondary" data-action="ask" data-query="How do I measure my GitBook docs site performance? Show me how to use site analytics to review traffic, page feedback, search, and AI questions. Include links to the relevant docs pages." data-icon="gitbook-assistant">Open guide</button>
 
 </details>

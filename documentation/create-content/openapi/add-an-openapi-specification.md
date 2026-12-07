@@ -2,6 +2,8 @@
 description: >-
   Learn how to add and update an OpenAPI specification in the GitBook app or
   from the CLI
+keywords:
+  - swagger
 ---
 
 # Add an OpenAPI specification

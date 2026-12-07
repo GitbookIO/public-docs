@@ -26,10 +26,6 @@ Sections support both editorial workflows and security. Because GitBook enforces
 
 ### Known limitations
 
-#### Integrations
-
-Blocks provided by integrations are not supported in reusable content. This is because integrations in GitBook are installed per section, and limiting access ensures that third-party integrations only have the permissions you grant. Referencing reusable content across sections would break this security boundary.
-
 #### Search
 
 Currently, reusable content only appears in search results within its parent section. We're actively working to remove this limitation so that reusable content shows up in search results wherever it's referenced.
@@ -73,6 +69,10 @@ Once detached, any changes you make to the block(s) will not be reflected across
 You can delete reusable content from your section entirely, if you wish. Find the reusable content in the page's table of contents, then open the **Actions menu** <picture><source srcset="../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture> next to the content you'd like to delete, and select **Delete**.
 
 Deleting reusable content will **delete it from all pages it is used in**. This action cannot be undone.
+
+## With the API
+
+You can also create, update, and delete reusable content in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request).
 
 ## Syncing with GitHub & GitLab
 

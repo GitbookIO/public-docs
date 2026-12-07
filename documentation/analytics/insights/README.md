@@ -8,7 +8,7 @@ Site analytics gives you information on the content you’ve published and how i
 
 * [traffic.md](traffic.md "mention"): the people reading your site, the pages they land on, what they search for, and the feedback they leave.
 * [agents-and-mcp.md](agents-and-mcp.md "mention"): the LLMs, coding agents, and crawlers reading your site through Markdown, `llms.txt`, and your site’s MCP server.
-* [ai-insights.md](ai-insights.md "mention"): what your visitors ask GitBook Assistant, and how well your content answers them.
+* [ai-insights.md](ai-insights.md "mention"): what your visitors ask AI Assistant, and how well your content answers them.
 
 To open a report, go to **Analyze** in your site’s sidebar. You can also see a top-level overview of your analytics on your site’s **Overview** screen, with a globe that shows views in the last hour by location.
 
@@ -26,7 +26,7 @@ Sites using [adaptive content](../../publish/adaptive-content/enabling-adaptive-
 
 ## Time periods and comparisons
 
-Use the time filter in any report to switch between the last 24 hours, 7 days, 30 days, or 3 months. Click **Custom range** to pick your own period in the calendar. Reports include today’s data as it arrives.
+Use the time filter in any report to switch between the last 24 hours, 7 days, 30 days, or 3 months. Click **Custom range** to pick your own period in the calendar. Reports end with the last full day, in UTC, rather than including today’s partial data. When a range covers only part of a week or month, its label shows how many days it includes.
 
 Each figure at the top of a report compares itself to the period before, so you can see what’s moving without setting anything up. To compare a whole report, open the comparison picker next to the time filter and choose **Previous period** or **Same period last year**. With a comparison on, the report changes in three ways:
 
@@ -72,7 +72,7 @@ Anyone with access to the site can view its analytics — including readers, rev
 
 <summary>Where did Search, Pages &#x26; feedback, MCP, Ask AI, and Broken URLs go?</summary>
 
-They’re still here, grouped with the audience they belong to. Search and page feedback are part of [traffic.md](traffic.md "mention"), MCP activity is part of [agents-and-mcp.md](agents-and-mcp.md "mention"), and Ask AI questions are part of [ai-insights.md](ai-insights.md "mention"). The Broken URLs report is part of [broken-links.md](../broken-links.md "mention"), under **Improve**, next to the redirects GitBook suggests for those URLs.
+They’re still here, grouped with the audience they belong to. Search now has its own **Search** report, and page feedback is reported alongside the other reader reports under **Analyze**. MCP activity is part of [agents-and-mcp.md](agents-and-mcp.md "mention"), and Ask AI questions are part of [ai-insights.md](ai-insights.md "mention"). The Broken URLs report is part of [broken-links.md](../broken-links.md "mention"), under **Improve**, next to the redirects GitBook suggests for those URLs.
 
 </details>
 

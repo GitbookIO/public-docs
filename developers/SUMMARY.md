@@ -62,7 +62,7 @@
           kind: openapi
           spec: gitbook
     ```
-* [Authentication](gitbook-api/authentication.md)
+* [Authentication and API tokens](gitbook-api/authentication.md)
 * [Rate limiting](gitbook-api/rate-limiting.md)
 * [Pagination](gitbook-api/pagination.md)
 * [Errors](gitbook-api/errors.md)

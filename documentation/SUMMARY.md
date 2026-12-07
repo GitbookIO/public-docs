@@ -7,7 +7,7 @@
 
 * [Quickstart](getting-started/quickstart.md)
 * [LLM-ready docs](getting-started/llm-ready-docs.md)
-* [Migrate to GitBook](getting-started/import.md)
+* [Import and migrate to GitBook](getting-started/import.md)
 
 ## Create content
 
@@ -31,7 +31,7 @@
   * [Code blocks](create-content/blocks/code-block.md)
   * [Files](create-content/blocks/insert-files.md)
   * [Images](create-content/blocks/insert-images.md)
-  * [Embedded URLs](create-content/blocks/embed-a-url.md)
+  * [Embed a URL](create-content/blocks/embed-a-url.md)
   * [Tables](create-content/blocks/table.md)
   * [Cards](create-content/blocks/cards.md)
   * [Tabs](create-content/blocks/tabs.md)
@@ -51,7 +51,7 @@
   * [Custom blocks](https://app.gitbook.com/s/2SyQSbIa1iYS7z6Dx5di/integrations/quickstart)
 * [Reusable content](create-content/reusable-content.md)
 * [Variables and expressions](create-content/variables-and-expressions.md)
-* [Document an API](create-content/openapi/README.md)
+* [OpenAPI documentation](create-content/openapi/README.md)
   * [Add an OpenAPI specification](create-content/openapi/add-an-openapi-specification.md)
   * [Insert API reference in your docs](create-content/openapi/insert-api-reference-in-your-docs.md)
   * [Extensions reference](create-content/openapi/extensions-reference.md)
@@ -85,7 +85,7 @@
 
 ## Work from your tools <a href="#docs-as-code" id="docs-as-code"></a>
 
-* [GitHub & GitLab Sync](docs-as-code/git-sync/README.md)
+* [Git Sync](docs-as-code/git-sync/README.md)
   * [Enabling GitHub Sync](docs-as-code/git-sync/enabling-github-sync.md)
   * [Enabling GitLab Sync](docs-as-code/git-sync/enabling-gitlab-sync.md)
   * [Content configuration](docs-as-code/git-sync/content-configuration.md)
@@ -205,7 +205,10 @@
 * [Audit logs](account-and-billing/audit-logs/README.md)
   * [Audit log actions](account-and-billing/audit-logs/actions.md)
 * [SSO & SAML](account-and-billing/sso-and-saml/README.md)
-  * [SSO Members vs non-SSO](account-and-billing/sso-and-saml/sso-members-vs-non-sso.md)
+  * [Members vs non-SSO](account-and-billing/sso-and-saml/sso-members-vs-non-sso.md)
+  * [SCIM provisioning](account-and-billing/sso-and-saml/scim-provisioning/README.md)
+    * [Set up SCIM with Okta](account-and-billing/sso-and-saml/scim-provisioning/set-up-scim-with-okta.md)
+    * [Set up SCIM with Microsoft Entra ID](account-and-billing/sso-and-saml/scim-provisioning/set-up-scim-with-microsoft-entra-id.md)
 * [Billing FAQ](account-and-billing/billing-faq/README.md)
   * [Free trials](account-and-billing/billing-faq/free-trial.md)
   * [Payments and invoices](account-and-billing/billing-faq/payments-and-invoices.md)
@@ -235,3 +238,4 @@
   * [Create & Manage Change Requests](skill/cr-create.md)
   * [Review Change Requests](skill/cr-review.md)
   * [Build an Integration](skill/build-integration.md)
+  * [Document a Code Change](skill/document-code-change.md)

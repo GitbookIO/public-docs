@@ -10,6 +10,8 @@ Expandable blocks are helpful in condensing what could otherwise be a lengthy pa
 
 By default, expandable blocks will be collapsed on your published docs site. If you want an expandable block to be expanded by default, open the block’s **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt=""></picture> and choose **Expanded by default**.
 
+Each expandable block has its own anchor link, so you can link readers directly to a specific expandable section on your page.
+
 ### Example
 
 <details open>
@@ -59,8 +61,10 @@ Add your expandable body text here. This expandable is collapsed by default.
 There are some limitations on which blocks you can create inside of an expandable block. You can insert the following types of content into expandable blocks:
 
 * Paragraphs
-* Headings (1, 2, and 3)
+* Headings (1, 2, 3, and 4)
 * Unordered, ordered, and task lists
 * Inline images
+* Files
+* Tabs
 
 To check the full list at any time, start a new line in an expandable block and press `/` to bring up the insert palette.

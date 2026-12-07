@@ -41,12 +41,20 @@ Those are the details you'll use to set your custom domain in your DNS provider.
 Copy the contents of the **Name** and **Target** fields to use in your DNS provider. Each provider is different, so when in doubt, check directly with them how to add this record. You should be able to pick the **Type** of record from a list in your provider.
 
 After adding the record, it might take some time for the changes to propagate. We recommend **waiting at least 1 hour** before moving to the next step. Click **Next** when you are ready.
+
+If you use Cloudflare, set the CNAME to **DNS only** for the simplest setup. If you need Cloudflare's proxy, leave the CNAME **Proxied** and complete the ownership check in the next step.
 {% endstep %}
 
 {% step %}
 #### Finalize your setup
 
-After adding the record and it being propagated, it's time to go live! GitBook will verify the domain and the record you added, and will automatically configure the SSL certificate for your domain.
+Once your DNS changes have propagated, GitBook checks your domain and configures its SSL certificate.
+
+If GitBook shows **Verify domain ownership** for your Cloudflare-proxied domain:
+
+1. In Cloudflare, open **DNS** for your domain and add a **TXT** record. Copy the name and value exactly as shown in GitBook.
+2. Return to GitBook and select **Check again**. If the record is still propagating, wait a few minutes and try again.
+3. After your domain goes live, you can remove the TXT record. Keep the CNAME in place.
 
 Once done, you'll receive a notification and can click **Finish**. You can also close the window if you need, and we'll send you a notification once the process is done on our side.
 {% endstep %}
@@ -70,7 +78,7 @@ Custom domain issues are usually DNS-related. Check your DNS configuration:
 
 1. Verify you created a **CNAME record** (not an A record) pointing to the value GitBook provided.
 2. Ensure you're using the subdomain format (`docs.yoursite.com` or `www.yoursite.com`).
-3. If you use Cloudflare, disable the proxy (orange cloud) — the record must be set to "DNS only".
+3. If the CNAME is **Proxied** in Cloudflare, add the TXT record from the **Verify domain ownership** prompt or switch the CNAME to **DNS only**.
 
 Common DNS issues:
 
@@ -99,7 +107,7 @@ In these cases, we recommend the following:
    If the CNAME record is incorrect, we won't be able to configure the SSL certificate and complete the custom domain setup.
 2. Allow _**at least one hour**_ between configuring the CNAME record and finalizing the custom domain setup.
 3. Verify if the CNAME has propagated. You can try using a third-party DNS lookup tool, such as [WhatsMyDNS](https://www.whatsmydns.net/), to find out what the servers believe to be correct for your correct CNAME record.
-4. If you are using Cloudflare, please confirm that you don’t have the record proxied [as explained here](https://developers.cloudflare.com/fundamentals/setup/manage-domains/pause-cloudflare/#disable-proxy-on-dns-records).
+4. If the CNAME is proxied through Cloudflare, complete the TXT ownership check in GitBook before certificate setup can finish.
 
 </details>
 

@@ -24,9 +24,11 @@ The prompt field supports Markdown, so you can structure longer prompts with hea
 
 ### Prompt options
 
+To change a prompt block's options, open the **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> to the left of the block.
+
 #### Open in AI providers
 
-The **Open in AI providers** setting controls whether the block shows a menu of AI tools that can open the prompt directly.
+The **Open in AI providers** toggle controls whether the block shows a menu of AI tools that can open the prompt directly.
 
 If you enable this setting, readers can open the prompt from the provider menu in published docs.
 
@@ -36,7 +38,7 @@ If you leave this setting unset, GitBook derives its initial value from the site
 
 The **Default visibility** setting controls how much of the prompt readers can see initially.
 
-Choose **Hidden** to hide the prompt. Choose **Partially visible** for a 10-line preview, or **Fully visible** for the full prompt.&#x20;
+Choose **Hidden** to hide the prompt. Choose **Partially visible** for a 10-line preview, or **Fully visible** for the full prompt.
 
 ### Example
 
@@ -69,7 +71,7 @@ Write prompts the same way you want readers to use them:
 On a published page, a prompt block helps readers move faster.
 
 * **Copy prompt** copies the full prompt to the clipboard.
-* **Open in AI providers** shows a provider menu when enabled.
+* When **Open in AI providers** is on, the dropdown next to **Copy prompt** lists the AI tools readers can open the prompt in.
 
 ## Representation in Markdown
 

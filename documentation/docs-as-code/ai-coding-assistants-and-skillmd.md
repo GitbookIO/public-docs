@@ -1,14 +1,16 @@
 ---
 description: >-
-  Add GitBook skills to AI coding assistants like Claude Code, Cursor, or Codex
+  Add GitBook skills to AI coding assistants like Claude Code, Grok Build (formerly Cursor), or Codex
   so they can work with GitBook pages, sites, and workflows
+keywords:
+  - SKILL.md
 ---
 
 # Agent skills
 
 Setting up GitBook for the first time? Point your agent to [Set up GitBook](../setup.md) instead.
 
-GitBook publishes a set of skills in the [gitbook-skills](https://github.com/GitbookIO/gitbook-skills) repository. They teach AI coding assistants how to work with GitBook documentation: writing pages, configuring sites, OpenAPI references, change requests, and integrations. If you use Claude Code, Cursor, Codex, or another coding assistant, add the skills so your agent can use GitBook syntax, blocks, and configuration files correctly.
+GitBook publishes a set of skills in the [gitbook-skills](https://github.com/GitbookIO/gitbook-skills) repository. They teach AI coding assistants how to work with GitBook documentation: writing pages, configuring sites, OpenAPI references, change requests, and integrations. If you use Claude Code, Grok Build, Codex, or another coding assistant, add the skills so your agent can use GitBook syntax, blocks, and configuration files correctly.
 
 This fits well with [Git Sync](git-sync/) workflows — make changes in your repo, commit them, and your docs site updates automatically.
 

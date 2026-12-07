@@ -176,9 +176,14 @@ Buttons are a great way to highlight calls to action or add a search or Ask AI b
 
 ### Button actions
 
-Buttons can do more than link to a URL. You can also turn a button into a search or ask AI Assistant bar — right from the page. These actions work on published pages, too — as you can see from the examples below.
+Buttons can do more than link to a URL. Choose what a button does with its **On click** setting:
 
-You can configure the following actions:
+* **Open URL** — open a page, space, or external URL.
+* **Open search** — run a search query, or show a search input.
+* **Ask AI** — ask a question to the Assistant or AI Search. Add an optional preset question, or leave it blank to show an empty question input.
+* **Select content** — show page content matching a slug. Choose an available slug or enter your own value.
+
+These actions work on published pages, too — as you can see from the examples below.
 
 #### **Add a link button**
 
@@ -188,9 +193,9 @@ Send readers to another page or an external URL:<a href="../../ai-for-your-reade
 
 Open search with an optional preset query: <button type="button" class="button primary" data-action="search" data-icon="magnifying-glass">Search...</button>
 
-#### **Add an Ask AI/GitBook Assistant bar**
+#### **Add an AI Assistant bar**
 
-Open AI Assistant with an optional preset prompt: <button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question...</button>
+Ask the Assistant with an optional preset question: <button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question...</button>
 
 #### **Add a disabled button**
 
@@ -199,13 +204,16 @@ Show a button that’s intentionally inactive:<a class="button primary">Inactive
 ### Create and configure a button
 
 1. Type `/` and choose **Button**.
-2. Click the button to open the **Label** menu.
-3. Choose an action, then set the label and style.
-4. Optional: add a preset search query or Assistant prompt.
+2. Click the button to open the **Edit button** menu.
+3. In **Icon and label**, enter the button's label and optionally choose an icon.
+4. Under **On click**, choose an action, then add its value — for example a URL, a search query, or a preset question.
+5. Choose a **Variant** and a **Size**.
+
+**Variant** uses your site's customization, with **Primary** and **Secondary** styles. **Size** sets how large the button is on your published site. Search and Ask AI inputs support **Medium** and **Large**.
 
 ### Styles
 
-Link and inactive buttons have both primary and secondary styles. Here are a couple of examples:
+Link and inactive buttons have both **Primary** and **Secondary** variants. Here are a couple of examples:
 
 <a href="https://app.gitbook.com/join" class="button primary">Sign up to GitBook</a> <a href="inline.md#annotations" class="button secondary">Go to top</a>
 
