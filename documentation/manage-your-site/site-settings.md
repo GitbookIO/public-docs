@@ -32,6 +32,14 @@ Disabling these cookies also turns off [site analytics](../analytics/insights/) 
 
 <details>
 
+<summary>Published change request previews</summary>
+
+Under **Published previews**, choose whether visitors can preview change requests and historical revisions on your site’s published URLs. New sites have this turned off by default. Signed-in GitBook members can still preview changes. When it’s off, links to a published change request or revision redirect to the site preview.
+
+</details>
+
+<details>
+
 <summary>Unpublish site</summary>
 
 Unpublish your site, but keep its settings and customizations. You can publish your site again at any time.
@@ -139,14 +147,6 @@ Let your visitors export your site as a PDF. See [pdf-export.md](../publish/pdf-
 Choose whether or not visitors to your published content can leave a rating on each page to let you know how they feel about it. They’ll be able to choose a sad, neutral, or happy face.
 
 You can review the results of these ratings by opening [**Analyze → Traffic**](../analytics/insights/traffic.md) in your site’s sidebar, then selecting **Page feedback**.
-
-</details>
-
-<details>
-
-<summary>Published change request previews</summary>
-
-Choose whether links to a published change request or revision show a preview. New sites have this turned off by default. Signed-in members can still preview changes. When a site turns this off, links to a published change request or revision redirect to the site preview.
 
 </details>
 

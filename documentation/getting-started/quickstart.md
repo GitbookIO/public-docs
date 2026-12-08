@@ -28,7 +28,7 @@ If you’re following this guide using GitBook app, continue to the next step.
 {% step %}
 #### Create your account
 
-[Create an account](https://app.gitbook.com/join) to get started with your first documentation site. If you already have an account, you can sign in with a [passkey](../account-and-billing/account-settings.md) from the first sign-in screen, without entering your email.
+[Create an account](https://app.gitbook.com/join) to get started with your first documentation site. If you already have an account, you can sign in with a [passkey](../account-and-billing/account-settings.md#sign-in-with-a-passkey) from the first sign-in screen, without entering your email.
 {% endstep %}
 
 {% step %}

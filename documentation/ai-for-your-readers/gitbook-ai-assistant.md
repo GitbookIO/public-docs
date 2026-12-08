@@ -24,6 +24,12 @@ Try asking the Assistant a question in the box below:
 
 To configure AI Assistant, open **Customize** in the site sidebar and click **AI Assistant**. Here you can enable the Assistant and customize its instructions, welcome message, and suggested questions.
 
+### Limit who can use AI Assistant
+
+Site admins can limit AI Assistant and AI search to visitors who match an [adaptive content](../publish/adaptive-content/) condition. Use this to offer AI answers to the audience you choose, such as your own customers, without opening them to every visitor.
+
+In **Access condition**, enter an expression, for example `visitor.isAuthenticated` to allow only signed-in visitors. Leave it empty to allow every visitor.
+
 ### Add custom instructions
 
 Custom instructions adjust the Assistant's tone of voice and add product-specific knowledge or terminology, so its answers consistently match your wider style.
@@ -31,10 +37,6 @@ Custom instructions adjust the Assistant's tone of voice and add product-specifi
 {% hint style="info" %}
 Custom instructions refine the Assistant's tone and knowledge. They can't override its built-in guardrails.
 {% endhint %}
-
-### Limit who can use AI Assistant
-
-Site admins can limit AI Assistant and AI search to visitors who match an [adaptive content](../publish/adaptive-content/) condition, for example only signed-in visitors. Use this to offer AI answers to the audience you choose, such as your own customers, without opening them to every visitor.
 
 ### Customize a welcome message
 

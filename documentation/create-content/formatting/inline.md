@@ -128,7 +128,9 @@ To insert an absolute link:
 {% hint style="info" %}
 **Link behavior**
 
-You can choose whether each link opens in the same tab or a new tab. Opening links in the same tab follows this [W3C-recommended behavior](https://www.w3.org/TR/WCAG20-TECHS/G200.html) to support [accessibility](https://it.wisc.edu/learn/make-it-accessible/websites-and-web-applications/when-to-open-links-in-a-new-tab/) and ensure a consistent, inclusive experience for your readers.
+External links open in the same tab by default. To change the default for your whole site, use [**External links**](../../manage-your-site/customization/extra-configuration.md#external-links) in **Customize** → **Configure**. You can also choose whether a single link opens in the same tab or a new tab.
+
+Opening links in the same tab follows this [W3C-recommended behavior](https://www.w3.org/TR/WCAG20-TECHS/G200.html) to support [accessibility](https://it.wisc.edu/learn/make-it-accessible/websites-and-web-applications/when-to-open-links-in-a-new-tab/) and ensure a consistent, inclusive experience for your readers.
 {% endhint %}
 
 ### Email address mailto links

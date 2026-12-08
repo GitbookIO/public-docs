@@ -118,7 +118,7 @@ If you _do_ want to reset your password:
 
 You can sign in to GitBook with a passkey. On the first sign-in screen, choose to sign in with a passkey, without entering your email.
 
-Add, rename, and delete passkeys in your account settings, and choose where to save a new one. GitBook also uses a passkey to confirm it’s you. Adding a passkey requires a verified email address.
+To add a passkey, open your account settings and click **Add passkey** under **Login** → **Passkeys**. You can rename and delete passkeys there too, and choose where to save a new one. GitBook also uses a passkey to confirm it’s you. Adding a passkey requires a verified email address.
 
 ### Two-step authentication recovery codes
 

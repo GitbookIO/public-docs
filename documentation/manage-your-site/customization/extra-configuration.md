@@ -24,7 +24,7 @@ By default, clicking the logo or site title will lead users back to the first pa
 
 ### External links
 
-The **External links** section in the **Configure** tab controls the behavior when your site users click a link to an external URL. By default, these links will open in the same tab, but you can switch this to open in a new tab if that’s your preference.
+The **External links** section in the **Configure** tab controls the behavior when your site users click a link to an external URL. By default, these links will open in the same tab, but you can switch this to open in a new tab if that’s your preference. Authors can still choose the same tab or a new tab for a single link in the editor.
 
 ### Page actions
 
