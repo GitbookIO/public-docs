@@ -42,6 +42,8 @@
 * [Build your docs around your users’ needs with documentation personas](docs-workflow-optimization/documentation-personas.md "How to write docs for different personas")
 * [7 ways to make your public documentation more useful for users](docs-workflow-optimization/7-ways-to-make-your-public-documentation-more-useful-for-users.md "How to improve doc usefulness")
 * [10 quick tips to improve your technical writing workflow in GitBook](docs-workflow-optimization/quick-tips-to-improve-your-technical-writing-workflow-in-gitbook.md "How to improve your technical writing workflow")
+* [Generating reference pages from structured data with the GitBook API](docs-workflow-optimization/generate-reference-pages-from-structured-data.md)
+* [Running a GitBook API sync from continuous integration (CI)](docs-workflow-optimization/run-a-gitbook-api-sync-from-ci.md)
 
 ## API documentation
 
