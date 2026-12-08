@@ -29,10 +29,6 @@ When you open GitBook, you land on your organization **Home**: every docs site i
     [Organization settings](../account-and-billing/organization-settings.md) and [account settings](../account-and-billing/account-settings.md) share one dedicated screen. It groups settings by **Account** and **Organization**.
 
     **Account** includes **General**, **Notifications**, **Organizations**, and **Developer tools**. **Organization** includes **General**, **Members**, **Merge rules**, **GitBook Agent**, **Integrations**, **OpenAPI**, **Translations**, **Invite links**, **Teams**, **Access**, and **Billing**. Click **Back to app** to return to your work.
-* **Styleguides**\
-  View every [style guide](../manage-your-site/site-structure/) in your organization and the sites that use it.
-* **Trash**\
-  Deleted sections appear in **Trash**. You can restore them for up to seven days — after that, they're permanently deleted.
 
 ### Site sidebar
 

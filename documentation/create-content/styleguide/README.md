@@ -72,8 +72,6 @@ A style guide belongs to your organization, so several sites can use the same on
 
 After you create a style guide, GitBook offers to link it to any other sites in your organization that don't have one yet. You can also choose an existing style guide, shared or forked, when you set one up for a site.
 
-To see every style guide in your organization and the sites that use each one, open **Style guides** in your organization sidebar.
-
 ### Detach a style guide
 
 To stop a site from using its style guide, open the actions menu next to **Style guide** in your site's sidebar and click **Detach style guide**. Detaching keeps the style guide, since other sites may still use it. If no other site uses it, GitBook offers to delete it permanently.
