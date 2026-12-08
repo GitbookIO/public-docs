@@ -175,6 +175,14 @@ Then, in [Site customization](../manage-your-site/customization/), open [Page ac
 
 This turns on your site’s MCP server and adds a copyable MCP link to the page actions menu. The server and the link go together: if you move **Connect with MCP server** back to **Available actions** to hide the link, GitBook also turns off the MCP server.
 
+### WebMCP
+
+Your published site also exposes its MCP tools to AI agents in the browser through [WebMCP](https://webmachinelearning.github.io/webmcp/). When an agent visits your docs in a browser that supports WebMCP, it can search and read your pages without connecting to your MCP server first.
+
+WebMCP uses the same tools as your MCP server, except `askQuestion`. It's on whenever **Connect with MCP server** is in the **Enabled actions** list, so there's nothing extra to set up.
+
+Use the MCP server to connect an AI tool to your docs from anywhere. WebMCP covers agents that are already browsing your site.
+
 ### Usage limits
 
 Right now, MCP servers for published docs are available on every plan and have no call limit in practice.
