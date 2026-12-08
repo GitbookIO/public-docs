@@ -100,11 +100,10 @@ If a section has multiple variants, choose which variant visitors open first.
 
 To set the home variant:
 
-1. Open **Site settings**.
-2. Click **Structure**.
-3. Click the section to update.
-4. Find the variant visitors open first.
-5. Click **Set as home**.
+1. Open **Site structure**.
+2. Click the section to update.
+3. Find the variant visitors open first.
+4. Click **Set as home**.
 
 ### Remove a section
 

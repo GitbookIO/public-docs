@@ -117,17 +117,17 @@ Create and manage links that let people join your organization.
 
 Configure how members join, sign in, and get access to your organization. See [SSO & SAML](sso-and-saml/) for setup steps.
 
-**Allowed email domains**
+**Domains**
 
-People with a verified email address on a domain you add can join the organization when they sign in. Only work email domains are accepted.
+Click **Add domain** to add a domain. People with a verified email address on a domain you add can join the organization when they sign in. Only work email domains are accepted.
 
 **Default role**
 
 Choose the [role](../collaborate/member-management/roles.md) new members get when they join automatically, through an allowed email domain or your identity provider.
 
-**SAML**
+**Identity providers**
 
-If you’re on the Enterprise plan, configure SAML single sign-on with your preferred identity provider. [Contact sales](mailto:sales@gitbook.com) to upgrade to Enterprise.
+If you’re on the Enterprise plan, click **Add identity provider** to configure SAML single sign-on with your preferred identity provider. Use **Enforce SSO login** to require members to sign in through it. [Contact sales](mailto:sales@gitbook.com) to upgrade to Enterprise.
 
 </details>
 

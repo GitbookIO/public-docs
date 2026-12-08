@@ -20,13 +20,13 @@ You can [add a custom domain to your site](https://app.gitbook.com/s/NkEGS7hzeqa
 {% step %}
 ### Open site settings
 
-Navigate to your docs site in GitBook, then click **Settings** in the top-right corner.
+Navigate to your docs site in GitBook, then open **Settings**.
 {% endstep %}
 
 {% step %}
 ### Add a custom domain
 
-Choose the **Domain and redirects** tab. Here, you’ll see an option to **set up a custom domain**. Click it and it'll start the process.
+Open **Settings → Domain and URL**. Here, you’ll see an option to **set up a custom domain**. Click it and it'll start the process.
 
 <figure><img src="../.gitbook/assets/set-custom-domain.jpg" alt=""><figcaption><p>Set up a custom domain.</p></figcaption></figure>
 {% endstep %}

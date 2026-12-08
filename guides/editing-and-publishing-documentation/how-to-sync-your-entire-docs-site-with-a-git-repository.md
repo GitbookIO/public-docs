@@ -21,7 +21,7 @@ Before you start, make sure you know:
 
 Open the site in GitBook that you plan on syncing with GitHub or GitLab. If you're consolidating multiple spaces into one site, it's a good idea to create the site structure first, so each space has a clear place in your navigation before you connect anything.
 
-You can review and reorganize your structure at any time from your site's dashboard, in the **Structure** section of the **Settings** tab.
+You can review and reorganize your structure at any time from your site's dashboard, in **Site structure**.
 {% endstep %}
 
 {% step %}

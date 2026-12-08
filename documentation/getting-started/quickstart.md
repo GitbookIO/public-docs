@@ -34,7 +34,7 @@ If you’re following this guide using GitBook app, continue to the next step.
 {% step %}
 #### Create your first site
 
-1. From your organization **Home**, click the **+** next to **Sites** in the sidebar.
+1. From your organization **Home**, click **Create a site** (the **+** next to **Docs sites**) in the sidebar.
 2. Give your site a name your visitors will recognize.
 3. Click **Create**.
 {% endstep %}

@@ -34,7 +34,7 @@ To do this, Click the `+` next to the **Docs sites** header in the sidebar to cr
 {% step %}
 #### Set up your new site structure
 
-In your new docs site’s dashboard, click the **Settings** tab at the top, then choose the **Structure** section.
+In your new docs site’s dashboard, open **Site structure**.
 
 Here, you can organize your new site and add all the content you want. Click **Add section** to create a new site section and select your the existing space you want.
 
@@ -98,12 +98,12 @@ If your existing sites use header links or links in your table of contents to li
 
 When you’re happy with all of the customization and structure, it’s time to go live.
 
-If your custom domain is currently being shared by multiple sites, you’ll first need to remove the domain from your organization. Click **Settings** at the bottom of the GitBook sidebar and choose **Organization settings**, and remove it in the **Publishing** section. You can then set it up on the test site that you've been building. Since this will impact your live documentation, you'll want to do this quickly to minimize any downtime. Here is the breakdown of the steps:
+If your custom domain is currently being shared by multiple sites, you’ll first need to remove the domain from your organization. Under **Organization** in the GitBook sidebar, click **Settings**, and remove it in the **Publishing** section. You can then set it up on the test site that you've been building. Since this will impact your live documentation, you'll want to do this quickly to minimize any downtime. Here is the breakdown of the steps:
 
 1. Go to organization settings.
 2. Remove the organization-level domain in the **Publishing** section.
 3. Click **Back to the app** in the bottom-left corner and return to your docs site’s dashboard.
-4. Open the site’s **Settings** page and select the **Domain and redirects** tab.
+4. Open the site’s **Settings → Domain and URL**.
 5. Configure the domain on the new site by updating the `CNAME` target value in your DNS provider.
 {% endstep %}
 

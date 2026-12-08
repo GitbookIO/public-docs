@@ -15,7 +15,7 @@ To open a report, go to **Analyze** in your site’s sidebar. You can also see a
 Incoming links that land on a “Page not found” are reported in [broken-links.md](../broken-links.md "mention"), under **Improve** in the site sidebar, alongside the redirects GitBook suggests for them.
 
 {% hint style="info" %}
-If you connect **Google Analytics**, your site can show a cookies notice. To remove it, open [**Site settings → Analytics cookie**](../../manage-your-site/site-settings.md#analytics-cookie) and disable or remove the **Google Analytics** integration.
+If you connect **Google Analytics**, your site can show a cookies notice. To remove it, open **Extend → Integrations** and disable or remove the **Google Analytics** integration. See [Insights cookie](../../manage-your-site/site-settings.md) for more on the cookies notice.
 {% endhint %}
 
 ## Filters

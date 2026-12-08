@@ -98,7 +98,7 @@
 
 **sidebar:** The area on the far left of your GitBook window. It contains the **Ask or search** bar, your docs sites and content, as well as things like notifications, integrations and settings.
 
-**slug:** The customizable final part of a URL, usually after the domain and a /. In a docs site, this is inferred from the title of the site, and comes after the domain. You can customize this further if needed from the **Domains** section of **Site settings**.
+**slug:** The customizable final part of a URL, usually after the domain and a /. In a docs site, this is inferred from the title of the site, and comes after the domain. You can customize the domain in **Settings → Domain and URL**, and set the slug for each section in **Site structure**.
 
 **subpage:** A page that’s nested within another page, typically containing related content.
 

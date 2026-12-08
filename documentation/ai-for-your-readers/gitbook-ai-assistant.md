@@ -135,9 +135,9 @@ You can use connections when you want GitBook to sync records into your site, or
 {% tab title="Add a connection" %}
 {% stepper %}
 {% step %}
-**Open your site's settings**
+**Open Connections**
 
-Open your site dashboard. Then choose **Settings** → **Connections**.
+Open your site dashboard. Then choose **Extend** → **Connections**.
 {% endstep %}
 
 {% step %}
@@ -159,9 +159,9 @@ GitBook can then use those records in search and AI Assistant.
 {% tab title="Add an MCP server" %}
 {% stepper %}
 {% step %}
-**Open your site's settings**
+**Open MCP access**
 
-Open your site dashboard. Then choose **Settings** → **AI & MCP**.
+Open your site dashboard. Then choose **Extend** → **MCP access**.
 {% endstep %}
 
 {% step %}

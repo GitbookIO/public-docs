@@ -30,7 +30,7 @@ You can choose to:
 If you have a specific space you want to publish, you can use the search at the bottom of this screen to find it and add it to your site.
 
 {% hint style="info" %}
-If you want to change the name of your site, you can do that in your site’s settings — just choose the **Settings** tab from your main site dashboard.
+If you want to change the name of your site, you can do that in your site’s settings — just open **Settings → General** from your main site dashboard.
 {% endhint %}
 
 #### Adding more content to your site <a href="#adding-more-content-to-your-site" id="adding-more-content-to-your-site"></a>
@@ -45,7 +45,7 @@ You can add more than one space to a single docs site if you like. There are two
 
 <figure><img src="../.gitbook/assets/localization-menu@2x.png" alt=""><figcaption><p>Users in your published docs can switch between versions or languages using a drop-down menu on the page.</p></figcaption></figure>
 
-To add another space to your site and organize your site’s navigation bar, open the **Settings** tab at the top of your site dashboard and choose the **Structure** option. Here you can:
+To add another space to your site and organize your site’s navigation bar, open **Site structure** from your site dashboard. Here you can:
 
 * See all your linked spaces
 * Organize your content into [sections](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/site-structure/site-sections) and [variants](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/site-structure/variants)
@@ -92,17 +92,17 @@ In **Page Options** you can select one of our preset options, or manually toggle
 
 ### Change your site’s settings <a href="#change-your-site-s-settings" id="change-your-site-s-settings"></a>
 
-Once you’ve got your site looking the way you want, you can also take a quick look over your site’s settings. Open the **Settings** tab at the top of your site dashboard.
+Once you’ve got your site looking the way you want, you can also take a quick look over your site’s settings. Open **Settings** from your site dashboard.
 
 Here you’ll see various sections on the left-hand side. In the **General** section, you can rename your site, add a social preview image, enable or disable the [insights](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) cookie and unpublish or delete your site.
 
-The **Audience** section holds your [audience settings](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/publish-a-docs-site#publish-your-content), and you can head to the **Domain and redirects** section to [set up a custom domain](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/custom-domain) or [a custom subdirectory](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/custom-domain/setting-a-custom-subdirectory) for your docs site — giving it a personal or branded touch. The **Redirects** section is where you can [create manual redirects](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/site-redirects), which is handy if you’ve just imported your docs from another platform.
+The **Audience** section holds your [audience settings](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/publish-a-docs-site#publish-your-content), and you can head to the **Domain and URL** section to [set up a custom domain](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/custom-domain) or [a custom subdirectory](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/custom-domain/setting-a-custom-subdirectory) for your docs site — giving it a personal or branded touch. The **Redirects** section is where you can [create manual redirects](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/site-redirects), which is handy if you’ve just imported your docs from another platform.
 
-In the **Structure** section you can organize all the content and structure the navigation on your site. Here, you can add [variants](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/site-structure/variants) to individual spaces, and also add [site sections](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/site-structure/site-sections) if you have an ultimate site. Head back up to [the section above](complete-guide-to-publishing-docs-gitbook.md#adding-more-content-to-your-site) to find out more.
+Outside **Settings**, **Site structure** is where you can organize all the content and structure the navigation on your site. Here, you can add [variants](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/site-structure/variants) to individual spaces, and also add [site sections](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/site-structure/site-sections) if you have an ultimate site. Head back up to [the section above](complete-guide-to-publishing-docs-gitbook.md#adding-more-content-to-your-site) to find out more.
 
-The **AI & MCP** section lets you turn on [AI Assistant and choose where it appears](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/ai-for-your-readers/gitbook-ai-assistant#choose-your-sites-search-experience) for your end-users — in the site’s sidebar, or in the search box. In this section you can also customize the Assistant experience by adding suggested questions and connecting it to third-party tools via MCP servers — allowing it to answer with extra context from those tools.
+In **Customize → AI Assistant**, you can turn on [AI Assistant and choose where it appears](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/ai-for-your-readers/gitbook-ai-assistant#choose-your-sites-search-experience) for your end-users — in the site’s sidebar, or in the search box. You can also customize the Assistant experience there by adding suggested questions. To connect the Assistant to third-party tools via MCP servers, so it can answer with extra context from those tools, use **Extend → MCP access**.
 
-<figure><img src="../.gitbook/assets/ai-experience menu@2x.png" alt=""><figcaption><p>You can choose your published docs AI and search experience from the AI &#x26; MCP site settings page.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ai-experience menu@2x.png" alt=""><figcaption><p>You can choose your published docs AI and search experience from the AI Assistant customization page.</p></figcaption></figure>
 
 Next up is the **Docs Embed** section, which allows you to [embed your documentation](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/embedding) and AI Assistant into your product, website, or anywhere else you like. This lets your users browse your docs in a small pop-up window, or chat to GitBook Assistant — which will answer based on your docs and other sources connected via MCP.
 
@@ -148,7 +148,7 @@ Now that your docs site is live, let’s take a quick look at your site analytic
 
 For now, let’s stick with our built-in tools.
 
-In the **Insights** tab of your site’s dashboard, you can jump between different sections to view data for things like Traffic, Pages & feedback, and Ask AI. They’ll show you useful information about how your end-users are behaving on your site, and what they’re looking at.
+Under **Analyze** in your site’s dashboard, you can jump between reports to view data for things like **Traffic**, **Agents & MCP**, and **AI Assistant**. They’ll show you useful information about how your end-users are behaving on your site, and what they’re looking at.
 
 You can use **filters** to focus on data about specific pages, sections and more, or look for data based on the user’s country, language, device and more.
 
