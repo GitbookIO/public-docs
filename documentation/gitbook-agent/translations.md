@@ -73,7 +73,7 @@ To provide the best experience for your users, you’re able to set the default 
 It’s best practice to add the language of your translated section when setting up your variant.
 {% endhint %}
 
-To set up a new variant for a translation, open the structure editor from **Site structure** in the site sidebar.
+To set up a new variant for a translation, open **Site structure**.
 
 ## Pricing
 

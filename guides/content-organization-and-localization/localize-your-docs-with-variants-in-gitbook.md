@@ -90,7 +90,7 @@ This will be the default space when people visit your docs, so make sure to sele
 {% step %}
 ### Add your variants
 
-Click the arrow next to your chosen space to expand it, then click the **Add variant** button. You can scroll or search through all your spaces — select the space that contains a translated version of your docs to add it as a variant.
+Select the section you want to add a variant to, then click **Add variant**. You can scroll or search through all your spaces — select the space that contains a translated version of your docs to add it as a variant.
 
 Repeat this process for each of the languages you wish to publish. You can reorder your spaces at any time by clicking and dragging the **drag handle** <picture><source srcset="../.gitbook/assets/options - dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/options-menu.svg" alt="" data-size="line"></picture> on the left-hand side of a variant, and set a default by clicking the **Actions menu** <picture><source srcset="../.gitbook/assets/actions - dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/actions.svg" alt="" data-size="line"></picture> on the right-hand side of the variant.
 {% endstep %}

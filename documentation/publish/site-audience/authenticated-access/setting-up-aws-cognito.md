@@ -62,7 +62,7 @@ For Client ID, Cognito Domain, and Client Secret, paste in the values you got fr
 
 Hit Save.
 
-Now, in GitBook, close the integrations modal and go to **Settings → Audience**. Select **Authenticated access**, and choose Cognito as the backend. Then, click **Update audience**. Go to the site’s screen and click **Publish**.\
+Now, in GitBook, close the integrations modal and go to **Settings → Audience**. Select **Authenticated**, and choose Cognito as the backend. Then, click **Update audience**. Go to the site’s screen and click **Publish**.\
 \
 The site is now published behind authenticated access controlled by your AWS Cognito application. To try it out, click on Visit. You will be asked to sign in with Cognito, which confirms that your site is published behind authenticated access using AWS Cognito.
 

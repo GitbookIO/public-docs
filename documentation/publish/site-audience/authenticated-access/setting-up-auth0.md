@@ -81,7 +81,7 @@ Once you've created the Auth0 application, the next step is to install the Auth0
 15. Click **Save.**
 16. Head back to **Auth0 integration** installation screen **in GitBook**.
 17. Close the integration dialogs and open **Settings** for the site.
-18. Browse to **Audience** and select **Authenticated access** (if not already selected).
+18. Browse to **Audience** and select **Authenticated** (if not already selected).
 19. Select **Auth0** from the dropdown in the **Authentication backend** section.
 20. Click **Update audience**.
 21. Head to the site's overview screen and click **Publish** if the site is not already published.

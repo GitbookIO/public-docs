@@ -95,8 +95,8 @@ Now that claims are being passed to GitBook, you can use them to show or hide co
 Let’s say you’ve created a special **Enterprise** section in your docs. To make it only visible to users with the `isEnterprise` claim:
 
 1. Open **Site structure**
-2. Click the **three-dot menu** next to your Enterprise section
-3. Choose **Set audience → Conditional**
+2. Open the row menu next to your Enterprise section
+3. Choose **Site audience → Conditional**
 4. In the condition editor, paste:
 
 ```javascript

@@ -36,7 +36,7 @@ To do this, Click the `+` next to the **Docs sites** header in the sidebar to cr
 
 In your new docs site’s dashboard, open **Site structure**.
 
-Here, you can organize your new site and add all the content you want. Click **Add section** to create a new site section and select your the existing space you want.
+Here, you can organize your new site and add all the content you want. Click **New**, choose **Section**, and select the existing space you want.
 
 <figure><img src="../.gitbook/assets/site-structure.jpg" alt=""><figcaption></figcaption></figure>
 

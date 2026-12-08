@@ -28,7 +28,7 @@ When you open GitBook, you land on your organization **Home**: every docs site i
 *   **Settings**\
     [Organization settings](../account-and-billing/organization-settings.md) and [account settings](../account-and-billing/account-settings.md) share one dedicated screen. It groups settings by **Account** and **Organization**.
 
-    **Account** includes **General**, **Notifications**, **Organizations**, and **Developer tools**. **Organization** includes **General**, **Members**, **Merge rules**, **GitBook Agent**, **Integrations**, **OpenAPI**, **Translations**, **Invite links**, **Teams**, **Access**, and **Billing**. Click **Back to app** to return to your work.
+    **Account** includes **General**, **Notifications**, **Organizations**, and **Developer tools**. **Organization** includes **General**, **Members**, **Merge rules**, **GitBook Agent**, **Integrations**, **OpenAPI**, **Translations**, **Invite links**, **Teams**, **Access**, **Audit logs**, and **Billing**. Click **Back to app** to return to your work.
 
 ### Site sidebar
 

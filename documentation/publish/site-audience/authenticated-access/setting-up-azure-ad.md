@@ -88,7 +88,7 @@ Once you've created the Azure AD app registration, the next step is to install t
     <figure><img src="../../../.gitbook/assets/25_07_21_image.png" alt="An Azure screenshot showing where to enter the redirect URI"><figcaption></figcaption></figure>
 13. Head back to **Azure integration** installation screen **in GitBook**.
 14. Close the integration dialogs and open **Settings** for the site.
-15. Browse to **Audience** and select **Authenticated access** (if not already selected).
+15. Browse to **Audience** and select **Authenticated** (if not already selected).
 16. Select **Azure** from the dropdown in the **Authentication backend** section.
 17. Click **Update audience**.<br>
 

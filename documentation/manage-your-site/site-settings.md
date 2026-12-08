@@ -12,7 +12,7 @@ description: Customize and edit settings across your published site
 
 <summary>Site name</summary>
 
-Rename your site. This is the name shown within GitBook. To change the title visitors see on the published site, use **Customize**.
+Rename your site. This is the name shown within GitBook. To change the title visitors see on the published site, use **Customize → Theme**.
 
 </details>
 
@@ -133,9 +133,9 @@ Publish your content on a subdirectory (e.g. `yourcompany.com/docs`). Learn more
 These site options are outside **Settings**:
 
 * **Customize → Configure**: turn on **Page ratings** and **Export as PDF**, and set the social preview image. Page ratings and PDF export are available on Essential and Ultimate site plans. See [extra-configuration.md](customization/extra-configuration.md "mention") and [pdf-export.md](../publish/pdf-export.md "mention").
-* **Improve → Style guide**: create, reuse, or detach the style guide that defines your team's writing rules and keeps GitBook Agent consistent. See [styleguide](../create-content/styleguide/ "mention").
-* **Customize → AI Assistant**: turn AI Assistant on or off, and choose where it appears and how it greets visitors. The search box placement (AI Assistant Ask) is available on Essential and Ultimate site plans. The sidebar placement (AI Assistant Chat) is available on Ultimate. AI features use AI credits. See [gitbook-ai-assistant.md](../ai-for-your-readers/gitbook-ai-assistant.md "mention").
-* **Extend → MCP access**: configure MCP servers that AI Assistant can use when answering questions inside your docs. Available on Ultimate site plans. See [mcp-servers-for-published-docs.md](../ai-for-your-readers/mcp-servers-for-published-docs.md "mention").
-* **Extend → Connections**: bring external content into your site. See [connections.md](../ai-for-your-readers/connections.md "mention").
+* **Improve → Style guide**: your site's style guide, which defines your team's writing rules and keeps GitBook Agent consistent. See [styleguide](../create-content/styleguide/ "mention").
+* **Customize → AI Assistant**: turn AI Assistant on or off, and choose where it appears and how it greets visitors. The **Ask** placement (AI Assistant Ask) is available on Essential and Ultimate site plans. The **Chat** placement (AI Assistant Chat) is available on Ultimate. AI features use AI credits. See [gitbook-ai-assistant.md](../ai-for-your-readers/gitbook-ai-assistant.md "mention").
+* **Extend → MCP access**: copy your site's MCP endpoint and set up MCP clients such as Claude, ChatGPT, and VS Code. See [mcp-servers-for-published-docs.md](../ai-for-your-readers/mcp-servers-for-published-docs.md "mention").
+* **Extend → Connections**: bring external content and MCP servers into your site for AI Assistant to use. See [connections.md](../ai-for-your-readers/connections.md "mention").
 * **Extend → Docs Embed**: copy the embed script URL. See [embedding](../publish/embedding/ "mention").
 * **Site structure**: add, reorder, and remove sections and variants. See [site-structure](site-structure/ "mention").

@@ -22,7 +22,7 @@ To do this, head to your docs site and open **Customize → Configure**. Then tu
 
 <figure><img src="../.gitbook/assets/enable-page-ratings.png" alt=""><figcaption><p>You can enable page ratings for your docs site by opening <strong>Customize → Configure</strong> and turning on <strong>Page ratings</strong>.</p></figcaption></figure>
 
-Once it’s enabled, users will be able to rate the published page good, neutral or bad by scrolling to the bottom. You can see the results of these votes by opening **Analyze → Traffic** and viewing **Page feedback**. See [Insights](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) for more.
+Once it’s enabled, users will be able to rate the published page good, neutral or bad by scrolling to the bottom. You can see the results of these votes by opening **Analyze → Engagement** and viewing **Page feedback**. See [Insights](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) for more.
 
 [Head to our documentation](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) to read more about insights and page ratings.
 
@@ -57,7 +57,7 @@ GitBook comes with a bunch of integrations built-in. And you can easily [add mor
 
 #### 4. Use successful pages as inspiration <a href="#id-4-use-successful-pages-as-inspiration" id="id-4-use-successful-pages-as-inspiration"></a>
 
-The **Traffic** report does more than showing pages that need attention. They can also show you the pages your readers ranked highest. Take a look at those pages, analyze their layout and content, and try to work out what makes them work so well for your users. This may give you a valuable insight into what’s missing in your less-popular pages.
+The **Page feedback** report in **Analyze → Engagement** does more than showing pages that need attention. They can also show you the pages your readers ranked highest. Take a look at those pages, analyze their layout and content, and try to work out what makes them work so well for your users. This may give you a valuable insight into what’s missing in your less-popular pages.
 
 #### 5. Analyze search queries <a href="#id-5-analyze-search-queries" id="id-5-analyze-search-queries"></a>
 

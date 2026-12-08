@@ -24,13 +24,13 @@ Adding multiple variants with languages set will move the language picker to the
 
 ### Adding a variant to your docs site
 
-Open the structure editor from **Site structure** in the site sidebar. Here you can see all the content of your site.
+Open **Site structure**. The structure tree shows all the content of your site.
 
-To add a variant, click the **Add variant** button in the section you'd like to add to, then choose the content to add. The new variant is then added to the list of variants within the chosen section and will be available to visitors in the variant dropdown on your site.
+To add a variant, select the section you'd like to add to and click **Add variant**, then choose the content to add. The new variant is then added to the list of variants within the chosen section and will be available to visitors in the variant dropdown on your site.
 
 ### Changing a variant
 
-You can change the name and slug of each of your variants by clicking the <picture><source srcset="../../.gitbook/assets/25_01_10_edit_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_edit_icon_light.svg" alt="The Edit icon in GitBook"></picture> **Edit** button in the table row of the variant you’d like to edit. This will open a modal. Edit the field(s) you'd like to change, then click the **Save** button to save. You can also delete the variant by clicking the **Delete variant** button in the lower left.
+To change a variant's title or slug, select it in the structure tree, edit the field(s) you'd like to change, then click **Save**. To remove the variant, click **Remove**.
 
 If your site supports multiple languages, you can also translate variant titles so the picker shows localized labels. See [Multilingual sections](multilingual-sections.md).
 
@@ -38,11 +38,11 @@ If your site supports multiple languages, you can also translate variant titles 
 Changing a variant's slug will change its canonical URL. GitBook will create an automatic redirect from the old URL to the new one. You can also [manually create redirects](../../publish/site-redirects.md).
 {% endhint %}
 
-To replace a variant’s content, first delete it by clicking its **Edit** <picture><source srcset="../../.gitbook/assets/25_01_10_edit_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_edit_icon_light.svg" alt="The Edit icon in GitBook"></picture> button, then click the **Delete** button in the lower left of the modal. Once the variant is deleted, click the **Add variant** button to add the new content.
+To replace a variant’s content, select the variant and choose a different space under **Content**, then click **Save**.
 
 ### Reordering variants
 
-Your site displays variants in the order that they appear in your **Site structure** table. Variants can be reordered by grabbing the **Drag handle** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> and moving it up or down. The changed order will be reflected on your site immediately.
+Your site displays variants in the order that they appear in the structure tree. Variants can be reordered by grabbing the **Drag handle** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> and moving it up or down. The changed order will be reflected on your site immediately.
 
 You can also use the keyboard to select and move content: select a section or variant with the space bar, then use the arrow keys to move it up or down. Hit the space bar again to confirm the new position.
 
@@ -58,9 +58,8 @@ Setting a variant as default removes its slug field, as it will be served from t
 
 ### Remove a variant from a site
 
-To remove a variant from a site, open the structure editor from **Site structure** in the site sidebar and find the content you want to remove.
+To remove a variant from a site, open **Site structure**, select the variant, and click **Remove**. You can also open the variant’s row menu and choose **Remove**.
 
-Open the **Actions menu** <picture><source srcset="../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture> for the variant you want to remove and choose **Remove**.
 
 {% hint style="success" %}
 Removing a variant from your site will remove it from the published site, but **will not delete the content itself** — you can still find it in [All content](../../create-content/content-structure/all-content.md).
