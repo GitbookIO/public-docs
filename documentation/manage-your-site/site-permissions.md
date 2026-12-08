@@ -49,7 +49,7 @@ Creator unlocks control over the site's structure:
 In short, a creator can fully rebuild a site without site-wide administrative access.
 
 {% hint style="info" %}
-Adding an existing space to a site, creating a section from an existing space, or swapping a section's space also requires admin access on that space, whatever your site role. The style guide space is exempt.
+Adding an existing space to a site as a section or variant, or switching a section or variant to a different space, also requires admin access on that space, whatever your site role. The style guide space is exempt.
 {% endhint %}
 
 #### Reviewer — merging content changes

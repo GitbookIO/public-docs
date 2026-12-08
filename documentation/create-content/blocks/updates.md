@@ -20,7 +20,7 @@ On your published site, readers can filter the updates by tag, so they can find 
 
 ### Conditional updates
 
-Individual updates can use [conditional content](conditional-content.md), so an entry only shows to readers who match its condition. Select one or more updates in the block, then add the conditional content command.
+Individual updates can use [conditional content](conditional-content.md), so an entry only shows to readers who match its condition. Select one or more updates in the block, then choose **Conditional content** from the insert palette.
 
 ### Link to an update
 
