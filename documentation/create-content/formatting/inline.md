@@ -110,9 +110,17 @@ Here’s how to insert a relative link:
 4. Select the page from the drop-down search results.
 5. Hit `Enter`.
 
-You can also type a relative path, such as `./faq` or `../guides/install#setup`, and the link picker suggests paths and headings. The link picker has filters, so you can show only content from the current site and hide drafts.
+The link picker has filters, so you can show only content from the current site and hide drafts.
 
-Relative paths are especially useful in [reusable content](../reusable-content.md), where each link points to the matching page or heading in every space that uses the content.
+#### Relative paths
+
+You can also type a relative path, such as `./faq` or `../guides/install#setup`, in a link or a button. Start typing `./` or `../` and the link picker suggests paths and headings.
+
+A relative path resolves from the page that displays it, the same way a relative URL works on the web. Relative paths are especially useful in [reusable content](../reusable-content.md#link-to-pages-with-relative-paths), where one link can point to the matching page in every space that uses the content.
+
+{% hint style="warning" %}
+A relative path points to a slug, not a page, so it breaks if that slug changes.
+{% endhint %}
 
 ### Absolute links
 
@@ -126,11 +134,7 @@ To insert an absolute link:
 4. Hit `Enter`.
 
 {% hint style="info" %}
-**Link behavior**
-
-External links open in the same tab by default. To change the default for your whole site, use [**External links**](../../manage-your-site/customization/extra-configuration.md#external-links) in **Customize** → **Configure**. You can also choose whether a single link opens in the same tab or a new tab.
-
-Opening links in the same tab follows this [W3C-recommended behavior](https://www.w3.org/TR/WCAG20-TECHS/G200.html) to support [accessibility](https://it.wisc.edu/learn/make-it-accessible/websites-and-web-applications/when-to-open-links-in-a-new-tab/) and ensure a consistent, inclusive experience for your readers.
+External links open in the same tab by default, following [W3C accessibility guidance](https://www.w3.org/TR/WCAG20-TECHS/G200.html). Change this in [**External links**](../../manage-your-site/customization/extra-configuration.md#external-links) or for a single link.
 {% endhint %}
 
 ### Email address mailto links

@@ -52,6 +52,14 @@ To insert reusable content from the current section or another section you can a
 
 Inserting content from another section doesn't transfer ownership. Only the parent section can edit the reusable content. Updates from that parent section continue to sync to every instance.
 
+### Link to pages with relative paths
+
+Links and buttons in reusable content can use a [relative path](formatting/inline.md#relative-paths), such as `./faq` or `../guides/install#setup`. A relative path resolves from the page the reusable content is inserted in, not from its parent section.
+
+This lets one block point to the matching page in each space that uses it, such as separate editions of the same product, without duplicating pages. Each space needs a page at that path for the link to work.
+
+A relative path points to a slug, not to a page, so renaming that slug breaks the link. Point relative paths at pages whose slugs won't change.
+
 ### **Edit reusable content**
 
 Reusable content is like any other content — you can edit any instance directly if live edits are enabled, or through a change request if not. Any changes you make will be synced everywhere the content is used.
