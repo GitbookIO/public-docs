@@ -41,4 +41,4 @@ See page views, visitors, searches, and Ask AI questions for the last 30 days, c
 
 ### Improve your site
 
-Suggested next steps for your site, such as setting up [customization](customization/), a [style guide](../create-content/styleguide/), or [channels](../gitbook-agent/channels.md), and checking [content gaps](../analytics/content-gaps.md) and [broken links](../analytics/broken-links.md). Select **Dismiss** to hide this section.
+Site admins see suggested next steps for the site, such as setting up [customization](customization/), a [style guide](../create-content/styleguide/), or [channels](../gitbook-agent/channels.md), and checking [content gaps](../analytics/content-gaps.md) and [broken links](../analytics/broken-links.md). Select **Dismiss** to hide this section.
