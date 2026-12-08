@@ -23,7 +23,7 @@ Each member will receive an email that will allow them to sign up to GitBook and
 {% hint style="info" %}
 ### Email domain
 
-You can allow all users with a specific email domain to join your organization if you wish. To do this, open your organization’s **Settings** page, choose the **Members** option, click **Invite new members** and enable the toggle at the bottom of the modal.
+You can allow all users with a specific email domain to join your organization if you wish. To do this, open your organization’s **Settings → Access**, add the domain, and turn on **Auto-join** for it. See [SSO & SAML](../account-and-billing/sso-and-saml/) for details.
 {% endhint %}
 
 ### Invite someone to join your organization via invite link <a href="#creating-and-managing-invite-links" id="creating-and-managing-invite-links"></a>

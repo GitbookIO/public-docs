@@ -24,7 +24,7 @@
 
 **cover:** An image that sits at the top of a page. You can add a cover to any page, and set it to span the full width of your page, or just the width of your content as a hero image. See [#page-covers](../create-content/content-structure/page/#page-covers "mention") to find out more.
 
-**custom domain:** A customized URL that you can set up for a docs site, e.g. docs.yourcompany.com. You can configure it in the **Settings** panel for your docs site. See [custom-domain](../publish/custom-domain/ "mention") to find out more.
+**custom domain:** A customized URL that you can set up for a docs site, e.g. docs.yourcompany.com. You can configure it in **Settings → Domain and URL** for your docs site. See [custom-domain](../publish/custom-domain/ "mention") to find out more.
 
 ### D
 
@@ -34,7 +34,7 @@
 
 **docs site:** A published site containing the information written in the GitBook editor. Docs sites are accessible to users without a GitBook account.
 
-**domain:** The base of a docs site’s URL. You can customize this from the **Domains** section in your site’s **Settings** page. [Setting a custom domain](../publish/custom-domain/) will override this setting.
+**domain:** The base of a docs site’s URL. You can customize this in **Settings → Domain and URL**. [Setting a custom domain](../publish/custom-domain/) will override this setting.
 
 ### E
 

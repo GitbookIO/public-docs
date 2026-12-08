@@ -72,7 +72,7 @@ If you just want to publish your site without making any further changes, head d
 
 Still here? Great — let’s dive into the ways in which you can customize your docs site to add branding or just make it your own. There are a ton of options to try, so we won’t explain every single one here. [Read our docs](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization) to find out more about customization options.
 
-To start customizing your docs site, open its dashboard and open the **Customize** tab. By default, you’ll begin editing the settings for your entire site — so if you’ve linked multiple spaces to a single site, these changes will apply to all of them.
+To start customizing your docs site, open its dashboard and open **Customize**. By default, you’ll begin editing the settings for your entire site — so if you’ve linked multiple spaces to a single site, these changes will apply to all of them.
 
 <figure><img src="../.gitbook/assets/customization-menu@2x.png" alt=""><figcaption><p>Customize your site from its customization settings.</p></figcaption></figure>
 
@@ -94,7 +94,7 @@ In **Page Options** you can select one of our preset options, or manually toggle
 
 Once you’ve got your site looking the way you want, you can also take a quick look over your site’s settings. Open **Settings** from your site dashboard.
 
-Here you’ll see various sections on the left-hand side. In the **General** section, you can rename your site, add a social preview image, enable or disable the [insights](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) cookie and unpublish or delete your site.
+Here you’ll see various sections on the left-hand side. In the **General** section, you can rename your site, enable or disable the [insights](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) cookie and unpublish or delete your site.
 
 The **Audience** section holds your [audience settings](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/publish-a-docs-site#publish-your-content), and you can head to the **Domain and URL** section to [set up a custom domain](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/custom-domain) or [a custom subdirectory](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/custom-domain/setting-a-custom-subdirectory) for your docs site — giving it a personal or branded touch. The **Redirects** section is where you can [create manual redirects](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/publish/site-redirects), which is handy if you’ve just imported your docs from another platform.
 
@@ -112,7 +112,7 @@ Finally, the **Plan** tab lets you upgrade or downgrade your site to a different
 
 Once you’ve created your site and added some content, you can go right ahead and publish.
 
-By default, your site will be set to publish publicly — you can change this in the **Audience** section of your site’s **Settings** page.
+By default, your site will be set to publish publicly — you can change this in **Settings → Audience**.
 
 <figure><img src="../.gitbook/assets/settings-audience-menu@2x.png" alt=""><figcaption><p>Update who can view your site in the audience settings section.</p></figcaption></figure>
 

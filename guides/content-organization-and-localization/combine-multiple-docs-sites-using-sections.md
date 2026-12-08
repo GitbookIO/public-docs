@@ -74,7 +74,7 @@ Once you have the test domain set up, hit **Publish** to push your site live.
 
 Explore your new site a little and compare the URLs for each site section and variant to the URLs for your existing published sites with that same content.
 
-If some important URLs will change in your new site, you can [add redirects](https://gitbook.com/docs/publishing-documentation/site-redirects) in your new site’s **Settings** page so they point users and search engines to the correct content. For example, if your existing docs landing page is `gitbook.com/docs/home`, you can set up a redirect from `/home` to the new landing page of your site.
+If some important URLs will change in your new site, you can [add redirects](https://gitbook.com/docs/publishing-documentation/site-redirects) in your new site’s **Settings → Redirects** so they point users and search engines to the correct content. For example, if your existing docs landing page is `gitbook.com/docs/home`, you can set up a redirect from `/home` to the new landing page of your site.
 
 When you complete your migration and change the domain of your new site to take over the old site’s custom domain, these redirects will automatically send users to the page they need.
 

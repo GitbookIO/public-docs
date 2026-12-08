@@ -16,13 +16,13 @@ But once you’ve identified your problematic pages, how can you improve that us
 
 ### How to measure success in your docs <a href="#first-switch-on-page-ratings" id="first-switch-on-page-ratings"></a>
 
-While the advice below should help improve your content in general, it’s a good idea to pinpoint the pages that need attention before you get started. So first, let’s [switch on page ratings](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/site-settings#page-ratings-pro-and-enterprise-plans) for your docs site.
+While the advice below should help improve your content in general, it’s a good idea to pinpoint the pages that need attention before you get started. So first, let’s [switch on page ratings](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization/extra-configuration#page-ratings) for your docs site.
 
-To do this, head to your docs site and open **Site settings**. Then open the **Features** tab and enable the **Page ratings** option.
+To do this, head to your docs site and open **Customize → Configure**. Then turn on **Page ratings**.
 
-<figure><img src="../.gitbook/assets/enable-page-ratings.png" alt=""><figcaption><p>You can enable page ratings for your docs site by opening <strong>Site settings</strong>, selecting the <strong>Features</strong> tab, and toggling the setting on.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/enable-page-ratings.png" alt=""><figcaption><p>You can enable page ratings for your docs site by opening <strong>Customize → Configure</strong> and turning on <strong>Page ratings</strong>.</p></figcaption></figure>
 
-Once it’s enabled, users will be able to rate the published page good, neutral or bad by scrolling to the bottom. You can see the results of these votes by opening your docs site’s dashboard and scrolling down to [the **Insights** section](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) to view the **Feedback** section.
+Once it’s enabled, users will be able to rate the published page good, neutral or bad by scrolling to the bottom. You can see the results of these votes by opening **Analyze → Traffic** and viewing **Page feedback**. See [Insights](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) for more.
 
 [Head to our documentation](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) to read more about insights and page ratings.
 
@@ -57,13 +57,13 @@ GitBook comes with a bunch of integrations built-in. And you can easily [add mor
 
 #### 4. Use successful pages as inspiration <a href="#id-4-use-successful-pages-as-inspiration" id="id-4-use-successful-pages-as-inspiration"></a>
 
-The **Insights** panel does more than showing pages that need attention. They can also show you the pages your readers ranked highest. Take a look at those pages, analyze their layout and content, and try to work out what makes them work so well for your users. This may give you a valuable insight into what’s missing in your less-popular pages.
+The **Traffic** report does more than showing pages that need attention. They can also show you the pages your readers ranked highest. Take a look at those pages, analyze their layout and content, and try to work out what makes them work so well for your users. This may give you a valuable insight into what’s missing in your less-popular pages.
 
 #### 5. Analyze search queries <a href="#id-5-analyze-search-queries" id="id-5-analyze-search-queries"></a>
 
-You can also see popular search queries in the **Insights** section of your site’s dashboard. Select the space you want from the drop-down in the top-right, then check the **Search** card to see popular searches — and how many results they had. You can also download the data as a CSV to get more detail.
+You can also see popular search queries in **Analyze → Search**, which shows the most popular searches and how many results each one had.
 
-<figure><img src="../.gitbook/assets/insights.png" alt=""><figcaption><p>In the Insights area you can view the most popular searches in your space, and how many results each one returned.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/insights.png" alt=""><figcaption><p>The Search report shows the most popular searches, and how many results each one returned.</p></figcaption></figure>
 
 You can use these search terms to understand what your users are looking for the most, or check a specific keyword using the bar at the top of the card. If a popular keyword doesn’t have much relevant content in your docs, add references to it in relevant places. And make sure you answer the kinds of questions people may ask about it.
 

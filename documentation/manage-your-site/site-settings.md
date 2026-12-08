@@ -12,7 +12,7 @@ description: Customize and edit settings across your published site
 
 <summary>Site name</summary>
 
-Change the name of your site. If you don't have a custom logo, this is the name that your site visitors will see.
+Rename your site. This is the name shown within GitBook. To change the title visitors see on the published site, use **Customize**.
 
 </details>
 
@@ -78,14 +78,6 @@ Site permissions can also affect the permissions of linked spaces that use **Inh
 [overview.md](../gitbook-agent/overview.md)
 {% endcontent-ref %}
 
-### Styleguide
-
-Create, reuse, or detach the style guide that defines your team's writing rules and keeps GitBook Agent consistent.
-
-{% content-ref url="../create-content/styleguide/" %}
-[styleguide](../create-content/styleguide/)
-{% endcontent-ref %}
-
 ### Audience
 
 <details>
@@ -130,26 +122,6 @@ Publish your content on a subdirectory (e.g. `yourcompany.com/docs`). Learn more
 [site-redirects.md](../publish/site-redirects.md)
 {% endcontent-ref %}
 
-### Features
-
-<details>
-
-<summary>PDF export <picture><source srcset="../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture></summary>
-
-Let your visitors export your site as a PDF. See [pdf-export.md](../publish/pdf-export.md "mention") for more info.
-
-</details>
-
-<details>
-
-<summary>Page ratings <picture><source srcset="../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture></summary>
-
-Choose whether or not visitors to your published content can leave a rating on each page to let you know how they feel about it. They’ll be able to choose a sad, neutral, or happy face.
-
-You can review the results of these ratings by opening [**Analyze → Traffic**](../analytics/insights/traffic.md) in your site’s sidebar, then selecting **Page feedback**.
-
-</details>
-
 ### Plan
 
 {% content-ref url="../account-and-billing/plans/" %}
@@ -160,6 +132,8 @@ You can review the results of these ratings by opening [**Analyze → Traffic**]
 
 These site options are outside **Settings**:
 
+* **Customize → Configure**: turn on **Page ratings** and **Export as PDF**, and set the social preview image. Page ratings and PDF export are available on Essential and Ultimate site plans. See [extra-configuration.md](customization/extra-configuration.md "mention") and [pdf-export.md](../publish/pdf-export.md "mention").
+* **Improve → Style guide**: create, reuse, or detach the style guide that defines your team's writing rules and keeps GitBook Agent consistent. See [styleguide](../create-content/styleguide/ "mention").
 * **Customize → AI Assistant**: turn AI Assistant on or off, and choose where it appears and how it greets visitors. The search box placement (AI Assistant Ask) is available on Essential and Ultimate site plans. The sidebar placement (AI Assistant Chat) is available on Ultimate. AI features use AI credits. See [gitbook-ai-assistant.md](../ai-for-your-readers/gitbook-ai-assistant.md "mention").
 * **Extend → MCP access**: configure MCP servers that AI Assistant can use when answering questions inside your docs. Available on Ultimate site plans. See [mcp-servers-for-published-docs.md](../ai-for-your-readers/mcp-servers-for-published-docs.md "mention").
 * **Extend → Connections**: bring external content into your site. See [connections.md](../ai-for-your-readers/connections.md "mention").

@@ -50,7 +50,7 @@ We will need these values to configure the Okta Integration.
 
 ### Install and configure the Okta integration
 
-Navigate to the Integrations tab in the site you want to publish and locate the Okta integration.
+Go to **Extend → Integrations** for the site you want to publish and locate the Okta integration.
 
 <figure><img src="../../../.gitbook/assets/25_04_10_setting_up_okta_5.png" alt="A GitBook screenshot showing the site settings page"><figcaption></figcaption></figure>
 

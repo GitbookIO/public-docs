@@ -35,14 +35,14 @@ Your plan will be switched over to new pricing automatically, using the followin
 * We will convert all the members in your organization to our new **Pro** plan.
 * We will convert your docs site with the highest traffic into a **Premium** site, which will be added to your bill.
 * All your other sites will be downgraded to Basic sites, which are free.
-* You can check your updated bill by visiting your GitBook organization after the deadline, choosing **Settings** > **Organization settings** and clicking the **Billing** option.
+* You can check your updated bill by visiting your GitBook organization after the deadline, clicking **Billing** under **Organization** in the sidebar.
 
 #### If you’re on a legacy Pro plan
 
 * We will convert all the members in your organization to our new **Pro** plan.
 * We will convert your docs site with the highest traffic into a **Ultimate** site, which will be added to your bill.
 * All your other sites will be downgraded to Basic sites, which are free.
-* You can check your updated bill by visiting your GitBook organization after the deadline, choosing **Settings** > **Organization settings** and clicking the **Billing** option.
+* You can check your updated bill by visiting your GitBook organization after the deadline, clicking **Billing** under **Organization** in the sidebar.
 
 {% hint style="info" %}
 If your site setup is very complex and has multiple sites with authenticated access or share links, our support team can help with your migration. [Get in touch](mailto:support@gitbook.com) and they’ll walk you through your options and help you find the right setup.
@@ -109,7 +109,7 @@ This discount will be applied automatically when you complete the migration, as 
 
 If you are billed monthly, the new pricing will begin on your next bill date. If you are billed annually, you will receive a new, prorated bill on the day you complete the migration — whether you do it manually, or it’s completed automatically on the deadline.
 
-You can check your updated bill by visiting your GitBook organization after the deadline, choosing **Settings** > **Organization settings** and clicking the **Billing** section.
+You can check your updated bill by visiting your GitBook organization after the deadline, clicking **Billing** under **Organization** in the sidebar.
 
 [Head to the GitBook app](https://app.gitbook.com/) to start your migration manually, and be guided through the process.
 

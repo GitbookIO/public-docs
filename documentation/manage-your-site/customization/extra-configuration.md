@@ -73,6 +73,14 @@ If your section is connected to a Git repository, you can enable this option in 
 
 Enable this option to allow visitors to [export a PDF](../../publish/pdf-export.md) of your documentation.
 
+### Page ratings
+
+Turn on **Page ratings** to let visitors rate each page with a sad, neutral, or happy face. Review the results in [**Analyze → Traffic**](../../analytics/insights/traffic.md) under **Page feedback**. Page ratings are available on Essential and Ultimate site plans.
+
+### Social preview
+
+Upload an image to customize how your site appears when shared on social media. For best results, use an image of 1280×630 pixels.
+
 ### Privacy policy
 
 In the **Privacy policy** section of the **Configure** tab, you can link to your own privacy policy to help visitors understand how your GitBook content uses cookies and how you protect their privacy. If you choose not to set one, your site will default to [GitBook’s privacy policy](https://gitbook.com/docs/policies/privacy-and-security/statement/cookies).
