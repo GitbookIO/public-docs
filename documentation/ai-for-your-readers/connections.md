@@ -11,7 +11,7 @@ Connections let you bring external content into your docs site.
 
 Connected content can appear in [AI Assistant](gitbook-ai-assistant.md), so visitors get answers drawn from everything you publish rather than your docs alone. Some connections also help GitBook generate change requests and identify [content gaps](../analytics/content-gaps.md). An MCP server connection can additionally let visitors carry out tasks from your docs.
 
-In your site’s sidebar, go to **Settings → Connections**.
+Go to **Extend → Connections**.
 
 ### Available connections
 
@@ -51,7 +51,7 @@ After you save the connection, GitBook starts syncing records from that source.
 
 In the connections list, you can review the sync status, record count, and last sync time.
 
-Connected URLs refresh once a day by default. You can also trigger a refresh manually from your site’s **Settings** → **Connections**.
+Connected URLs refresh once a day by default. You can also trigger a refresh manually from your site’s **Extend** → **Connections**.
 {% endstep %}
 
 {% step %}

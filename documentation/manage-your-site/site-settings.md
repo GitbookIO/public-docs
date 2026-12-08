@@ -10,21 +10,21 @@ description: Customize and edit settings across your published site
 
 <details>
 
-<summary>Site title</summary>
+<summary>Site name</summary>
 
-Change the name of your site. If you don't have a custom logo, this is the name that your site visitors will see.
+Rename your site. This is the name shown within GitBook. To change the title visitors see on the published site, use **Customize → Theme**.
 
 </details>
 
 <details>
 
-<summary>Analytics cookie</summary>
+<summary>Insights cookie</summary>
 
 If you want to use GitBook’s [site analytics](../analytics/insights/), your site will use cookies to identify returning visitors and gather the data needed to view your analytics. You can choose to disable these cookies, but it will prevent you from using site analytics.\
 \
 The cookies notice appears when your site has analytics enabled through an integration, especially **Google Analytics**.
 
-To remove the notice, open **Site settings → Integrations** <i class="fa-puzzle-piece">:puzzle-piece:</i> in the top-right. Then disable or remove **Google Analytics**.
+To remove the notice, open **Extend → Integrations**. Then disable or remove **Google Analytics**.
 
 Disabling these cookies also turns off [site analytics](../analytics/insights/) for that site.
 
@@ -58,11 +58,11 @@ Unpublish and remove your site from the **Docs site** section in the GitBook app
 
 <details>
 
-<summary>Access</summary>
+<summary>Members</summary>
 
 Manage who can access and administer your docs site.
 
-Open **Access** and click **Manage permissions**. You can also use **Share** from the site’s **Overview** page.
+Open **Settings → Members** to invite members or teams and see who has access. You can also use **Manage members** from the site’s **Overview** page.
 
 Site permissions are available on all plans.
 
@@ -76,14 +76,6 @@ Site permissions can also affect the permissions of linked spaces that use **Inh
 
 {% content-ref url="../gitbook-agent/overview.md" %}
 [overview.md](../gitbook-agent/overview.md)
-{% endcontent-ref %}
-
-### Styleguide
-
-Create, reuse, or detach the style guide that defines your team's writing rules and keeps GitBook Agent consistent.
-
-{% content-ref url="../create-content/styleguide/" %}
-[styleguide](../create-content/styleguide/)
 {% endcontent-ref %}
 
 ### Audience
@@ -130,68 +122,20 @@ Publish your content on a subdirectory (e.g. `yourcompany.com/docs`). Learn more
 [site-redirects.md](../publish/site-redirects.md)
 {% endcontent-ref %}
 
-### Features
-
-<details>
-
-<summary>PDF export <picture><source srcset="../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture></summary>
-
-Let your visitors export your site as a PDF. See [pdf-export.md](../publish/pdf-export.md "mention") for more info.
-
-</details>
-
-<details>
-
-<summary>Page ratings <picture><source srcset="../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture></summary>
-
-Choose whether or not visitors to your published content can leave a rating on each page to let you know how they feel about it. They’ll be able to choose a sad, neutral, or happy face.
-
-You can review the results of these ratings by opening [**Analyze → Traffic**](../analytics/insights/traffic.md) in your site’s sidebar, then selecting **Page feedback**.
-
-</details>
-
-### AI & MCP
-
-AI settings are available on different plans. The search box placement (AI Assistant Ask) is available on Essential and Ultimate site plans. The sidebar placement (AI Assistant Chat) and MCP connectors are available on Ultimate. AI features use AI credits.
-
-<details>
-
-<summary>AI Assistant <picture><source srcset="../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture></summary>
-
-Turn AI Assistant on or off for your site. See [gitbook-ai-assistant.md](../ai-for-your-readers/gitbook-ai-assistant.md "mention") for more info.
-
-</details>
-
-<details>
-
-<summary>Appearance <picture><source srcset="../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture></summary>
-
-Use **Placement** to choose where the Assistant appears: **Sidebar** for the full chat experience (AI Assistant Chat), available on Ultimate site plans, or **Search box** to answer questions in your site’s search bar (AI Assistant Ask), available on Essential and Ultimate site plans. You can also set the Assistant greeting here, which applies to the sidebar placement only. See [gitbook-ai-assistant.md](../ai-for-your-readers/gitbook-ai-assistant.md "mention") for more info.
-
-</details>
-
-<details>
-
-<summary>Extend AI Assistant with MCP connectors <picture><source srcset="../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture></summary>
-
-Configure MCP servers that AI Assistant can use when answering questions inside your docs. This setting is available on Ultimate site plans. See [mcp-servers-for-published-docs.md](../ai-for-your-readers/mcp-servers-for-published-docs.md "mention") for more info.
-
-</details>
-
-### Connections
-
-{% content-ref url="../ai-for-your-readers/connections.md" %}
-[connections.md](../ai-for-your-readers/connections.md)
-{% endcontent-ref %}
-
-### Structure
-
-{% content-ref url="site-structure/" %}
-[site-structure](site-structure/)
-{% endcontent-ref %}
-
 ### Plan
 
 {% content-ref url="../account-and-billing/plans/" %}
 [plans](../account-and-billing/plans/)
 {% endcontent-ref %}
+
+### Elsewhere in the site sidebar
+
+These site options are outside **Settings**:
+
+* **Customize → Configure**: turn on **Page ratings** and **Export as PDF**, and set the social preview image. Page ratings and PDF export are available on Essential and Ultimate site plans. See [extra-configuration.md](customization/extra-configuration.md "mention") and [pdf-export.md](../publish/pdf-export.md "mention").
+* **Improve → Style guide**: your site's style guide, which defines your team's writing rules and keeps GitBook Agent consistent. See [styleguide](../create-content/styleguide/ "mention").
+* **Customize → AI Assistant**: turn AI Assistant on or off, and choose where it appears and how it greets visitors. The **Ask** placement (AI Assistant Ask) is available on Essential and Ultimate site plans. The **Chat** placement (AI Assistant Chat) is available on Ultimate. AI features use AI credits. See [gitbook-ai-assistant.md](../ai-for-your-readers/gitbook-ai-assistant.md "mention").
+* **Extend → MCP access**: copy your site's MCP endpoint and set up MCP clients such as Claude, ChatGPT, and VS Code. See [mcp-servers-for-published-docs.md](../ai-for-your-readers/mcp-servers-for-published-docs.md "mention").
+* **Extend → Connections**: bring external content and MCP servers into your site for AI Assistant to use. See [connections.md](../ai-for-your-readers/connections.md "mention").
+* **Extend → Docs Embed**: copy the embed script URL. See [embedding](../publish/embedding/ "mention").
+* **Site structure**: add, reorder, and remove sections and variants. See [site-structure](site-structure/ "mention").

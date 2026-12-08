@@ -14,7 +14,7 @@ This guide walks you through how to configure GitBook to work with Auth0, pass u
 
 Before you can personalize your docs, you’ll need to protect them behind Auth0 login.
 
-Start by heading to your **site settings** in GitBook, opening the **Integrations** tab, and installing the **Auth0** integration.
+Start by opening **Extend → Integrations** for your site in GitBook, and installing the **Auth0** integration.
 
 Next, log into your [Auth0 dashboard](https://auth0.com/), and create a new application. Set it up for Node.js and Express (or whichever framework you’re using).
 
@@ -28,7 +28,7 @@ Then, copy the **Callback URL** from GitBook and paste it into the “Allowed ca
 
 Back in GitBook, enable the toggle labeled **Include claims in JWT token**, then click **Save**.
 
-Finally, head to the **Audience** tab in your site settings. Under **Access**, choose **Authenticated Access**, and select **Auth0** from the dropdown.
+Finally, open **Settings → Audience**. Under **Access**, choose **Authenticated Access**, and select **Auth0** from the dropdown.
 
 Publish your site and test it — visiting your docs should now prompt a login via Auth0.
 
@@ -94,9 +94,9 @@ Now that claims are being passed to GitBook, you can use them to show or hide co
 
 Let’s say you’ve created a special **Enterprise** section in your docs. To make it only visible to users with the `isEnterprise` claim:
 
-1. Go to **Site settings → Structure**
-2. Click the **three-dot menu** next to your Enterprise section
-3. Choose **Set audience → Conditional**
+1. Open **Site structure**
+2. Open the row menu next to your Enterprise section
+3. Choose **Site audience → Conditional**
 4. In the condition editor, paste:
 
 ```javascript
@@ -111,7 +111,7 @@ That’s it — only enterprise users will now see this section when they visit 
 
 You can simulate different types of users using segments in the editor preview.
 
-Go to the **Preview** tab in your site settings.
+Open **Preview** from the site header.
 
 From the dropdown in the top bar, choose **Create new segment**. Name it “Enterprise user” and use this JSON:
 

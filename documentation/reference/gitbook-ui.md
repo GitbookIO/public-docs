@@ -28,11 +28,7 @@ When you open GitBook, you land on your organization **Home**: every docs site i
 *   **Settings**\
     [Organization settings](../account-and-billing/organization-settings.md) and [account settings](../account-and-billing/account-settings.md) share one dedicated screen. It groups settings by **Account** and **Organization**.
 
-    **Account** includes **General**, **Notifications**, **Organizations**, and **Developer tools**. **Organization** includes **General**, **Members**, **Merge rules**, **GitBook Agent**, **Integrations**, **OpenAPI**, **Translations**, **Invite links**, **Teams**, **Access**, and **Billing**. Click **Back to app** to return to your work.
-* **Styleguides**\
-  View every [style guide](../manage-your-site/site-structure/) in your organization and the sites that use it.
-* **Trash**\
-  Deleted sections appear in **Trash**. You can restore them for up to seven days — after that, they're permanently deleted.
+    **Account** includes **General**, **Notifications**, **Organizations**, and **Developer tools**. **Organization** includes **General**, **Members**, **Merge rules**, **GitBook Agent**, **Integrations**, **OpenAPI**, **Translations**, **Invite links**, **Teams**, **Access**, **Audit logs**, and **Billing**. Click **Back to app** to return to your work.
 
 ### Site sidebar
 
@@ -43,7 +39,7 @@ Opening a site replaces the sidebar with that site's content and tools: the same
 * **Site tools**\
   **Overview**, **Change requests**, **Site structure**, **Customize**, **Extend**, and **Settings**, plus **Git Sync** and **Triage** where they apply. Each opens in the main view.
 * **Analyze**\
-  [**Traffic**](../analytics/insights/traffic.md), [**Agents & MCP**](../analytics/insights/agents-and-mcp.md), and [**AI Assistant**](../analytics/insights/ai-insights.md) reports.
+  [**Traffic**](../analytics/insights/traffic.md), [**Agents & MCP**](../analytics/insights/agents-and-mcp.md), [**AI Assistant**](../analytics/insights/ai-insights.md), **Engagement**, and **Search** reports.
 * **Improve**\
   [**Style guide**](../create-content/styleguide/), [**Content gaps**](../analytics/content-gaps.md), and [**Broken links**](../analytics/broken-links.md).
 *   **Content**\
@@ -152,7 +148,7 @@ Site tools open from the top of the site sidebar in the main view. The site head
 * **Extend**\
   **Connections**, **Channels**, **Docs Embed**, **MCP access**, and [**Integrations**](../manage-your-site/install-an-integration.md).
 
-Under **Analyze**, the [site analytics](../analytics/insights/) reports show how people and agents read your site: **Traffic**, **Agents & MCP**, and **AI Assistant**.
+Under **Analyze**, the [site analytics](../analytics/insights/) reports show how people and agents read your site: **Traffic**, **Agents & MCP**, **AI Assistant**, **Engagement**, and **Search**.
 
 Under **Improve**, GitBook checks your published docs and helps you fix what it finds:
 

@@ -20,7 +20,7 @@ Configure authenticated access, define visitor claims, and apply conditions to p
 
 If you use a supported provider, install its integration:
 
-1. In your docs site, go to **Settings → Integrations**.
+1. In your docs site, go to **Extend → Integrations**.
 2. Install the integration for your provider.
 3. Follow your provider’s setup guide.
 
@@ -100,7 +100,7 @@ For example, this schema expects a claim that identifies a customer:
 
 Open the condition editor for the content you want to keep private:
 
-* For a section, go to **Settings → Structure**. In the section actions menu, click **Add condition**.
+* For a section, open **Site structure**. In the section actions menu, click **Add condition**.
 * For a page, in the page actions menu, click **Add condition**.
 * For part of a page, use the inline palette to add a **Conditional content** block. Click the condition badge on the block.
 

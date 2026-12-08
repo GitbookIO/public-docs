@@ -61,22 +61,22 @@ If you’re embedding the Assistant in your product, you can also dynamically se
 
 Under **Appearance**, set **Placement** to choose where readers reach the Assistant:
 
-* **Sidebar** (default): AI Assistant Chat, the full chat experience. Available on Ultimate site plans.
-* **Search box**: AI Assistant Ask, inline answers alongside keyword search results. Available on Essential and Ultimate site plans.
+* **Chat** (default): AI Assistant Chat, the full chat experience in its own sidebar. Available on Ultimate site plans.
+* **Ask**: AI Assistant Ask, one question answered in your search bar. Available on Essential and Ultimate site plans.
 
 {% hint style="info" %}
-The Assistant greeting applies to the sidebar placement only, so it's hidden while **Placement** is set to **Search box**.
+The Assistant greeting applies to the **Chat** placement only, so it's hidden while **Placement** is set to **Ask**.
 {% endhint %}
 
 {% hint style="warning" %}
-Turning **AI Assistant** off and on again resets **Placement** to **Sidebar**. If your site uses the search box placement, set it again after re-enabling the Assistant.
+Turning **AI Assistant** off and on again resets **Placement** to **Chat**. If your site uses the **Ask** placement, set it again after re-enabling the Assistant.
 {% endhint %}
 
 ## Using AI Assistant in published docs <a href="#how-do-i-use-gitbook-ai-in-published-docs" id="how-do-i-use-gitbook-ai-in-published-docs"></a>
 
 How readers reach the Assistant depends on its placement.
 
-### Sidebar placement
+### Chat placement
 
 Visitors can access AI Assistant in three ways:
 
@@ -84,9 +84,9 @@ Visitors can access AI Assistant in three ways:
 * Click the **AI Assistant** <i class="fa-gitbook-assistant">:gitbook-assistant:</i> button next to the **Ask or search…** bar
 * Type a question into the **Ask or search…** bar and choose the 'Ask…' option at the top of the menu
 
-### Search box placement
+### Ask placement
 
-With **Placement** set to **Search box**, users can ask a question directly in the **Ask or search…** bar at the top of the page, alongside the keyword results.
+With **Placement** set to **Ask**, users can ask a question directly in the **Ask or search…** bar at the top of the page, alongside the keyword results.
 
 They can open this by clicking it directly, or by pressing <kbd>⌘</kbd> + <kbd>K</kbd> on Mac or <kbd>Ctrl</kbd> + <kbd>K</kbd> on PC.
 
@@ -135,9 +135,9 @@ You can use connections when you want GitBook to sync records into your site, or
 {% tab title="Add a connection" %}
 {% stepper %}
 {% step %}
-**Open your site's settings**
+**Open Connections**
 
-Open your site dashboard. Then choose **Settings** → **Connections**.
+Open your site dashboard. Then choose **Extend** → **Connections**.
 {% endstep %}
 
 {% step %}
@@ -159,23 +159,23 @@ GitBook can then use those records in search and AI Assistant.
 {% tab title="Add an MCP server" %}
 {% stepper %}
 {% step %}
-**Open your site's settings**
+**Open Connections**
 
-Open your site dashboard. Then choose **Settings** → **AI & MCP**.
+Open your site dashboard. Then choose **Extend** → **Connections**.
 {% endstep %}
 
 {% step %}
 **Add a new server**
 
-In the MCP servers table, click **Add MCP server**.
+Under **Connect a source**, click **MCP server**.
 {% endstep %}
 
 {% step %}
 **Enter the server details**
 
-Give the server a name. Add its URL.
+Give the server a name. Add its URL, and choose the transport (**Streamable HTTP** is recommended).
 
-Then configure any HTTP headers GitBook must send with each request.
+Then configure any HTTP headers GitBook must send with each request, and click **Add MCP server**.
 {% endstep %}
 {% endstepper %}
 {% endtab %}

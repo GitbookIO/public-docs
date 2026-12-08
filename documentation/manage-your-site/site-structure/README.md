@@ -18,7 +18,7 @@ Content in your site can serve as one of two different content types, which dete
 
 By managing the structure of your site, you can also manage your site’s top navigation bar. This navigation bar lets visitors open sections, groups, and external links.
 
-Open the structure editor from **Site structure** in the site sidebar. Here you can see your site's sections, variants, and external links.
+Open **Site structure**. The structure tree on the left shows your site's sections, variants, groups, and external links. Select an item to edit it on the right.
 
 Your site starts out with a single section with your site's name and a single variant with the content you created during your site's setup.
 
@@ -26,9 +26,9 @@ Your site starts out with a single section with your site's name and a single va
 
 ### Adding a section to your docs site
 
-To add a [section](site-sections.md), click the **Add section** button underneath the table and choose the content to add. The new section is then added to the table and will be available to visitors as a tab at the top of your site.
+To add a [section](site-sections.md), click **New** above the structure tree and choose **Section**. In the **Add section** dialog, create new content from **Blank** or a template, or choose **Use existing content**. The new section is then added to the tree and will be available to visitors as a tab at the top of your site.
 
-To add a [variant](variants.md), click the **Add variant** button in the section you’d like to add to, then choose the content to add. The new variant is then added to the list of variants within the chosen section and will be available to visitors in the variant dropdown on your site.
+To add a [variant](variants.md), select the section you’d like to add to and click **Add variant**, then choose the content to add. The new variant is then added to the list of variants within the chosen section and will be available to visitors in the variant dropdown on your site.
 
 When you add content — as a variant or a section — a name and slug will be generated based on its title.
 
@@ -39,18 +39,17 @@ External links add destinations outside your site to its navigation. Add a link 
 To add an external link:
 
 1. In the site sidebar, open **Site structure**.
-2. In the add menu, select **External link**.
-3. Enter the link label and destination URL.
-4. Choose whether to add the link separately or to a section group.
-5. Click **Save**.
+2. Click **New**, then select **External link**.
+3. Enter a title, the destination URL, and an optional description.
+4. Click **Add external link**.
 
-The link appears in your published site's navigation at the position you choose.
+External links start as drafts and aren’t visible on your published site until you undraft them.
 
 ### Changing sections or variants
 
 <div data-full-width="false"><figure><img src="../../.gitbook/assets/25_12_10_edit_variant_light.png" alt="A GitBook screenshot showing how to edit a variant"><figcaption><p>Update a site section or variant.</p></figcaption></figure></div>
 
-You can change the name and slug of each of your sections and variants by clicking the **Edit** <picture><source srcset="../../.gitbook/assets/25_01_10_edit_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_edit_icon_light.svg" alt="The Edit icon in GitBook"></picture> button in the table row of the item you’d like to edit. This will open a modal. Edit the field(s) you’d like to change, then click the **Save** button to save.
+To change the title, slug, or other settings of a section or variant, select it in the structure tree, edit the fields you’d like to change, then click **Save**.
 
 {% hint style="info" %}
 Changing a section's slug will change its canonical URL. GitBook will create an automatic redirect from the old URL to the new one. You can also [manually create redirects](../../publish/site-redirects.md).
@@ -60,21 +59,21 @@ Changing a section's slug will change its canonical URL. GitBook will create an 
 Slugs are unique across your entire organization — each path can only be used on one site, even across different sites. If you see a "path is already taken" error, another site is already using that slug. Choose a slightly varied slug that's still meaningful for your content.
 {% endhint %}
 
-To replace a section or variant, first delete it by clicking its **Edit** <picture><source srcset="../../.gitbook/assets/25_01_10_edit_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_edit_icon_light.svg" alt="The Edit icon in GitBook"></picture> button, then click the **Delete** button in the lower left of the modal. Once the item is deleted, click the **Add section** or **Add variant** button to add it again.
+To replace a section or variant, first select it and click **Remove**. Then add the new content with **New** or **Add variant**.
 
 ### Reordering sections or variants
 
-Your site displays sections and variants in the order that they appear in your **Site structure** table. They can be reordered by grabbing the **Drag handle** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> and moving it up or down. The changed order will be reflected on your site immediately.
+Your site displays sections and variants in the order that they appear in the structure tree. They can be reordered by grabbing the **Drag handle** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> and moving it up or down. The changed order will be reflected on your site immediately.
 
 You can also use the keyboard to select and move content. Select a section or variant with the space bar, then use the arrow keys to move it up or down. Hit the space bar again to confirm the new position.
 
 ### Setting default content
 
-If you have multiple sections in your site, one section will be marked as **Default**. This section is shown when visitors arrive on your site, and is served from your site’s root URL. Other sections each have a slug that is appended to the root URL.
+If you have multiple sections in your site, one section is the home section, marked with a home icon. This section is shown when visitors arrive on your site, and is served from your site’s root URL. Other sections each have a slug that is appended to the root URL.
 
 If you have multiple variants within a section, one variant will be marked as the default. Like sections, the default variant is shown when visitors arrive on your site, or when they visit a section. Other variants each have a slug that’s appended to the section’s URL.
 
-To set a section or variant as default, click on the **Actions menu** <picture><source srcset="../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture> in its table row and then click **Set as default**.
+To set a section or variant as default, select it and click **Set as home**, or open its row menu and click **Set as home**.
 
 {% hint style="info" %}
 Setting content as default removes its slug field, as it will be served from the section root instead. GitBook redirects the old slug to the appropriate path, to ensure visitors keep seeing your content.
@@ -82,9 +81,8 @@ Setting content as default removes its slug field, as it will be served from the
 
 ### Remove content from a site
 
-To remove a section or variant from a site, open the structure editor from **Site structure** in the site sidebar and find the content you want to remove.
+To remove a section or variant from a site, open **Site structure**, select the content you want to remove, and click **Remove**. You can also open the item’s row menu and choose **Remove**.
 
-Open the **Actions menu** <picture><source srcset="../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture> for the content you want to remove and choose **Remove**.
 
 {% hint style="success" %}
 Removing content from your site will remove it from the published site, but **will not delete the content itself** — you can still find it in [All content](../../create-content/content-structure/all-content.md).

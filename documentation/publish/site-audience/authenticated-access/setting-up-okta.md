@@ -50,7 +50,7 @@ We will need these values to configure the Okta Integration.
 
 ### Install and configure the Okta integration
 
-Navigate to the Integrations tab in the site you want to publish and locate the Okta integration.
+Go to **Extend → Integrations** for the site you want to publish and locate the Okta integration.
 
 <figure><img src="../../../.gitbook/assets/25_04_10_setting_up_okta_5.png" alt="A GitBook screenshot showing the site settings page"><figcaption></figcaption></figure>
 
@@ -68,7 +68,7 @@ Copy the URL displayed in the modal and enter it as a Sign-In redirect URI in Ok
 
 <figure><img src="../../../.gitbook/assets/25_04_10_setting_up_okta_4.png" alt="An Okta screenshot showing the sign-in redirect URI configuration"><figcaption></figcaption></figure>
 
-Now, in GitBook, close the integrations modal and click on the Manage site button. Navigate to **Audience**, select **Authenticated access**, and choose Okta as the backend. Then, click **Update audience**. Go to the site’s screen and click **Publish**.\
+Now, in GitBook, close the integrations modal and go to **Settings → Audience**. Select **Authenticated**, and choose Okta as the backend. Then, click **Update audience**. Go to the site’s screen and click **Publish**.\
 \
 The site is now published behind authenticated access controlled by your Okta application. To try it out, click on Visit. You will be asked to sign in with Okta, which confirms that your site is published behind authenticated access using Okta.
 

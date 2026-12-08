@@ -29,10 +29,10 @@ You can customize and override the default configuration with custom actions, to
 Before embedding your docs, ensure:
 
 1. **Your docs are published** and accessible at a URL (e.g., `https://docs.company.com`).
-2. **You have retrieved the embed script URL** from your site settings (Settings → AI & MCP → Embed).
+2. **You have retrieved the embed script URL** from your site settings (**Extend → Docs Embed**).
 
 {% hint style="info" %}
-If you want to use the Assistant tab, [AI Assistant must be enabled](../../ai-for-your-readers/gitbook-ai-assistant.md) for your docs site (Settings → AI & MCP).
+If you want to use the Assistant tab, [AI Assistant must be enabled](../../ai-for-your-readers/gitbook-ai-assistant.md) for your docs site (**Customize → AI Assistant**).
 {% endhint %}
 {% endstep %}
 

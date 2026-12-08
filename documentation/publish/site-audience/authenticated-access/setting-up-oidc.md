@@ -72,7 +72,7 @@ Please look at the list of allowed scopes in your Identity Provider's documentat
 
 Hit Save.
 
-Now, in GitBook, close the integrations modal and click on the Manage site button. Navigate to **Audience**, select **Authenticated access**, and choose OIDC as the backend. Then, click **Update audience**. Go to the site’s screen and click **Publish**.\
+Now, in GitBook, close the integrations modal and go to **Settings → Audience**. Select **Authenticated**, and choose OIDC as the backend. Then, click **Update audience**. Go to the site’s screen and click **Publish**.\
 \
 The site is now published behind authenticated access controlled by your identity provider. To try it out, click on Visit. You will be asked to sign in with OIDC, which confirms that your site is published behind authenticated access using OIDC.
 

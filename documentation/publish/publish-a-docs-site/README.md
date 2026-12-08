@@ -14,7 +14,7 @@ A docs site's content lives in its [sections](../../manage-your-site/site-struct
 
 To create a docs site:
 
-1. From your organization **Home**, click the **+** icon next to **Sites**.
+1. From your organization **Home**, click **Create a site** (the **+** next to **Docs sites**) in the sidebar.
 2. Enter a name that visitors will recognize.
 3. Click **Create**.
 4. Select a starting point: a documentation template, an import, an OpenAPI specification, a blank section, or Git Sync.

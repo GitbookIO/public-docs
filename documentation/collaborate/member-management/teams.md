@@ -10,7 +10,7 @@ Teams allow you to manage user access at scale. By creating a specific team, con
 
 You can create, edit, and remove teams in the **Teams** section of your organization settings.
 
-To find this, click the settings icon at the bottom of your window. Choose organization settings for your desired organization, then click the Teams option in the sidebar.
+To find this, click **Settings** under **Organization** in the sidebar, then choose **Teams**.
 
 On this page, you can view and search your current teams, or click one to open the team details page and see more information about it and its members.
 

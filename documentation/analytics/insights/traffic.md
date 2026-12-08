@@ -18,7 +18,7 @@ At the top, you’ll find page views, visitors, sessions, and searches for the p
 
 **Top pages** ranks the pages your readers open, so you can see what your site is used for.
 
-Next to it, **Page feedback** shows how readers rate your content once you’ve enabled [page rating](../../manage-your-site/site-settings.md#page-ratings-pro-and-enterprise-plans) in the **Customize** menu, along with the comments they left. Low-rated pages, read together with their comments, are usually the fastest place to start improving your docs.
+To see how readers rate your content, turn on [page ratings](../../manage-your-site/customization/extra-configuration.md#page-ratings) in **Customize → Configure**, then open **Analyze → Engagement** and look at **Page feedback**. Low-rated pages, read together with their comments, are usually the fastest place to start improving your docs.
 
 {% hint style="info" %}
 **Why can’t I see any feedback data for my site?**\

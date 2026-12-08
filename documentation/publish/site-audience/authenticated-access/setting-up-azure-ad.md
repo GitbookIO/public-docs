@@ -65,7 +65,7 @@ Start by creating an app registration in your Microsoft Entra ID dashboard. This
 Once you've created the Azure AD app registration, the next step is to install the Azure AD integration in GitBook and link it with your Azure application using the credentials you generated earlier:
 
 1. Navigate to the site where you’ve [enabled authenticated access](enabling-authenticated-access.md#enable-authenticated-access) and want to use Azure AD as the identity provider.
-2.  Click on the **Integrations** button in the top right from your site’s settings.<br>
+2.  Go to **Extend → Integrations** for your site.<br>
 
     <figure><img src="../../../.gitbook/assets/25_04_10_va_site_integration_overview_screen.png" alt="A GitBook screenshot showing the site settings overview"><figcaption></figcaption></figure>
 3. Click on **Authenticated Access** from the categories in the sidebar.
@@ -87,8 +87,8 @@ Once you've created the Azure AD app registration, the next step is to install t
 
     <figure><img src="../../../.gitbook/assets/25_07_21_image.png" alt="An Azure screenshot showing where to enter the redirect URI"><figcaption></figcaption></figure>
 13. Head back to **Azure integration** installation screen **in GitBook**.
-14. Close the integration dialogs and click on the **Settings** tab in the site screen.
-15. Browse to **Audience** and select **Authenticated access** (if not already selected).
+14. Close the integration dialogs and open **Settings** for the site.
+15. Browse to **Audience** and select **Authenticated** (if not already selected).
 16. Select **Azure** from the dropdown in the **Authentication backend** section.
 17. Click **Update audience**.<br>
 

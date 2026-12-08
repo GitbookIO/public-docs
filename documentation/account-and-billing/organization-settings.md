@@ -10,8 +10,7 @@ View and manage your GitBook organization’s settings. These include members, s
 
 ### Access the settings for an organization
 
-1. At the top of the sidebar, open the organization menu.
-2. Click **Settings**.
+1. In the sidebar, under **Organization**, click **Settings**.
 
 Settings open in a dedicated screen. Your personal **Account** settings include **General**, **Notifications**, **Organizations**, and **Developer tools**. Your **Organization** settings appear in the sidebar. Click **Back to app** to return to your work.
 
@@ -29,7 +28,11 @@ Update your organization’s logo and name.
 
 [GitBook AI](../create-content/searching-your-content/gitbook-ai.md)-powered search lets members ask questions about your content in natural language. You can also enable GitBook AI for published content in your site’s [customization settings](../manage-your-site/customization/).
 
-**Actions**
+**Publishing**
+
+See your organization’s GitBook domain and edit its subdomain, and choose the default docs site that visitors to that domain open.
+
+**Danger**
 
 Delete your organization from this section.
 
@@ -117,17 +120,17 @@ Create and manage links that let people join your organization.
 
 Configure how members join, sign in, and get access to your organization. See [SSO & SAML](sso-and-saml/) for setup steps.
 
-**Allowed email domains**
+**Domains**
 
-People with a verified email address on a domain you add can join the organization when they sign in. Only work email domains are accepted.
+Click **Add domain** to add a domain. People with a verified email address on a domain you add can join the organization when they sign in. Only work email domains are accepted.
 
 **Default role**
 
 Choose the [role](../collaborate/member-management/roles.md) new members get when they join automatically, through an allowed email domain or your identity provider.
 
-**SAML**
+**Identity providers**
 
-If you’re on the Enterprise plan, configure SAML single sign-on with your preferred identity provider. [Contact sales](mailto:sales@gitbook.com) to upgrade to Enterprise.
+If you’re on the Enterprise plan, click **Add identity provider** to configure SAML single sign-on with your preferred identity provider. Use **Enforce SSO login** to require members to sign in through it. [Contact sales](mailto:sales@gitbook.com) to upgrade to Enterprise.
 
 </details>
 
