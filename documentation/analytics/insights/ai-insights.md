@@ -43,6 +43,10 @@ To see what visitors ask about one page, click **Filter** and choose **Page**. T
 
 The **Filter** menu also includes **Only relevant questions**, **Unanswered questions**, **Visitor type**, **Authenticated visitor**, **Relevance**, **Answered**, **Channel**, and **Topic**.
 
+Each question shows whether a person or an AI agent asked it. You can also filter the report by signed-in and anonymous visitors to compare how often AI Assistant answers each group.
+
+In the detail view, use the previous and next arrows to step through questions, then return to the same place in the questions table. Analytics filters, such as a campaign filter, stay in place when you move between reports.
+
 At the top of the detail view, you can review the question itself, how often visitors asked it, its type, and the topics it belongs to.
 
 ### Conversations and answer quality

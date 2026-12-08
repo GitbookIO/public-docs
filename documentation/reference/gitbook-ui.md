@@ -144,7 +144,7 @@ Site tools open from the top of the site sidebar in the main view. The site head
 * **Change requests**\
   Change requests across your site's sections.
 * **Site structure**\
-  Use the [structure editor](../manage-your-site/site-structure/) to add, reorder, publish, and remove sections and groups.
+  Use the [structure editor](../manage-your-site/site-structure/) to add, reorder, publish, and remove sections and groups. Search the structure editor to filter the site’s content.
 * **Settings**\
   [Site settings](../manage-your-site/site-settings.md) include **General**, **Members**, **Agents**, **Audience**, **Domain and URL**, **Redirects**, and **Plan**.
 * **Customize**\

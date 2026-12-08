@@ -71,15 +71,16 @@ Fill a gap by creating a [change request](../collaborate/change-requests/) from 
 
 A site with a large back catalog can surface thousands of gaps at once. Filter the list to find the ones worth working on:
 
-| Filter        | Options                                                 | Use it to                                                                                                                                               |
-| ------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Status        | **Open**, **Changed**, **Rejected**, **Resolved**       | Separate untouched gaps from those a change request already covers, the suggestions your team turned down, and the ones a merged change request closed. |
-| Severity      | **High**, **Medium**, **Low**                           | Work the highest-impact gaps first.                                                                                                                     |
-| Date          | **Last 7 days**, **Last 30 days**                       | See what a recent release or support spike surfaced.                                                                                                    |
-| Topic         | Any topic on your site                                  | Focus on one area of your documentation. Topics are grouped the same way as in the AI Assistant report.                                                 |
-| Type          | Content gap, outdated content, incorrect content, other | Separate missing documentation from documentation that has gone wrong.                                                                                  |
-| Source        | Any connected source                                    | Check what a single source is reporting, such as gaps that only Intercom sees.                                                                          |
-| GitBook Agent | Worked on, not worked on                                | Find gaps nobody has picked up yet.                                                                                                                     |
+| Filter             | Options                                                 | Use it to                                                                                                                                               |
+| ------------------ | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Status             | **Open**, **Changed**, **Rejected**, **Resolved**       | Separate untouched gaps from those a change request already covers, the suggestions your team turned down, and the ones a merged change request closed. |
+| Severity           | **High**, **Medium**, **Low**                           | Work the highest-impact gaps first.                                                                                                                     |
+| Date               | **Last 7 days**, **Last 30 days**                       | See what a recent release or support spike surfaced.                                                                                                    |
+| Topic              | Any topic on your site                                  | Focus on one area of your documentation. Topics are grouped the same way as in the AI Assistant report.                                                 |
+| Type               | Content gap, outdated content, incorrect content, other | Separate missing documentation from documentation that has gone wrong.                                                                                  |
+| Source             | Any connected source                                    | Check what a single source is reporting, such as gaps that only Intercom sees.                                                                          |
+| Sources backing it | Source counts, such as **10+ sources**                  | Start with the gaps that have the most evidence behind them.                                                                                            |
+| GitBook Agent      | Worked on, not worked on                                | Find gaps nobody has picked up yet.                                                                                                                     |
 
 Sort the filtered list by severity to bring the most damaging gaps to the top.
 

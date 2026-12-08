@@ -14,7 +14,7 @@ At the end of this guide, you’ll have a live documentation site, ready to expa
 
 If you’re a coding agent, follow [Set up GitBook](../setup.md). It covers connecting GitBook, the steps that need the person you’re helping, and publishing the site.
 
-To hand the setup to your agent, paste this prompt into it:&#x20;
+To hand the setup to your agent, paste this prompt into it:
 
 {% prompt description="Set up GitBook" %}
 ```markdown
@@ -28,7 +28,7 @@ If you’re following this guide using GitBook app, continue to the next step.
 {% step %}
 #### Create your account
 
-[Create an account](https://app.gitbook.com/join) to get started with your first documentation site.
+[Create an account](https://app.gitbook.com/join) to get started with your first documentation site. If you already have an account, you can sign in with a [passkey](../account-and-billing/account-settings.md) from the first sign-in screen, without entering your email.
 {% endstep %}
 
 {% step %}
@@ -47,6 +47,8 @@ GitBook welcomes you to your new site and asks how you'd like to begin.
 <table><thead><tr><th width="200">Starting point</th><th>Best for</th></tr></thead><tbody><tr><td><strong>Docs template</strong></td><td>Starting from a ready-made documentation layout with placeholder sections — the fastest way to see a full site working.</td></tr><tr><td><strong>Import</strong></td><td>Bringing in existing content from online docs, Markdown, or HTML.</td></tr><tr><td><strong>OpenAPI</strong></td><td>Generating interactive API reference docs from an OpenAPI spec.</td></tr><tr><td><strong>Blank</strong></td><td>Starting from an empty section and building from scratch.</td></tr><tr><td><strong>Sync with Git</strong></td><td>Keeping your docs in sync with a GitHub or GitLab repository.</td></tr></tbody></table>
 
 Or, you can pick from your organization's existing content if you already have some work in GitBook.
+
+If you skip importing content, your new site starts from the sample site template.
 
 This guide follows the template path:
 
@@ -148,6 +150,8 @@ You can publish your site with a click at any time.
 
 1. Open your site from your organization **Home**.
 2. Click **Publish** in the site header.
+
+The first time you publish a site, GitBook asks you to choose its audience, so you know who can see it. See [Publish a docs site](../publish/publish-a-docs-site/) for the options.
 
 Once your site is live, the **Overview** screen updates with a link to the live site.
 

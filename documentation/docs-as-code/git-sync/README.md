@@ -34,6 +34,12 @@ Git Sync supports IP allowlisting for Enterprise customers. If your GitHub, GitL
 Only [administrators and creators](../../collaborate/member-management/roles.md) can enable and configure Git Sync.
 {% endhint %}
 
+{% hint style="info" %}
+Git Sync credentials work only for the member who connected them. To change the repository or branch of an existing Git Sync connection, you need to authenticate again.
+{% endhint %}
+
+Git Sync can import spaces with up to 7,500 pages.
+
 ### Working with AI Agents
 
 When working on your docs locally with Git Sync, you can use GitBook's [skill.md file](../ai-coding-assistants-and-skillmd.md) to provide an AI coding assistant with context about GitBook's blocks, features, and best practices.

@@ -22,6 +22,10 @@ On your published site, readers can filter the updates by tag, so they can find 
 
 Each update has its own anchor link based on its date. Use it to link readers straight to a specific update in a longer changelog. Headings inside an update get their own anchor links too.
 
+### Long changelogs
+
+Published pages with more than 50 entries in a single updates block show 20 entries per page, so long changelogs load quickly. Tag filters, links to an entry, RSS, and Markdown keep working.
+
 ### RSS feed
 
 Any page with an updates block automatically gets an RSS feed — no extra setup required.

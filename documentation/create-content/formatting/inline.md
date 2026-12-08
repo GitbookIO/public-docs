@@ -110,6 +110,10 @@ Here’s how to insert a relative link:
 4. Select the page from the drop-down search results.
 5. Hit `Enter`.
 
+You can also type a relative path, such as `./faq` or `../guides/install#setup`, and the link picker suggests paths and headings. The link picker has filters, so you can show only content from the current site and hide drafts.
+
+Relative paths are especially useful in [reusable content](../reusable-content.md), where each link points to the matching page or heading in every space that uses the content.
+
 ### Absolute links
 
 Absolute links are external links that you can copy and paste into your content. They're great when you want to link to something outside your documentation.
@@ -122,11 +126,9 @@ To insert an absolute link:
 4. Hit `Enter`.
 
 {% hint style="info" %}
-**Why don't external links open in a new tab?**
+**Link behavior**
 
-When you add a link to an external site in your docs, it will open in the same tab.
-
-GitBook follows this [W3C-recommended behavior](https://www.w3.org/TR/WCAG20-TECHS/G200.html) to support [accessibility](https://it.wisc.edu/learn/make-it-accessible/websites-and-web-applications/when-to-open-links-in-a-new-tab/) and ensure a consistent, inclusive experience for your readers.
+You can choose whether each link opens in the same tab or a new tab. Opening links in the same tab follows this [W3C-recommended behavior](https://www.w3.org/TR/WCAG20-TECHS/G200.html) to support [accessibility](https://it.wisc.edu/learn/make-it-accessible/websites-and-web-applications/when-to-open-links-in-a-new-tab/) and ensure a consistent, inclusive experience for your readers.
 {% endhint %}
 
 ### Email address mailto links

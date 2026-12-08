@@ -49,6 +49,10 @@ A collection sets a space to Reader, and the parent site sets it to Commenter. T
 **Note:** Site permissions only apply to spaces in inherited mode. If a space has its own permissions configured — meaning it is not in inherited mode — those take precedence and site-level permissions will not affect it.
 {% endhint %}
 
+### Who becomes Admin of a new space
+
+Whoever creates a space is its Admin, including drafts that site Editors add as a section or variant, so they can set up Git Sync on them. For a space created in a site, the Admin role ends if its creator is removed from the site. Spaces created before this change keep their current permissions.
+
 ### Managing inheritance
 
 Any time you create a collection or a space, you’ll be able to set the type of inheritance you want. You have three broad options when setting the inheritance for a piece of content:

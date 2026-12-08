@@ -118,7 +118,7 @@ Upload a CSV with the columns `source`, `destination`, and optional `intent`.
 
 An app URL stores the destination as a page reference, with the same advantage over a fixed path described in [Creating redirects](site-redirects.md#creating-redirects).
 
-A maximum of 500 rows is supported per import.
+You can import up to 50,000 redirects at once, and a site can have up to 50,000 redirects.
 
 If your CSV includes duplicate source values, only the first row is processed. The import runs as an upsert: existing redirects with the same source are updated, and new redirects are created for sources that don’t exist yet.
 

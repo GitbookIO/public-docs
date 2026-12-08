@@ -142,6 +142,14 @@ You can review the results of these ratings by opening [**Analyze → Traffic**]
 
 </details>
 
+<details>
+
+<summary>Published change request previews</summary>
+
+Choose whether links to a published change request or revision show a preview. New sites have this turned off by default. Signed-in members can still preview changes. When a site turns this off, links to a published change request or revision redirect to the site preview.
+
+</details>
+
 ### AI & MCP
 
 AI settings are available on different plans. The search box placement (AI Assistant Ask) is available on Essential and Ultimate site plans. The sidebar placement (AI Assistant Chat) and MCP connectors are available on Ultimate. AI features use AI credits.

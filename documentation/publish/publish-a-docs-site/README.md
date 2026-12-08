@@ -32,6 +32,8 @@ To publish your site:
 1. From your organization **Home**, open your site.
 2. Click **Publish** in the site header.
 
+The first time you publish a site, GitBook asks you to choose its audience, so you know who can see it.
+
 Sites are public by default. Change your site's visibility in **Settings** → **Audience**. See [Site settings](../../manage-your-site/site-settings.md).
 
 Choose one of these audience options:

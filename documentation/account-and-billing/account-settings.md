@@ -114,6 +114,16 @@ If you _do_ want to reset your password:
 3. Enter the email address associated with the personal account you signed up for
 4. Click **send a link** (make sure you check your spam folder)
 
+### Sign in with a passkey
+
+You can sign in to GitBook with a passkey. On the first sign-in screen, choose to sign in with a passkey, without entering your email.
+
+Add, rename, and delete passkeys in your account settings, and choose where to save a new one. GitBook also uses a passkey to confirm it’s you. Adding a passkey requires a verified email address.
+
+### Two-step authentication recovery codes
+
+When you turn on two-step authentication, GitBook generates recovery codes. If you lose access to your authenticator app, sign in with a recovery code and confirm by email. To generate new recovery codes, open your account settings.
+
 ### Troubleshooting sign-in
 
 #### Account protection and sign-in recovery

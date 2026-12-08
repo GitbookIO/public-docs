@@ -32,6 +32,10 @@ Custom instructions adjust the Assistant's tone of voice and add product-specifi
 Custom instructions refine the Assistant's tone and knowledge. They can't override its built-in guardrails.
 {% endhint %}
 
+### Limit who can use AI Assistant
+
+Site admins can limit AI Assistant and AI search to visitors who match an [adaptive content](../publish/adaptive-content/) condition, for example only signed-in visitors. Use this to offer AI answers to the audience you choose, such as your own customers, without opening them to every visitor.
+
 ### Customize a welcome message
 
 The welcome message is the first thing visitors see when they open the Assistant with no active conversation. Use it to set expectations or point users towards a specific workflow.
