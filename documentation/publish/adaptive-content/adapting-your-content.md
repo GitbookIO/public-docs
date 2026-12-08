@@ -63,6 +63,16 @@ Use the following condition to show content only to human visitors:
 visitor.type === "human"
 ```
 
+### Check whether a visitor is signed in
+
+Use `visitor.isAuthenticated` to show content only to signed-in visitors. It's true only when the visitor presented a token that GitBook verified.
+
+```javascript
+visitor.isAuthenticated
+```
+
+`visitor.isSet` is deprecated because it doesn't reliably reflect sign-in state. Use `visitor.isAuthenticated` instead.
+
 ### Testing with segments
 
 Segments represent mock user data that you can configure to test your conditions.

@@ -88,6 +88,10 @@ GitBook pauses enforcement and shows a warning in these situations:
 * No connection has an active SAML setup.
 * No enabled organization admin has linked their account through SSO.
 
+### Session length
+
+When your identity provider sets a session expiry, a GitBook session started through SAML ends at that time. Members then sign in through the identity provider again. If your identity provider doesn't send an expiry, sessions aren't affected.
+
 ### Custom attributes
 
 GitBook reads these custom attributes from the SAML assertion when creating an account.

@@ -24,3 +24,7 @@ You can manage team members in two ways:
 ### Team owners
 
 Team owners (available only in Enterprise plans) allow you to hand over management of a specific team to a selected member. Team owners can add and remove members from the team they are an owner of by clicking on the organization settings, then teams. They will not have access to any other organization settings, including managing other teams.
+
+Team owners can also invite people who aren't in the organization yet. When adding members to the team, switch to **Invite new members**, enter their email addresses, and select **Send invitations**. Invitees join the organization as guests and the team as members, so they get the team's permissions wherever the team is used in content or sites. They're added once they accept the invitation.
+
+If an email address belongs to an existing account that hasn't verified it, GitBook can't send the invitation. Ask the person to verify the address, then invite them again.
