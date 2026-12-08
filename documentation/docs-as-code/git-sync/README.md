@@ -31,7 +31,12 @@ Git Sync supports IP allowlisting for Enterprise customers. If your GitHub, GitL
 {% endhint %}
 
 {% hint style="info" %}
-Only [administrators and creators](../../collaborate/member-management/roles.md) can enable and configure Git Sync.
+What you need to set up Git Sync depends on where you set it up:
+
+* **A single space:** Admin access to that space.
+* **Site-wide Git Sync:** Admin access to the site.
+
+Whoever creates a space is its [Admin](../../collaborate/member-management/permissions-and-inheritance.md#who-becomes-admin-of-a-new-space). That means a site Editor who adds a draft section or variant can set up Git Sync on that draft.
 {% endhint %}
 
 {% hint style="info" %}

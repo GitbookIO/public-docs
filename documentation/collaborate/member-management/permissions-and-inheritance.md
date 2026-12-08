@@ -51,7 +51,9 @@ A collection sets a space to Reader, and the parent site sets it to Commenter. T
 
 ### Who becomes Admin of a new space
 
-Whoever creates a space is its Admin, including drafts that site Editors add as a section or variant, so they can set up Git Sync on them. For a space created in a site, the Admin role ends if its creator is removed from the site. Spaces created before this change keep their current permissions.
+Whoever creates a space is its Admin, including drafts that site Editors add as a section or variant, so they can [set up Git Sync](../../docs-as-code/git-sync/) on them. For a space created in a site, the Admin role ends if its creator is removed from the site. Spaces created before this change keep their current permissions.
+
+A person can keep access to a site's spaces through a team even after you remove them from the site. To prevent that, GitBook won't let you remove someone's site access while one of their teams still has access to a space in the site. Organization admins see which team. Remove that team's access to the space, or remove the person from the team, then try again.
 
 ### Managing inheritance
 
