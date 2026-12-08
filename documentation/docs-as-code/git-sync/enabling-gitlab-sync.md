@@ -18,7 +18,7 @@ From your site, open Git Sync in the sidebar.
 {% step %}
 ### Connect GitLab
 
-Create a Personal access token in your GitLab user settings. Enable `api`, `read_repository`, and `write_repository`, then enter the token in GitBook.
+Create a Personal access token in your GitLab user settings. Enable `api`, `read_repository`, `write_repository`, and `self_rotate`, then enter the token in GitBook.
 
 {% hint style="info" %}
 If your token has a role, select `Maintainer` or `Admin`.

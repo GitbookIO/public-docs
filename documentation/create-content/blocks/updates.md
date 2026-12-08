@@ -18,6 +18,10 @@ Each update can have its own tags. Use the tag picker below the date to add, rem
 
 On your published site, readers can filter the updates by tag, so they can find the type of update they're looking for.
 
+### Conditional updates
+
+Individual updates can use [conditional content](conditional-content.md), so an entry only shows to readers who match its condition. Select one or more updates in the block, then add the conditional content command.
+
 ### Link to an update
 
 Each update has its own anchor link based on its date. Use it to link readers straight to a specific update in a longer changelog. Headings inside an update get their own anchor links too.
