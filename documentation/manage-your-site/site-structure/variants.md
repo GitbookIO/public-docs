@@ -38,7 +38,7 @@ If your site supports multiple languages, you can also translate variant titles 
 Changing a variant's slug will change its canonical URL. GitBook will create an automatic redirect from the old URL to the new one. You can also [manually create redirects](../../publish/site-redirects.md).
 {% endhint %}
 
-To replace a variant’s content, select the variant and choose a different space under **Content**, then click **Save**.
+To replace a variant’s content, select the variant and click **Remove**. Then select the section and click **Add variant** to add the new content.
 
 ### Reordering variants
 
