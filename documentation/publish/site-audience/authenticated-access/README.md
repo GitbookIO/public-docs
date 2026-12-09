@@ -29,7 +29,7 @@ GitBook gives you built-in URLs for sign-in and sign-out on your published site:
 * `<publishedSiteURL>/~gitbook/auth/login`
 * `<publishedSiteURL>/~gitbook/auth/logout`
 
-Use the login URL anywhere you want a sign-in link, such as a header link on your site.
+Use the login URL anywhere you want a sign-in link, such as a [header link](../../../manage-your-site/customization/layout-and-structure.md#header) on your site. Enter the full URL, including your site's domain.
 
 When a visitor opens the login URL, GitBook redirects them to the authentication backend configured for that site. This works with integration backends and custom backends.
 
