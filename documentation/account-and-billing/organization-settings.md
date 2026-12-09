@@ -54,7 +54,7 @@ Add and remove [members](../collaborate/member-management/). You can also update
 
 <summary>Audit logs</summary>
 
-Review changes made across your organization, filter events, and export them as CSV. Available on the Enterprise plan. Learn more about [audit logs](audit-logs/README.md).
+Review changes made across your organization, filter events, and export them as CSV. Available on the Enterprise plan. Learn more about [audit logs](audit-logs/).
 
 </details>
 
@@ -127,6 +127,10 @@ Click **Add domain** to add a domain. People with a verified email address on a 
 **Default role**
 
 Choose the [role](../collaborate/member-management/roles.md) new members get when they join automatically, through an allowed email domain or your identity provider.
+
+**Two-step authentication**
+
+Admins can require members to use two-step authentication. Members who haven’t set it up are disabled until they do.
 
 **Identity providers**
 

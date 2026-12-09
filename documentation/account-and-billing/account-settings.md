@@ -24,6 +24,8 @@ You can update your profile picture and your full name.
 
 You can update the email address and password used to log into your GitBook account. **Note:** if you created your account on or after October 9th 2021, your account does not have a password and you’ll instead use a magic link to sign in.
 
+New passwords must be at least 16 characters and can’t be one that has appeared in a known data breach.
+
 **Third-party login**
 
 You can also use your Google and/or GitHub credentials to log into GitBook.
@@ -95,6 +97,10 @@ The **API Access Tokens** tab lists your tokens with their **Label**, **Access**
 **Rotate a token**
 
 Choose **Rotate** to replace a token’s secret. Set a new **Expiration** if you want one, then choose how long to keep the current secret working: **Now**, **1 hour**, or **24 hours** (the default). A grace period gives you time to update your integrations. The current secret stays in your token list until it expires, and you can delete it to stop it sooner. If you suspect a token has leaked, choose **Now**.
+
+**Authorized apps**
+
+The **Authorized apps** tab lists the apps and AI agents you’ve approved, with when you approved each one. You can revoke an app’s access from this tab.
 
 </details>
 

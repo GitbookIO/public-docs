@@ -34,6 +34,16 @@ Each background agent appears as a card in the conversation. Open a card to read
 
 Background agents can't edit content or ask you questions. Up to 5 run at a time, and up to 30 per conversation.
 
+#### Approving sensitive actions
+
+GitBook Agent asks for your approval before it runs a sensitive action. An approval card in the conversation shows what the action affects. These actions need approval:
+
+* Publishing a site
+* Changing who can see a site
+* Inviting members
+* Connecting outside services
+* Reading site credentials
+
 #### Content gaps
 
 {% hint style="warning" %}
