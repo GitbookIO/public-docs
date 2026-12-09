@@ -117,6 +117,7 @@
 
 ## Set up your site <a href="#manage-your-site" id="manage-your-site"></a>
 
+* [Site overview](manage-your-site/site-overview.md)
 * [Site settings](manage-your-site/site-settings.md)
 * [Site structure](manage-your-site/site-structure/README.md)
   * [Sections](manage-your-site/site-structure/site-sections.md)

@@ -26,6 +26,12 @@ GitBook accepts [Swagger 2.0](https://github.com/OAI/OpenAPI-Specification/blob/
 
 <figure><img src="../../.gitbook/assets/25_12_10_api_spec_modal@2x.png" alt="A GitBook screenshot showing the Add an OpenAPI specification modal"><figcaption><p>Add an OpenAPI specification modal.</p></figcaption></figure>
 
+### Add a specification with GitBook Agent
+
+You can also ask [GitBook Agent](../../gitbook-agent/overview.md) to add a specification from a link, an attached file, or a specification already in your organization. GitBook Agent adds the specification and inserts a full API reference that stays in sync with it.
+
+If the specification is publicly available, the API reference includes a link to download it. A private specification stays private.
+
 ### Update your specification
 
 You can update your OpenAPI specification at any time using the GitBook UI or the CLI, regardless of how it was initially added.
