@@ -137,7 +137,7 @@ To connect Intercom, use an API key with read access to conversations. You contr
 
 GitBook indexes resolved conversations with at least one reply from a human or AI support agent. It doesn’t index open, unresolved, or spam conversations.
 
-To connect Zendesk, enter your Zendesk subdomain, such as `gitbook.zendesk.com`. You also need an API key with read access to conversations. You control its scope and expiry.
+To connect Zendesk, enter your Zendesk subdomain, such as `gitbook.zendesk.com`. Then authorize GitBook in Zendesk.
 
 #### Pylon
 
