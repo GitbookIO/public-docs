@@ -18,7 +18,7 @@ Go to **Extend → Connections**.
 You can connect support platforms, developer communities, and other content sources:
 
 * Intercom, Zendesk, Freshdesk, Front, HubSpot, Zoho Desk, and Pylon
-* GitHub Discussions and GitHub Issues
+* GitHub Discussions, GitHub Issues, and Linear
 * YouTube, a website, or an MCP server
 
 ### How connections work
@@ -156,6 +156,12 @@ To connect GitHub Discussions, use credentials with read access to discussions.
 GitBook indexes resolved issues. It doesn’t index open, unresolved, or spam issues.
 
 To connect GitHub Issues, use credentials with read access to issues.
+
+#### Linear
+
+GitBook indexes resolved Linear issues. To connect Linear, enter a Linear API key with permission to read issues.
+
+Linear connections are available on Ultimate and Sponsored sites and need GitBook AI to be turned on.
 
 #### Data stored for these connectors
 

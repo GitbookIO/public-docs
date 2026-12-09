@@ -129,7 +129,7 @@ To install a channel, open your site dashboard and choose **Extend → Channels*
 
 Then choose the platform you want to connect.
 
-Jira channels are available on Ultimate sites. The Linear connector is available on Ultimate and Sponsored sites. Both need GitBook AI to be turned on.
+Jira channels are available on Ultimate sites and need GitBook AI to be turned on.
 
 Slack, GitHub, and Linear use an OAuth or app-install flow. GitBook sends you to the platform, you approve access, and then you return to GitBook to finish setup.
 
