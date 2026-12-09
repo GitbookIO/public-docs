@@ -18,6 +18,8 @@ Add header links to your site. You could use header links to point to important 
 
 You can choose what appearance you would like your link to have—normal link, primary button, or secondary button. When enabled, simply add a title and a URL for each link. We support two levels of header navigation, meaning you can have sub‑links that appear in a dropdown menu.
 
+If your site uses authenticated access or adaptive content, you can add sign-in and sign-out links or buttons. Use GitBook's [built-in login and logout URLs](../../publish/site-audience/authenticated-access/README.md#built-in-login-and-logout-urls) as the link URL. Enter the full URL, including your site's domain. For example, `https://docs.example.com/~gitbook/auth/login` or `https://docs.example.com/~gitbook/auth/logout`.
+
 Use `localizedTitle` to localize header link and button titles, alongside site, section, and section group titles.
 
 ### Announcement <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
