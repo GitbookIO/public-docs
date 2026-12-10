@@ -14,8 +14,8 @@ The embed has two tabs:
 ## Prerequisites
 
 1. Docs site must be **published** (e.g., `https://docs.yourcompany.com`)
-2. GitBook Assistant must be **enabled** on the site: Settings → AI & MCP
-3. Get the embed script URL from: Settings → AI & MCP → Embed
+2. GitBook Assistant must be **enabled** on the site: Customize → AI Assistant
+3. Get the embed script URL from: Extend → Docs Embed
 
 ---
 

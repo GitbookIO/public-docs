@@ -16,7 +16,7 @@ No SDK, build step, or framework integration is required. Just include the scrip
 {% step %}
 #### Copy your embed script URL
 
-Navigate to your docs site in the GitBook app, navigate to the **Settings** tab and then to **AI & MCP** and copy the embed script URL.
+Navigate to your docs site in the GitBook app, go to **Extend → Docs Embed** and copy the embed script URL.
 
 You can also build it manually:
 

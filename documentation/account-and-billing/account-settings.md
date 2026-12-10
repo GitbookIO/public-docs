@@ -10,7 +10,7 @@ You can manage your login details, third-party login options, GitBook subdomain,
 
 ### How to access your personal account settings
 
-Go back to your organization **Home** and click **Settings**, under **Admin** in the sidebar. Account and organization settings share one screen, grouped into **Account** and **Organization** in the left-hand sidebar. Your personal settings live under **Account**. Click **Back to app** to return to your content.
+Go back to your organization **Home** and click **Settings**, under **Organization** in the sidebar. Account and organization settings share one screen, grouped into **Account** and **Organization** in the left-hand sidebar. Your personal settings live under **Account**. Click **Back to app** to return to your content.
 
 <details>
 
@@ -23,6 +23,8 @@ You can update your profile picture and your full name.
 **Login details**
 
 You can update the email address and password used to log into your GitBook account. **Note:** if you created your account on or after October 9th 2021, your account does not have a password and you’ll instead use a magic link to sign in.
+
+New passwords must be at least 16 characters and can’t be one that has appeared in a known data breach.
 
 **Third-party login**
 
@@ -79,7 +81,7 @@ On this page you can manage and create personal access tokens for the [GitBook A
 2. Enter a **Label** so you can recognize the token later.
 3. Choose its **Access**: **Read & write** (the default) or **Read only**. Choose read only unless the token needs to make changes.
 4. Choose an **Expiration**: 7, 30, 60, or 90 days, a **Custom** date, or **No expiration**. New tokens expire after 90 days by default.
-5. Optionally, click **Add rule** under **IP restrictions**, choose **Allow** or **Deny**, and enter an IP address or CIDR range. [Learn more about IP restrictions](https://app.gitbook.com/s/2SyQSbIa1iYS7z6Dx5di/gitbook-api/authentication#restrict-a-token-by-ip-address).
+5. Optionally, click **Add rule** under **IP restrictions**, choose **Allow** or **Deny**, and enter an IP address or CIDR range. [Learn more about IP restrictions](../../developers/gitbook-api/authentication.md#restrict-a-token-by-ip-address).
 6. Create the token and store it somewhere secure.
 
 If you choose **No expiration**, GitBook warns you that the token will never expire, and that anyone who obtains it keeps access until you delete it. Set an expiration date unless you have a strong reason not to, such as a long-running integration that’s hard to update.
@@ -95,6 +97,10 @@ The **API Access Tokens** tab lists your tokens with their **Label**, **Access**
 **Rotate a token**
 
 Choose **Rotate** to replace a token’s secret. Set a new **Expiration** if you want one, then choose how long to keep the current secret working: **Now**, **1 hour**, or **24 hours** (the default). A grace period gives you time to update your integrations. The current secret stays in your token list until it expires, and you can delete it to stop it sooner. If you suspect a token has leaked, choose **Now**.
+
+**Authorized apps**
+
+The **Authorized apps** tab lists the apps and AI agents you’ve approved, with when you approved each one. You can revoke an app’s access from this tab.
 
 </details>
 
@@ -113,6 +119,16 @@ If you _do_ want to reset your password:
 2. Follow the **forgot your password?** link at the bottom of the page
 3. Enter the email address associated with the personal account you signed up for
 4. Click **send a link** (make sure you check your spam folder)
+
+### Sign in with a passkey
+
+You can sign in to GitBook with a passkey. On the first sign-in screen, choose to sign in with a passkey, without entering your email.
+
+To add a passkey, open your account settings and click **Add passkey** under **Login** → **Passkeys**. You can rename and delete passkeys there too, and choose where to save a new one. GitBook also uses a passkey to confirm it’s you. Adding a passkey requires a verified email address.
+
+### Two-step authentication recovery codes
+
+When you turn on two-step authentication, GitBook generates recovery codes. If you lose access to your authenticator app, sign in with a recovery code and confirm by email. To generate new recovery codes, open your account settings.
 
 ### Troubleshooting sign-in
 

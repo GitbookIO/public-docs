@@ -14,7 +14,7 @@ At the end of this guide, you’ll have a live documentation site, ready to expa
 
 If you’re a coding agent, follow [Set up GitBook](../setup.md). It covers connecting GitBook, the steps that need the person you’re helping, and publishing the site.
 
-To hand the setup to your agent, paste this prompt into it:&#x20;
+To hand the setup to your agent, paste this prompt into it:
 
 {% prompt description="Set up GitBook" %}
 ```markdown
@@ -28,13 +28,13 @@ If you’re following this guide using GitBook app, continue to the next step.
 {% step %}
 #### Create your account
 
-[Create an account](https://app.gitbook.com/join) to get started with your first documentation site.
+[Create an account](https://app.gitbook.com/join) to get started with your first documentation site. If you already have an account, you can sign in with a [passkey](../account-and-billing/account-settings.md#sign-in-with-a-passkey) from the first sign-in screen, without entering your email.
 {% endstep %}
 
 {% step %}
 #### Create your first site
 
-1. From your organization **Home**, click the **+** next to **Sites** in the sidebar.
+1. From your organization **Home**, click **Create a site** (the **+** next to **Docs sites**) in the sidebar.
 2. Give your site a name your visitors will recognize.
 3. Click **Create**.
 {% endstep %}
@@ -48,6 +48,8 @@ GitBook welcomes you to your new site and asks how you'd like to begin.
 
 Or, you can pick from your organization's existing content if you already have some work in GitBook.
 
+If you skip importing content, your new site starts from the sample site template.
+
 This guide follows the template path:
 
 1. Click **Docs template** and review the preview.
@@ -59,7 +61,7 @@ This guide follows the template path:
 
 Your site opens unpublished, so you can edit, customize, and preview everything before it goes live. The sidebar shows:
 
-<table><thead><tr><th width="160">Sidebar area</th><th>What you'll find</th></tr></thead><tbody><tr><td><strong>Site header</strong></td><td>Your site name, its publish status, and the <strong>Preview</strong> and <strong>Publish</strong> buttons.</td></tr><tr><td><strong>General</strong></td><td><strong>Overview</strong>, <strong>Change requests</strong>, <strong>Site structure</strong>, and <strong>Settings</strong>.</td></tr><tr><td><strong>Tools</strong></td><td><strong>Styleguide</strong>, <strong>Customize</strong>, <strong>Analyze</strong>, and <strong>Extend</strong>.</td></tr><tr><td><strong>Content</strong></td><td>These are your site's sections — for the Docs template: Home, Documentation, API Reference, Changelog, and Help Center. Use the icons on the <strong>Content</strong> header to find, rename, and add sections.</td></tr></tbody></table>
+<table><thead><tr><th width="160">Sidebar area</th><th>What you'll find</th></tr></thead><tbody><tr><td><strong>Site header</strong></td><td>Your site name, its publish status, and the <strong>Preview</strong> and <strong>Publish</strong> buttons.</td></tr><tr><td><strong>General</strong></td><td><strong>Overview</strong>, <strong>Change requests</strong>, <strong>Site structure</strong>, and <strong>Settings</strong>.</td></tr><tr><td><strong>Tools</strong></td><td><strong>Customize</strong>, <strong>Extend</strong>, <strong>Analyze</strong>, and <strong>Improve</strong>.</td></tr><tr><td><strong>Content</strong></td><td>These are your site's sections — for the Docs template: Home, Documentation, API Reference, Changelog, and Help Center. Use the icons on the <strong>Content</strong> header to find, rename, and add sections.</td></tr></tbody></table>
 
 {% hint style="success" %}
 Your content isn't published yet — so you can edit, customize, and preview your docs site before making it live. Click **Publish** to make it live immediately.
@@ -148,6 +150,8 @@ You can publish your site with a click at any time.
 
 1. Open your site from your organization **Home**.
 2. Click **Publish** in the site header.
+
+The first time you publish a site, GitBook asks you to choose its audience, so you know who can see it. See [Publish a docs site](../publish/publish-a-docs-site/) for the options.
 
 Once your site is live, the **Overview** screen updates with a link to the live site.
 

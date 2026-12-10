@@ -64,7 +64,7 @@ You can also follow the steps again to create more localizaions in other languag
 
 Once you have created all the spaces you need and localized your content, it’s time to set up your docs site in GitBook.&#x20;
 
-If you have an existing site and are just adding new translations, you can head to your site’s dashboard, click **Settings** > **Structure**, and start reading at Step 4.
+If you have an existing site and are just adding new translations, you can head to your site’s dashboard, open **Site structure**, and start reading at Step 4.
 
 {% stepper %}
 {% step %}
@@ -76,7 +76,7 @@ Click on the **Docs sites** option in your sidebar and choose **New Site**, then
 {% step %}
 ### Go to your site’s settings
 
-Once you’ve completed the site creation process, click on **Settings** in the top right-hand corner of your site’s dashboard, then choose the **Structure** tab on the left-hand side.
+Once you’ve completed the site creation process, open **Site structure** from your site’s dashboard.
 {% endstep %}
 
 {% step %}
@@ -90,7 +90,7 @@ This will be the default space when people visit your docs, so make sure to sele
 {% step %}
 ### Add your variants
 
-Click the arrow next to your chosen space to expand it, then click the **Add variant** button. You can scroll or search through all your spaces — select the space that contains a translated version of your docs to add it as a variant.
+Select the section you want to add a variant to, then click **Add variant**. You can scroll or search through all your spaces — select the space that contains a translated version of your docs to add it as a variant.
 
 Repeat this process for each of the languages you wish to publish. You can reorder your spaces at any time by clicking and dragging the **drag handle** <picture><source srcset="../.gitbook/assets/options - dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/options-menu.svg" alt="" data-size="line"></picture> on the left-hand side of a variant, and set a default by clicking the **Actions menu** <picture><source srcset="../.gitbook/assets/actions - dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/actions.svg" alt="" data-size="line"></picture> on the right-hand side of the variant.
 {% endstep %}

@@ -49,6 +49,12 @@ A collection sets a space to Reader, and the parent site sets it to Commenter. T
 **Note:** Site permissions only apply to spaces in inherited mode. If a space has its own permissions configured — meaning it is not in inherited mode — those take precedence and site-level permissions will not affect it.
 {% endhint %}
 
+### Who becomes Admin of a new space
+
+Whoever creates a space is its Admin, including drafts that site Editors add as a section or variant, so they can [set up Git Sync](../../docs-as-code/git-sync/) on them. For a space created in a site, the Admin role ends if its creator is removed from the site. Spaces created before this change keep their current permissions.
+
+A person can keep access to a site's spaces through a team even after you remove them from the site. To prevent that, GitBook won't let you remove someone's site access while one of their teams still has access to a space in the site. Organization admins see which team. Remove that team's access to the space, or remove the person from the team, then try again.
+
 ### Managing inheritance
 
 Any time you create a collection or a space, you’ll be able to set the type of inheritance you want. You have three broad options when setting the inheritance for a piece of content:

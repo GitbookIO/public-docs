@@ -8,6 +8,8 @@ Section groups let you organize related sections within your site, making your s
 
 Section groups are different from [page](page/ "mention"). Page groups organize pages within one section. Section groups organize sections in site navigation. Both are called groups, but you configure their icons independently.
 
+<figure><picture><source srcset="../../.gitbook/assets/section-group-vs-page-group-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/section-group-vs-page-group-light.svg" alt="A published docs site with numbered callouts. In the top navigation, Guides and API reference are sections, and Connectors is a section group, open as a dropdown listing three sections. In the sidebar, Getting started and Core concepts are page groups, and Permissions is a page with two subpages."></picture><figcaption><p>Section groups organize sections. Page groups organize pages within a section.</p></figcaption></figure>
+
 ### Create a group
 
 1. In your site, click **Add…**.
@@ -22,6 +24,8 @@ New groups start as **drafts**: they aren't visible on your published site until
 2. Drag the section into or out of the group.
 
 Or create a new section directly inside a group.
+
+<figure><img src="../../.gitbook/assets/25_12_10_structure_tree@2x.png" alt="The site structure tree showing four sections and a Resources group, marked with a Group badge, that can be expanded to show its sections"><figcaption><p>A group in the structure tree, marked with a Group badge.</p></figcaption></figure>
 
 ### Publish a group
 

@@ -11,14 +11,14 @@ Connections let you bring external content into your docs site.
 
 Connected content can appear in [AI Assistant](gitbook-ai-assistant.md), so visitors get answers drawn from everything you publish rather than your docs alone. Some connections also help GitBook generate change requests and identify [content gaps](../analytics/content-gaps.md). An MCP server connection can additionally let visitors carry out tasks from your docs.
 
-In your site’s sidebar, go to **Settings → Connections**.
+Go to **Extend → Connections**.
 
 ### Available connections
 
 You can connect support platforms, developer communities, and other content sources:
 
 * Intercom, Zendesk, Freshdesk, Front, HubSpot, Zoho Desk, and Pylon
-* GitHub Discussions and GitHub Issues
+* GitHub Discussions, GitHub Issues, and Linear
 * YouTube, a website, or an MCP server
 
 ### How connections work
@@ -51,7 +51,7 @@ After you save the connection, GitBook starts syncing records from that source.
 
 In the connections list, you can review the sync status, record count, and last sync time.
 
-Connected URLs refresh once a day by default. You can also trigger a refresh manually from your site’s **Settings** → **Connections**.
+Connected URLs refresh once a day by default. You can also trigger a refresh manually from your site’s **Extend** → **Connections**.
 {% endstep %}
 
 {% step %}
@@ -137,7 +137,7 @@ To connect Intercom, use an API key with read access to conversations. You contr
 
 GitBook indexes resolved conversations with at least one reply from a human or AI support agent. It doesn’t index open, unresolved, or spam conversations.
 
-To connect Zendesk, enter your Zendesk subdomain, such as `gitbook.zendesk.com`. You also need an API key with read access to conversations. You control its scope and expiry.
+To connect Zendesk, enter your Zendesk subdomain, such as `gitbook.zendesk.com`. Then authorize GitBook in Zendesk.
 
 #### Pylon
 
@@ -156,6 +156,12 @@ To connect GitHub Discussions, use credentials with read access to discussions.
 GitBook indexes resolved issues. It doesn’t index open, unresolved, or spam issues.
 
 To connect GitHub Issues, use credentials with read access to issues.
+
+#### Linear
+
+GitBook indexes resolved Linear issues. To connect Linear, enter a Linear API key with permission to read issues.
+
+Linear connections are available on Ultimate and Sponsored sites and need GitBook AI to be turned on.
 
 #### Data stored for these connectors
 

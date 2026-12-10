@@ -7,12 +7,6 @@ tags:
 
 # Channels
 
-{% hint style="warning" %}
-#### Channels are in early access
-
-We’re slowly rolling out access to channels. Stay tuned for more progress on the features below.
-{% endhint %}
-
 Channels bring [AI Assistant](../ai-for-your-readers/gitbook-ai-assistant.md) and [GitBook Agent](overview.md) into the tools your team already uses. Once connected, your team can mention `@GitBook` in Slack, GitHub, or Linear to ask questions, open change requests, and keep your docs up to date — without leaving their existing workflow.
 
 When you add a channel, you choose how GitBook shows up in that tool. Each configuration runs in one of two modes:
@@ -134,6 +128,8 @@ Exact event coverage depends on the platform and your early access rollout. If a
 To install a channel, open your site dashboard and choose **Extend → Channels**.
 
 Then choose the platform you want to connect.
+
+Jira channels are available on Ultimate sites and need GitBook AI to be turned on.
 
 Slack, GitHub, and Linear use an OAuth or app-install flow. GitBook sends you to the platform, you approve access, and then you return to GitBook to finish setup.
 
@@ -292,7 +288,7 @@ GitBook Agent drafts a change request from the ticket’s title and description,
 {% step %}
 ### Review the draft
 
-Follow the link from Jira to open the change request in GitBook. Review the proposed changes, make any edits, and merge when the documentation is ready.
+Follow the link from Jira to open the change request in GitBook. Review the proposed changes, make any edits, and merge when the documentation is ready. When you merge the change request, its linked Jira issue moves to Done by default.
 {% endstep %}
 {% endstepper %}
 

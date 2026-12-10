@@ -21,7 +21,7 @@ This video and guide will take you through customizing your site’s theme, cove
 {% step %}
 ### Open the customization settings
 
-In the sidebar, click into your docs site to open its overview. Then open the [**Customization** tab](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization) in the site overview.
+In the sidebar, click into your docs site to open its overview. Then open [**Customize**](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization).
 {% endstep %}
 
 {% step %}

@@ -20,13 +20,13 @@ You can [add a custom domain to your site](https://app.gitbook.com/s/NkEGS7hzeqa
 {% step %}
 ### Open site settings
 
-Navigate to your docs site in GitBook, then click **Settings** in the top-right corner.
+Navigate to your docs site in GitBook, then open **Settings**.
 {% endstep %}
 
 {% step %}
 ### Add a custom domain
 
-Choose the **Domain and redirects** tab. Here, you’ll see an option to **set up a custom domain**. Click it and it'll start the process.
+Open **Settings → Domain and URL**. Here, you’ll see an option to **set up a custom domain**. Click it and it'll start the process.
 
 <figure><img src="../.gitbook/assets/set-custom-domain.jpg" alt=""><figcaption><p>Set up a custom domain.</p></figcaption></figure>
 {% endstep %}
@@ -46,7 +46,7 @@ Set up your documentation to match your brand by [customizing](how-to-create-bra
 
 You can add your company logo to your site — it will sit in the top-left of your site, replacing the site title and icon.
 
-To do this, head to your site dashboard and click **Customization** in the top bar. In the **General** tab you’ll see the option to add a custom logo — click the image preview to upload an image for light mode and dark mode.
+To do this, head to your site dashboard and open **Customize → Theme**. There you’ll see the option to add a custom logo — click the image preview to upload an image for light mode and dark mode.
 
 <figure><img src="../.gitbook/assets/site-logo.jpg" alt=""><figcaption><p>You can add custom logos for both light and dark mode, so your docs look great however they’re viewed.</p></figcaption></figure>
 

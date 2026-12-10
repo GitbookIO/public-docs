@@ -48,6 +48,10 @@ Creator unlocks control over the site's structure:
 
 In short, a creator can fully rebuild a site without site-wide administrative access.
 
+{% hint style="info" %}
+Adding an existing space to a site as a section or variant, or switching a section or variant to a different space, also requires admin access on that space, whatever your site role. The style guide space is exempt.
+{% endhint %}
+
 #### Reviewer — merging content changes
 
 Reviewer adds one capability on top of Editor: **merging change requests**, which publishes their content straight to the live site. This makes Reviewer the first role that can actually change published content, even though it can't touch the site's structure or settings.

@@ -24,6 +24,25 @@ GitBook Agent can:
 * **Translate your documentation:** Choose the content you want to translate, select a language, and GitBook Agent localizes your docs.
 * **Summon from a comment:** Add a comment to any block on your page, type `@gitbook`, and tell GitBook Agent what you need.
 * **Review change requests:** Add GitBook Agent as a reviewer on your change request. It can act as a docs linter, flag style guide issues, and suggest or fix errors.
+* **Split big tasks across background agents:** For tasks that need a lot of reading, GitBook Agent hands parts of the work to background agents that run in parallel.
+
+#### Background agents
+
+When a task has independent parts that each need a lot of reading, such as comparing how several spaces document one topic, GitBook Agent can start background agents to work on them in parallel. Each background agent reads and searches your content, then reports back. GitBook Agent combines the reports into one answer and makes any edits itself.
+
+Each background agent appears as a card in the conversation. Open a card to read that agent's conversation.
+
+Background agents can't edit content or ask you questions. Up to 5 run at a time, and up to 30 per conversation.
+
+#### Approving sensitive actions
+
+GitBook Agent asks for your approval before it runs a sensitive action. An approval card in the conversation shows what the action affects. These actions need approval:
+
+* Publishing a site
+* Changing who can see a site
+* Inviting members
+* Connecting outside services
+* Reading site credentials
 
 #### Content gaps
 

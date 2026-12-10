@@ -24,7 +24,7 @@ By default, clicking the logo or site title will lead users back to the first pa
 
 ### External links
 
-The **External links** section in the **Configure** tab controls the behavior when your site users click a link to an external URL. By default, these links will open in the same tab, but you can switch this to open in a new tab if that’s your preference.
+The **External links** section in the **Configure** tab controls the behavior when your site users click a link to an external URL. By default, these links will open in the same tab, but you can switch this to open in a new tab if that’s your preference. Authors can still choose the same tab or a new tab for a single link in the editor.
 
 ### Page actions
 
@@ -72,6 +72,14 @@ If your section is connected to a Git repository, you can enable this option in 
 #### Export PDF
 
 Enable this option to allow visitors to [export a PDF](../../publish/pdf-export.md) of your documentation.
+
+### Page ratings
+
+Turn on **Page ratings** to let visitors rate each page with a sad, neutral, or happy face. Review the results in **Analyze → Engagement** under **Page feedback**. Page ratings are available on Essential and Ultimate site plans.
+
+### Social preview
+
+Upload an image to customize how your site appears when shared on social media. For best results, use an image of 1280×630 pixels.
 
 ### Privacy policy
 

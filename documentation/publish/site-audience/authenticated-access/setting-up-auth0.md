@@ -59,7 +59,7 @@ Please ensure that you have **at least one connection enabled** for your Auth0 a
 Once you've created the Auth0 application, the next step is to install the Auth0 integration in GitBook and link it with your Auth0 application using the credentials you generated earlier:
 
 1. Navigate to the site where you've enabled authenticated access and want to use Auth0 as the identity provider.
-2.  Click on the **Integrations** button in the top right from your site’s settings.<br>
+2.  Go to **Extend → Integrations** for your site.<br>
 
     <figure><img src="../../../.gitbook/assets/25_04_10_va_site_integration_overview_screen.png" alt=""><figcaption></figcaption></figure>
 3. Click on **Authenticated Access** from the categories in the sidebar.
@@ -80,8 +80,8 @@ Once you've created the Auth0 application, the next step is to install the Auth0
 14. Paste the **Callback URL** you copied earlier from the GitBook integration dialog into the **Allowed Callback URL** input field.
 15. Click **Save.**
 16. Head back to **Auth0 integration** installation screen **in GitBook**.
-17. Close the integration dialogs and click on the **Settings** tab in the site screen.
-18. Browse to **Audience** and select **Authenticated access** (if not already selected).
+17. Close the integration dialogs and open **Settings** for the site.
+18. Browse to **Audience** and select **Authenticated** (if not already selected).
 19. Select **Auth0** from the dropdown in the **Authentication backend** section.
 20. Click **Update audience**.
 21. Head to the site's overview screen and click **Publish** if the site is not already published.

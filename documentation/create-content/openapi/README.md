@@ -4,7 +4,7 @@ description: >-
   the page with interactive blocks.
 ---
 
-# Document an API
+# OpenAPI documentation
 
 Manually writing REST API documentation can be a time-consuming process. Fortunately, GitBook streamlines this task by allowing you to import OpenAPI documents, which detail your API’s structure and functionality.
 

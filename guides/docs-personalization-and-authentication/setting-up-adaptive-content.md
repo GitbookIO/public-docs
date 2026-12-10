@@ -150,7 +150,7 @@ Following the example of adapting content for an enterprise user, we’re going 
 GitBook supports adapting sections, pages, page groups, header links, and much more. [Head to our documentation](https://gitbook.com/docs/publishing-documentation/adaptive-content/adapting-your-content) to learn more.
 {% endhint %}
 
-To hide the enterprise section — assuming you’ve already created it and [added it as a section](https://gitbook.com/docs/publishing-documentation/site-structure/site-sections) in your docs — head to your site’s settings, choose the **Structure** section and locate the site section.
+To hide the enterprise section — assuming you’ve already created it and [added it as a section](https://gitbook.com/docs/publishing-documentation/site-structure/site-sections) in your docs — open **Site structure** and locate the site section.
 
 Launch the condition editor for your section by opening the **Actions menu** ![](https://gitbook.com/docs/~gitbook/image?url=https%3A%2F%2F1050631731-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FNkEGS7hzeqa35sMXQZ4X%252Fuploads%252F89MTSo5XRpPMVr1T0rxS%252Factions.svg%3Falt%3Dmedia%26token%3D2b5d001e-560a-4f29-8d22-de8163725ca1\&width=300\&dpr=4\&quality=100\&sign=45b786a9\&sv=2) for this section, and choosing **Add condition**.
 

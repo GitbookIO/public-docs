@@ -4,7 +4,7 @@ description: >-
   bi-directional integration
 ---
 
-# GitHub & GitLab Sync
+# Git Sync
 
 <figure><img src="../../.gitbook/assets/Site-wide Git Sync.png" alt="A GitBook screenshot showing the Git Sync setup"><figcaption><p>Set up Git Sync for your GitBook docs.</p></figcaption></figure>
 
@@ -31,8 +31,19 @@ Git Sync supports IP allowlisting for Enterprise customers. If your GitHub, GitL
 {% endhint %}
 
 {% hint style="info" %}
-Only [administrators and creators](../../collaborate/member-management/roles.md) can enable and configure Git Sync.
+What you need to set up Git Sync depends on where you set it up:
+
+* **A single space:** Admin access to that space.
+* **Site-wide Git Sync:** Admin access to the site.
+
+Whoever creates a space is its [Admin](../../collaborate/member-management/permissions-and-inheritance.md#who-becomes-admin-of-a-new-space). That means a site Editor who adds a draft section or variant can set up Git Sync on that draft.
 {% endhint %}
+
+{% hint style="info" %}
+Git Sync credentials work only for the member who connected them. To change the repository or branch of an existing Git Sync connection, you need to authenticate again.
+{% endhint %}
+
+Git Sync can import spaces with up to 7,500 pages.
 
 ### Working with AI Agents
 

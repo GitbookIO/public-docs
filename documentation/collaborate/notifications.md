@@ -40,6 +40,20 @@ If you think you might be running into any of these issues, here are some things
 * Make sure you are checking the correct email address. You can see the email address of your personal account in [your account settings](https://app.gitbook.com/account).
 * [Contact support](../help/contact-support.md) if all other things fail. If you do, please make sure to include as much information as possible. For example, this might include the email address you expect to receive the notification at, the type of the notification (you can see that in the [settings](https://app.gitbook.com/account/notification)), and the exact details of what you feel should have triggered that notification for you. Please include links to anything relevant, as well.
 
+### Security alerts for admins
+
+Organization admins get an email and an in-app notification when someone changes a critical security setting. Alerts cover changes to:
+
+* Security Assertion Markup Language (SAML) sign-in and SSO enforcement
+* Admin roles
+* Email domain joining rules and the default member role
+* Invite links that grant admin access
+* A site’s audience or Git Sync repository
+
+Alerts about a site also go to that site’s admins. Each alert says who made the change and when, so you can review it quickly.
+
+To turn these alerts on or off, use **Critical security setting changed** in your notification settings.
+
 ### Notification settings
 
 For both app and email notifications, [you can configure](https://app.gitbook.com/account/notification) which notifications you would like to receive.

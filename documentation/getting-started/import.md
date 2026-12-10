@@ -4,7 +4,7 @@ description: >-
   more
 ---
 
-# Migrate to GitBook
+# Import and migrate to GitBook
 
 You can migrate and unify existing documentation in GitBook using the import tool.
 

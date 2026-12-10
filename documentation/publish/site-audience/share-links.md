@@ -8,7 +8,7 @@ You can share your content privately with customers or partners without needing 
 
 ### Publish with share links
 
-To publish your docs privately, head to the [docs site’s settings](../../manage-your-site/site-settings.md), click the **Audience settings** button, and choose the **Share links** option.
+To publish your docs privately, open your site’s [**Settings → Audience**](../../manage-your-site/site-settings.md) and choose **Share links**.
 
 Next, click on **Create link** to create a share link. You can review and name your share links, customize your domain and copy the link.
 

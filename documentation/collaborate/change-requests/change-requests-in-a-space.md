@@ -71,6 +71,10 @@ Here you can add a description to your change request to give your reviewers som
 
 When you click **Request a review**, the change request’s status will change to **In review**, and anyone you tagged in your review request will get a notification.
 
+GitBook suggests reviewers for you. Suggestions start with the people who edited the changed pages, then the section’s recent reviewers, and only include members who can review the section. You can request a review in one click from the suggestions, without searching the member list.
+
+If you send a change request for review again, GitBook keeps the reviewers you picked instead of adding everyone with review access.
+
 If your changes don’t require a review, you have the appropriate [permissions](../member-management/roles.md), and you don’t have any blocking [merge rules](../merge-rules.md), you can merge your changes into the main version directly instead.
 
 {% hint style="info" %}

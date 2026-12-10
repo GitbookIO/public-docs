@@ -8,7 +8,7 @@ description: Host your documentation with a /docs subdirectory using Cloudflare
 {% step %}
 #### Configuring your GitBook site
 
-In your GitBook organization, click on your docs site name in the sidebar, then click **Manage site** or open the **Settings** tab. Open the **Domain and redirects** section and under ‘Subdirectory’, click **Set up a subdirectory**.
+In your GitBook organization, click on your docs site name in the sidebar, then open **Settings → Domain and URL**. Under ‘Subdirectory’, click **Set up a subdirectory**.
 
 Enter the URL where you would like to host your docs. Then specify the subdirectory for docs access, e.g. `tomatopy.pizza/docs`, and click **Configure**.
 
