@@ -34,6 +34,8 @@ tags:
 
 GitBook Agent now asks you to approve sensitive actions, such as publishing a site or inviting members, before it runs them. The approval card names what the action affects in plain words, so you can check it before you say yes. The agent no longer publishes sites, changes who can see them, invites members, connects outside services, or reads site credentials on its own.
 
+<figure><img src=".gitbook/assets/warning-prompt.png" alt="" width="375"><figcaption><p>GitBook Agent asks before inviting members, and shows the email and role first.</p></figcaption></figure>
+
 The agent is also quicker. It starts answering each message about half a second sooner and makes simple site changes, such as a new site title or navigation, in fewer steps.
 
 ## Smarter search results on published sites
