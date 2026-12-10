@@ -1,4 +1,6 @@
 ---
+keywords:
+  - changelog
 description: A full rundown of our latest releases, improvements and fixes in GitBook
 layout:
   width: default
@@ -22,13 +24,75 @@ layout:
     visible: true
 tags:
   - changelog
-keywords:
-  - changelog
 ---
 
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-09" tags="new-releases,improvements,fixes" %}
+## GitBook Agent asks before sensitive actions
+
+GitBook Agent now asks you to approve sensitive actions, such as publishing a site or inviting members, before it runs them. The approval card names what the action affects in plain words, so you can check it before you say yes. The agent no longer publishes sites, changes who can see them, invites members, connects outside services, or reads site credentials on its own.
+
+The agent is also quicker. It starts answering each message about half a second sooner and makes simple site changes, such as a new site title or navigation, in fewer steps.
+
+## Smarter search results on published sites
+
+Site search now ranks results closer to what readers mean. Pages whose URL matches the search come first, titles match both singular and plural words, and sections can be found by the headings above them. When a single word finds nothing, search tries again with swapped letters corrected.
+
+Pages with only media or no body text can now be found by their title, description, and search keywords. In [Insights](../documentation/analytics/insights/), the Search report no longer counts partial queries typed before the final search.
+
+## Connect Jira and Linear to your site
+
+Jira channels are now available on Ultimate sites. Add the `gitbook` label to a Jira ticket, and GitBook Agent drafts a change request from it. When you merge the change request, the linked Jira issue now moves to Done by default, so your issue tracker stays in step with your docs.
+
+You can now add Linear as a connection on Ultimate and Sponsored sites. GitBook ingests your resolved Linear issues, so AI Assistant and GitBook Agent can use them. Jira channels and Linear connections both need GitBook AI turned on.
+
+### Improvements
+
+* Site admins can now see the members of teams that have a role on their site.
+* The editor’s link popover has a clearer design, with filters for the current site and drafts. Card target links get the same filters, and the Open link in menu shows whether the default opens the link in the same tab or a new one.
+* Links to other websites now show an arrow in the editor, as they do on published sites.
+* You can upload local images and attachments to a change request through the API and MCP with a signed upload URL.
+* You can filter AI Assistant analytics by the space or section an answer cites, and filter Traffic insights by visitor type, including every AI agent in one click. Site analytics also recognizes more AI agents, such as Exa, OpenCode, ZCode, and Azure AI Search, and shows other search engines and AI training crawlers in their own groups.
+* In [Insights](../documentation/analytics/insights/), the Search report assistant now understands how site search ranks results and can edit page search keywords in a change request.
+* [Enterprise audit logs](../documentation/account-and-billing/audit-logs/actions.md) now record when a file or website import is requested, started, completed, or fails. They also record change request reviewer requests, removals, and decisions, direct user and team permission changes on spaces and collections, and when manually triggered translations start, complete, or fail.
+* Icelandic is now available as an AI translation language, and published sites can show their interface in Icelandic.
+* You can share a GitHub pull request preview with an existing share link when published previews are turned on.
+* On [OpenAPI](../documentation/create-content/openapi/) pages, switching servers now updates every generated request code sample, not just the Host header.
+* The site ask API accepts `followupQuestions: false` to skip follow-up question suggestions, and the page content API accepts `format.markdown.anchors=all` to include every heading anchor in Markdown output.
+* Opening Git Sync on a synced site shows its sync status, and starting a sync asks you to confirm which side it will overwrite.
+* The change request inbox and overview now show how many blocks and library items a change request adds, changes, and removes, with a breakdown when you hover.
+* Sites can now have up to 100,000 redirects, up from 50,000, and you can import up to 100,000 redirects at once from a CSV file.
+* New passwords must be at least 16 characters long. A checklist shows both rules as you type.
+* Admins can now require members to use two-step authentication. Members who haven’t set it up are disabled until they do. This is available to all organizations.
+* The Authorized apps tab in your account’s Developer tools settings lists the apps and AI agents you’ve approved, with when you approved each one, and lets you revoke their access.
+* On published sites, navigation, disabled buttons, and empty checkboxes have higher contrast, and trailing-slash redirects are now permanent (308) redirects.
+
+### Fixes
+
+* Large content is faster to edit. The editor no longer slows down on long pages pasted or written in the same session, or in spaces with hundreds of tags, and typing in long code blocks is faster. Editing, switching pages, and filtering the table of contents no longer freeze very large spaces, and searching sections in the sidebar or opening the site structure no longer freezes large sites.
+* In [tables](../documentation/create-content/blocks/table.md), dragging inside a cell selects part of its text instead of the whole cell, and the “before” side of a change request shows a cell’s previous value.
+* Reviewing a [change request](../documentation/collaborate/change-requests/) is clearer. Page diffs collapse unchanged content when the only change is inside a list, hint, quote, or columns block, and diff highlights show inside Expandable blocks. Unchanged pages and page descriptions are no longer marked as changed, pages under hidden parents show Next instead of Merge, and opening the editor from a change request lands on the changed page.
+* In change request diffs, split code block diffs show only each side’s lines, and the collapsed page outline no longer covers block comment buttons. Removed and disabled members are no longer suggested as reviewers.
+* Change requests that reordered the same pages as the main branch merge and update again. Merging right after your latest edits are saved no longer fails, and merges no longer stall for up to 30 seconds while GitBook’s merge service restarts.
+* The create change request dialog reloads its list of drafts each time it opens, and a panel you reopen within 15 seconds shows the latest values.
+* Git Sync exports no longer time out on long revision histories, and version history still loads after an empty page. Git Sync setup now explains when the GitBook GitHub app is suspended, blocked by an IP allow list, or uninstalled, instead of failing with a 400 error.
+* GitBook Agent is more reliable. Stop always frees the agent, and stopping right after it edits a page no longer breaks the conversation.
+* AI Assistant answers list only the pages they cite as sources, find content in the other variants of the section you’re reading, such as release notes, and no longer skip relevant pages when spaces share page IDs.
+* Pages of a site section that adaptive content shows as the home no longer show “Page not found” when the section’s old URL matches one of its pages.
+* API requests for page paths that differ only in URL encoding no longer return each other’s cached response.
+* Dragging a page generated from an OpenAPI specification into the editor links to that page instead of creating a broken link.
+* When an OpenAPI specification update moves the pages generated from it, their old URLs now redirect to the new pages automatically.
+* OpenAPI blocks in spaces set to `fr-ca`, `es-mx`, or `es-419` now show in French or Spanish instead of English.
+* Files in reusable content shared across spaces no longer show as deleted.
+* Removing a custom hostname, following a redirect to a draft or removed space, and opening pages with Burmese headings no longer fail with a server error.
+* Removing two teams from a site at once no longer leaves a member without site access while a team still gives them access to a site space. Admins also can’t remove a person’s or a team’s site access, or narrow the site default, while a team still gives access to the site’s spaces.
+* People joining an organization that enforces SSO can sign in with SSO from the welcome screen, and confirming it’s you with an email link no longer leaves the dialog waiting.
+* New connections show as syncing right after you add them, and their status updates without a reload when a sync fails or is skipped. Connector logos are centered in their tiles.
+* On published sites, the search popover stays in place while the page scrolls and search remembers its scope when you reopen it. Header links no longer flicker or shift on low-resolution screens while a header dropdown is open, and Updates blocks move the date above each entry when space is tight. MCP search on published sites keeps the order of site search results.
+{% endupdate %}
+
 {% update date="2026-12-02" tags="new-releases,improvements,fixes" %}
 ## Faster site search you can tune
 
