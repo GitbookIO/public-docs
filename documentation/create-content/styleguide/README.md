@@ -29,7 +29,7 @@ tags:
 
 # Style guide
 
-A style guide holds your team's writing rules: voice and tone, terminology, formatting, and structure. It serves two audiences:
+A style guide holds your team’s writing rules: voice and tone, terminology, formatting, and structure. It serves two audiences:
 
 * **Your team:** writers and reviewers share one reference, so documentation stays consistent no matter who edits it.
 * **GitBook Agent:** the Agent follows your style guide whenever it writes, edits, or reviews content. Your rules override its own defaults.
@@ -44,7 +44,7 @@ To set up a style guide, you need admin permissions on the site.
 {% step %}
 **Set up a style guide**
 
-Click **Style guide** in your site's sidebar, then click **Set up**. Start from a template, reuse a style guide your organization already has, or import your own. See [Choose a starting point](build-your-style-guide.md#choose-a-starting-point).
+Click **Style guide** in your site’s sidebar, then click **Set up**. Start from a template, reuse a style guide your organization already has, or import your own. See [Choose a starting point](build-your-style-guide.md#choose-a-starting-point).
 {% endstep %}
 
 {% step %}
@@ -64,14 +64,14 @@ Open your style guide, go to the **Checks** tab, and click **Run a check** to re
 
 ## Edit your style guide
 
-Click **Style guide** in your site's sidebar to open your style guide. You edit it like the rest of your documentation: make your changes in a change request, then merge them.
+Click **Style guide** in your site’s sidebar to open your style guide. You edit it like the rest of your documentation: make your changes in a change request, then merge them.
 
 ## Share a style guide across sites
 
 A style guide belongs to your organization, so several sites can use the same one and follow the same rules.
 
-After you create a style guide, GitBook offers to link it to any other sites in your organization that don't have one yet. You can also choose an existing style guide, shared or forked, when you set one up for a site.
+After you create a style guide, GitBook offers to link it to any other sites in your organization that don’t have one yet. You can also choose an existing style guide, shared or forked, when you set one up for a site.
 
 ### Detach a style guide
 
-To stop a site from using its style guide, open the actions menu next to **Style guide** in your site's sidebar and click **Detach style guide**. Detaching keeps the style guide, since other sites may still use it. If no other site uses it, GitBook offers to delete it permanently.
+To stop a site from using its style guide, open the actions menu next to **Style guide** in your site’s sidebar and click **Detach style guide**. Detaching keeps the style guide, since other sites may still use it. If no other site uses it, GitBook offers to delete it permanently.
