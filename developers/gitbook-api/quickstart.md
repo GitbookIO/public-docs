@@ -68,7 +68,7 @@ The API will return an answer generated from your site’s content.
 {% endtab %}
 
 {% tab title="JavaScript" %}
-To send a question to the Ask API from JavaScript, you can use [GitBook’s client library](../integrations/development/client-library.md). After initializing the client with your personal access token, call the `askQueryInSpace()` method with your organization ID, site ID, and query payload.
+To send a question to the Ask API from JavaScript, you can use [GitBook’s client library](../integrations/development/client-library.md). After initializing the client with your personal access token, call the `streamAskInSite()` method on `client.orgs` with your organization ID, site ID, and question payload. The response is streamed, so you can iterate over the chunks as they arrive.
 
 **Ask a question using GitBook’s JavaScript SDK**
 
@@ -99,8 +99,8 @@ const stream = await client.orgs.streamAskInSite(
         question: "How do I get started?",
         scope: {
             mode: "default",
+        },
     },
-  }, 
 );
 
 // Stream chunks as they arrive
