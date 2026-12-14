@@ -170,26 +170,6 @@ curl -X POST "https://api.gitbook.com/v1/orgs/your_org_id/sites/your_site_id/ins
   }'
 ```
 {% endtab %}
-
-{% tab title="Untitled" %}
-```typescript
-import { GitBookAPI } from '@gitbook/api';
-
-const client = new GitBookAPI({
-  authToken: <your_access_token>
-});
-
-client.aggregateSiteEvents({
-  organizationId: x,
-  siteId: x,
-  data: {
-    select:
-    where: 
-  },
-  params: x
-})
-```
-{% endtab %}
 {% endtabs %}
 
 This query shows you your most engaged-with pages over the last 30 days.
