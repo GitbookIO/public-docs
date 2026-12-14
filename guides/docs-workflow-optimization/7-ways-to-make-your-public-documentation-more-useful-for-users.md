@@ -18,9 +18,9 @@ But once you’ve identified your problematic pages, how can you improve that us
 
 While the advice below should help improve your content in general, it’s a good idea to pinpoint the pages that need attention before you get started. So first, let’s [switch on page ratings](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization/extra-configuration#page-ratings) for your docs site.
 
-To do this, head to your docs site and open **Customize → Configure**. Then turn on **Page ratings**.
+To do this, head to your docs site and open **Customize → Page features**. Then turn on **Page ratings**.
 
-<figure><img src="../.gitbook/assets/enable-page-ratings.png" alt=""><figcaption><p>You can enable page ratings for your docs site by opening <strong>Customize → Configure</strong> and turning on <strong>Page ratings</strong>.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/enable-page-ratings.png" alt=""><figcaption><p>You can enable page ratings for your docs site by opening <strong>Customize → Page features</strong> and turning on <strong>Page ratings</strong>.</p></figcaption></figure>
 
 Once it’s enabled, users will be able to rate the published page good, neutral or bad by scrolling to the bottom. You can see the results of these votes by opening **Analyze → Engagement** and viewing **Page feedback**. See [Insights](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights) for more.
 

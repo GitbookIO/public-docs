@@ -1,17 +1,15 @@
 ---
 description: >-
-  Localize your site’s interface, set AI options, and customize your site’s
-  behavior
+  Set page actions, page ratings, link behavior, and your privacy policy
 ---
 
 # How to customize your site’s configuration
 
-GitBook’s **Configure** tab gives you control over advanced site behavior, user interactions, and integrations with AI tools.
+**Customize → Page features** gives you control over what readers can do on each page, including integrations with AI tools. Your privacy policy is on **Customize → General**.
 
 This video and guide will take you through editing your site’s configuration, covering:
 
 * Where to find[ configuration settings](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization/extra-configuration)
-* [Localizing the user interface](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization/extra-configuration#localize-user-interface)
 * Changing how links behave when clicked
 * Enabling page feedback and ratings for [Insights](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/analytics/insights)
 * [Configuring AI page](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization/extra-configuration#open-in-ai-providers) actions
@@ -23,17 +21,9 @@ This video and guide will take you through editing your site’s configuration, 
 
 {% stepper %}
 {% step %}
-### Open the Configure tab
+### Open Page features
 
-From your **Docs site overview**, open [**Customization**](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization). Then select **Configure**.
-{% endstep %}
-
-{% step %}
-### Localize the user interface
-
-Set the **default language** for GitBook’s built-in UI text.
-
-This updates default interface elements like the search placeholder and button labels.
+From your **Docs site overview**, open [**Customize**](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization). Then select **Page features**.
 {% endstep %}
 
 {% step %}
@@ -80,7 +70,7 @@ If you haven’t set it up yet, start with [Git Sync](https://app.gitbook.com/s/
 {% step %}
 ### Add a privacy policy
 
-Add a **Privacy Policy URL** to display it on relevant pages.
+On **Customize → General**, add a **Privacy policy URL** to display it on relevant pages.
 
 This also enables a cookie consent banner in the lower-right corner of your site.
 {% endstep %}
@@ -93,7 +83,7 @@ Review your configuration changes, then click **Save** to make them live.
 {% endstepper %}
 
 {% hint style="info" %}
-Make sure you hit **Save** before you navigate away from the Customization screen. Your changes won’t appear on your docs site until you save them.
+Make sure you hit **Save** before you navigate away from **Customize**. Your changes won’t appear on your docs site until you save them.
 {% endhint %}
 
 ### Related documentation

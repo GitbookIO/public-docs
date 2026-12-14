@@ -4,6 +4,8 @@ description: Customize the layout and structure of your published documentation
 
 # Layout and structure
 
+Find these settings in **Customize → Navigation**. Pagination is on **Customize → Page features**.
+
 ### Header
 
 <figure><img src="../../.gitbook/assets/25_12_10_header@2x.png" alt="A GitBook screenshot showing header customization settings"><figcaption></figcaption></figure>
@@ -30,7 +32,7 @@ You can also change the announcement style using the same options as hint blocks
 
 ### Pagination
 
-Control the display of the “previous” and “next” buttons that appear at the bottom of each page in your section. You can also set this feature for specific pages.
+Control the display of the “previous” and “next” buttons that appear at the bottom of each page in your section. You can also set this feature for specific pages. Find it in **Customize → Page features**.
 
 ### Footer <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
 
