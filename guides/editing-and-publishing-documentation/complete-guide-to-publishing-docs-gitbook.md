@@ -78,7 +78,7 @@ To start customizing your docs site, open its dashboard and open **Customize**. 
 
 You can also select individual linked spaces if you want to control settings at a more granular level. For example, if you’ve linked spaces that refer to different products or releases, you may want to customize each one in a different way to match individual brands.
 
-All the changes you make in the customization menu will appear in the preview on the right-hand side, so you can see how your choices look in context.
+All the changes you make in **Customize** appear in the preview next to the settings, so you can see how your choices look in context.
 
 It’s worth noting that our advanced customization options are only available if you have a Premium or Ultimate site, so if you want the full suite of controls you may need to upgrade.
 

@@ -22,9 +22,9 @@ To add more content to your site, like different versions, translations, or diff
 
 {% stepper %}
 {% step %}
-### Open layout settings
+### Open navigation settings
 
-In the sidebar, click into your docs site to open its overview. Then select **Layout**.
+In the sidebar, click into your docs site to open its overview. Then open **Customize → Navigation**.
 {% endstep %}
 
 {% step %}
@@ -54,7 +54,7 @@ You can set the message, the link/CTA, and the banner style (info, warning, dang
 {% step %}
 ### Control page navigation
 
-Toggle **Next page** to control bottom-of-page navigation. When it’s off, readers won’t see next/previous links.
+On **Customize → Page features**, toggle **Pagination** to control bottom-of-page navigation. When it’s off, readers won’t see next/previous links.
 {% endstep %}
 
 {% step %}
@@ -75,7 +75,7 @@ Review your layout changes in the preview. Then click **Save** to make them live
 {% endstepper %}
 
 {% hint style="info" %}
-Make sure you hit **Save** before you navigate away from the Customization screen. Your changes won’t appear on your docs site until you save them.
+Make sure you hit **Save** before you navigate away from **Customize**. Your changes won’t appear on your docs site until you save them.
 {% endhint %}
 
 ### Related documentation
