@@ -12,12 +12,13 @@ You can apply customizations to your entire docs site as a site-wide theme, or t
 
 ### Customize pages
 
-Open **Customize** in the site sidebar. Its settings are split into five pages:
+Open **Customize** in the site sidebar. Its settings are split into six pages:
 
-* **General** – Your site’s [title, description, icon, and logo](icons-colors-and-themes.md#title-icon-and-logo), where the logo links to, its [social preview and social accounts](sharing-and-social.md), and its [privacy policy](extra-configuration.md#privacy-policy).
+* **General** – Your site’s [title, description, icon, and logo](icons-colors-and-themes.md#title-icon-and-logo), where the logo links to, and its [privacy policy](extra-configuration.md#privacy-policy).
 * **Style** – The [theme, colors, light and dark mode, fonts, details, code blocks, and sidebar](icons-colors-and-themes.md) of your site.
 * **Navigation** – The [header, search, announcement banner, and footer](layout-and-structure.md).
 * **Page features** – [Page actions, page ratings, pagination, and external links](extra-configuration.md).
+* **Social** – The [image shown when your pages are shared, and your social accounts](sharing-and-social.md). Its preview shows how a link to a page looks when it’s shared.
 * **AI Assistant** – [AI Assistant](../../ai-for-your-readers/gitbook-ai-assistant.md) settings, which always apply to the whole site.
 
 Each page shows its settings in a panel next to a live preview of your site. Use the toolbar above the preview to show drafts, switch between light and dark mode, and switch between desktop and mobile. Click **Save** at the bottom of the panel to apply your changes, or **Discard** to undo them.
