@@ -38,11 +38,9 @@ Version one doesn't support rectangular merges, such as a `2x2` selection. When 
 
 ### Coloring cells
 
-Select one or more cells, then use the knob that appears and choose **Background color**. Pick one of your site’s brand colors or a color from the palette, or choose **No color** to remove it. Colors adapt to light and dark mode.
+Select one or more cells and choose a **Background color** from cell options. Colors come from your site’s brand colors and the palette, and adapt to light and dark mode. Coloring a merged cell colors every cell it covers, so the color stays if you unmerge.
 
-Coloring a merged cell colors every cell it covers, so the color stays when you unmerge. When you merge cells, they take the color of the cell whose value you keep. Copied cells keep their colors when you paste them.
-
-When you use Git Sync, a table with colored cells is written as HTML, with the color on each cell, for example `<td style="background-color:green;">`. Only palette color names, such as `green`, `blue`, or `$primary`, are supported. GitBook drops other colors on import.
+In Markdown, colored cells use `<td style="background-color:green;">` with a palette color name, such as `green` or `$primary`.
 
 ### Changing a column type
 
