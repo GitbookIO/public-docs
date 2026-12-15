@@ -16,7 +16,7 @@ Open **Customize** in the site sidebar. Its settings are split into five pages:
 
 * **General** – Your site’s [title, description, icon, and logo](icons-colors-and-themes.md#title-icon-and-logo), where the logo links to, its [social preview and social accounts](sharing-and-social.md), and its [privacy policy](extra-configuration.md#privacy-policy).
 * **Style** – The [theme, colors, light and dark mode, fonts, details, code blocks, and sidebar](icons-colors-and-themes.md) of your site.
-* **Navigation** – The [header, search, announcement banner, and footer](layout-and-structure.md), and the country picker.
+* **Navigation** – The [header, search, announcement banner, and footer](layout-and-structure.md).
 * **Page features** – [Page actions, page ratings, pagination, and external links](extra-configuration.md).
 * **AI Assistant** – [AI Assistant](../../ai-for-your-readers/gitbook-ai-assistant.md) settings, which always apply to the whole site.
 
