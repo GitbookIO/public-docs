@@ -33,7 +33,7 @@
 
 ## SEO & LLM optimization
 
-* [GEO guide: How to optimize your docs for AI search and LLM ingestion](seo-and-llm-optimization/geo-guide.md "How to optimize docs for AI")
+* [AEO guide: How to get your documentation cited in AI answers](seo-and-llm-optimization/geo-guide.md "How to optimize docs for AI")
 * [How to use SEO techniques to improve your documentation](seo-and-llm-optimization/how-to-use-seo-techniques-to-improve-your-documentation.md "How to improve docs SEO")
 
 ## Docs workflow optimization
