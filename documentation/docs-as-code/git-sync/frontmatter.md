@@ -1,0 +1,160 @@
+---
+description: >-
+  Every YAML frontmatter key GitBook reads and writes in Git Sync Markdown
+  files, with accepted values and examples.
+---
+
+# Frontmatter reference
+
+Git Sync stores a page's settings as YAML frontmatter at the top of its Markdown file. This page lists every key GitBook reads and writes, the values each one accepts, and what happens to keys GitBook doesn't recognize.
+
+Frontmatter sits at the very top of the file, between two `---` lines, before any content:
+
+{% code title="page.md" %}
+```markdown
+---
+description: Install the CLI and run your first command.
+icon: terminal
+hidden: true
+---
+
+# Install the CLI
+```
+{% endcode %}
+
+The page title comes from the first `#` heading in the file, not from frontmatter.
+
+### Supported keys
+
+| Key             | Accepted values                                         | What it does                                                                                                                                      |
+| --------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `description`   | String                                                  | Sets the page description shown under the title and used in page metadata.                                                                        |
+| `icon`          | A [Font Awesome](https://fontawesome.com/search) icon name, such as `book-open` | Sets the [page icon](../../create-content/content-structure/page/#page-icons-and-emojis).                                 |
+| `hidden`        | `true`                                                  | [Hides the page](../../create-content/content-structure/page/#visibility) from the published table of contents.                                   |
+| `expanded`      | `true`                                                  | [Expands the page's sub-pages](../../create-content/content-structure/page/#expand-sub-pages) in the published table of contents.                 |
+| `noIndex`       | `true`                                                  | Removes the page from your site's search and from search engines.                                                                                 |
+| `noRobotsIndex` | `true`                                                  | Removes the page from search engines only.                                                                                                        |
+| `keywords`      | List of strings, up to 20                               | Adds [search keywords](../../create-content/content-structure/page/#search-keywords) to the page.                                                 |
+| `tags`          | List of tag slugs                                       | Adds [tags](../../create-content/content-structure/page/tags.md) to the page. See [Tags](#tags).                                    |
+| `cover`         | File path or URL, or an object with `light` and `dark`  | Sets the [page cover](../../create-content/content-structure/page/#page-covers). See [Cover](#cover).                               |
+| `coverY`        | Number                                                  | Sets the cover image's vertical position.                                                                                                         |
+| `coverHeight`   | Number                                                  | Sets the cover's height.                                                                                                                          |
+| `layout`        | `docs`, `editorial`, `landing`, or an object            | Sets the [page layout](../../create-content/content-structure/page/#layout). See [Layout](#layout).                                 |
+| `if`            | Expression                                              | Shows the page only to visitors who match an [adaptive content](../../publish/adaptive-content/adapting-your-content.md) condition.               |
+| `vars`          | Map of names to values                                  | Defines [page variables](../../create-content/variables-and-expressions.md), available as `page.vars.<name>`.                                     |
+| `metaLinks`     | Object with `canonical` and `alternates`                | Sets the page's [canonical and alternate URLs](../../create-content/content-structure/page/#metadata-seo). See [Meta links](#meta-links). |
+
+GitBook writes a key only when its setting is on. A value such as `hidden: false` has no effect, and GitBook removes it the next time it writes the file.
+
+### Tags
+
+Each entry is the slug of a tag that exists in your space. Use a string for a standard tag. Use an object with `primary: true` on one entry to make it the page's primary tag.
+
+```yaml
+tags:
+  - news
+  - tag: beta
+    primary: true
+```
+
+GitBook ignores slugs that don't match an existing tag.
+
+### Cover
+
+`cover` takes a path to an image in your repository or a URL. To set different images for light and dark mode, use an object:
+
+```yaml
+cover:
+  light: .gitbook/assets/cover-light.png
+  dark: .gitbook/assets/cover-dark.png
+coverY: -40
+```
+
+Control whether the cover shows, and how, under `layout.cover`.
+
+### Layout
+
+Set `layout` to a preset name, or to an object for a custom layout.
+
+```yaml
+layout: landing
+```
+
+A custom layout accepts these keys:
+
+| Key                       | Accepted values              | What it controls                                  |
+| ------------------------- | ---------------------------- | ------------------------------------------------- |
+| `width`                   | `default`, `wide`            | The page's content width.                         |
+| `cover.visible`           | `true`, `false`              | Whether the cover shows.                          |
+| `cover.size`              | `hero`, `full`, `background` | The cover's placement.                            |
+| `cover.mask`              | `none`, `radial`             | The mask applied to the cover.                    |
+| `title.visible`           | `true`, `false`              | The page title.                                   |
+| `description.visible`     | `true`, `false`              | The page description.                             |
+| `tableOfContents.visible` | `true`, `false`              | The table of contents.                            |
+| `outline.visible`         | `true`, `false`              | The page outline.                                 |
+| `pagination.visible`      | `true`, `false`              | The next and previous links.                      |
+| `metadata.visible`        | `true`, `false`              | The page metadata.                                |
+| `tags.visible`            | `true`, `false`              | The page's tags.                                  |
+| `actions.visible`         | `true`, `false`              | The page actions.                                 |
+| `anchors.visible`         | `true`, `false`              | The anchor links next to headings.                |
+
+```yaml
+layout:
+  width: wide
+  cover:
+    visible: true
+    size: full
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: false
+  outline:
+    visible: false
+  pagination:
+    visible: false
+```
+
+Keys you leave out use the default layout’s values. GitBook rejects a custom layout that has a value outside the accepted lists.
+
+### Meta links
+
+`canonical` takes one page path or URL. `alternates` takes a list.
+
+```yaml
+metaLinks:
+  canonical: https://docs.example.com/v2/install
+  alternates:
+    - https://docs.example.com/v1/install
+```
+
+### Unknown keys
+
+GitBook ignores frontmatter keys that aren't in the list above. They don't change the page, and they don't appear on your published site.
+
+When an edit made in GitBook syncs back to your repository, GitBook keeps the unknown keys already in the file. It rewrites its own keys from the page's current settings and leaves yours in place.
+
+{% code title="page.md" %}
+```markdown
+---
+owner: platform-team
+review_by: 2027-03-01
+description: Install the CLI and run your first command.
+---
+```
+{% endcode %}
+
+In this example, GitBook updates `description` when someone edits it in the app. `owner` and `review_by` stay as they are.
+
+Unknown keys exist only in the repository file. GitBook rewrites the frontmatter block when it writes the file, so YAML comments and quoting style aren't preserved.
+
+### Write valid YAML
+
+Frontmatter must be valid YAML. Quote any value that contains a colon or another character with a meaning in YAML:
+
+```yaml
+description: "Authentication: how it works"
+```
+
+GitBook may change the quoting style of a value when it writes the file. The value stays the same.

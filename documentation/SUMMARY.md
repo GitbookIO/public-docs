@@ -89,6 +89,7 @@
   * [Enabling GitHub Sync](docs-as-code/git-sync/enabling-github-sync.md)
   * [Enabling GitLab Sync](docs-as-code/git-sync/enabling-gitlab-sync.md)
   * [Content configuration](docs-as-code/git-sync/content-configuration.md)
+  * [Frontmatter reference](docs-as-code/git-sync/frontmatter.md)
   * [GitHub pull request preview](docs-as-code/git-sync/github-pull-request-preview.md)
   * [Commit messages & Autolink](docs-as-code/git-sync/commits.md)
   * [Monorepos](docs-as-code/git-sync/monorepos.md)
