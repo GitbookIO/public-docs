@@ -1,0 +1,7 @@
+# G-28
+extends: existence
+message: "G-28: In an instruction, replace 'should' with 'must' (required) or 'We recommend' (advisory)."
+level: suggestion
+ignorecase: true
+tokens:
+  - should

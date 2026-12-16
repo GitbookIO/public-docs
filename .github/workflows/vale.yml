@@ -1,0 +1,107 @@
+name: Vale
+
+# Lints the Markdown pages changed in a pull request with Vale.
+# Error-level alerts in the changed files fail the check. Warnings and suggestions are
+# reported in the job summary and do not fail it. See vale/README.md.
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vale-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  VALE_VERSION: "3.32.0"
+
+jobs:
+  vale:
+    name: Vale
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Find changed pages
+        id: changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          if [ -z "$BASE_SHA" ]; then
+            # Manual runs compare the selected ref with main.
+            BASE_SHA=$(git merge-base origin/main HEAD)
+            HEAD_SHA=$(git rev-parse HEAD)
+          fi
+          git diff --name-only -z --diff-filter=ACMR "$BASE_SHA...$HEAD_SHA" -- '*.md' \
+            | while IFS= read -r -d '' file; do
+                case "$file" in
+                  SUMMARY.md|*/SUMMARY.md|.*|vale/*|AGENTS.md) continue ;;
+                esac
+                printf '%s\n' "$file"
+              done > changed-files.txt
+          count=$(wc -l < changed-files.txt | tr -d ' ')
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          echo "Found $count changed page(s)."
+          cat changed-files.txt
+
+      - name: Install Vale
+        if: steps.changed.outputs.count != '0'
+        run: |
+          set -euo pipefail
+          base="https://github.com/errata-ai/vale/releases/download/v$VALE_VERSION"
+          archive="vale_${VALE_VERSION}_Linux_64-bit.tar.gz"
+          curl -fsSL -o "$RUNNER_TEMP/$archive" "$base/$archive"
+          curl -fsSL -o "$RUNNER_TEMP/checksums.txt" "$base/vale_${VALE_VERSION}_checksums.txt"
+          (cd "$RUNNER_TEMP" && grep " $archive\$" checksums.txt | sha256sum -c -)
+          mkdir -p "$RUNNER_TEMP/vale-bin"
+          tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP/vale-bin" vale
+          echo "$RUNNER_TEMP/vale-bin" >> "$GITHUB_PATH"
+
+      - name: Run Vale
+        id: vale
+        if: steps.changed.outputs.count != '0'
+        run: |
+          set -uo pipefail
+          files=()
+          while IFS= read -r file; do files+=("$file"); done < changed-files.txt
+          vale --version
+          # Vale exits 1 when it finds error-level alerts. The last step decides the result.
+          vale --config vale/.vale.ini --output=JSON "${files[@]}" > alerts.json
+          status=$?
+          if [ "$status" -gt 1 ]; then
+            echo "Vale failed to run (exit code $status)."
+            exit "$status"
+          fi
+
+      - name: Summarize alerts
+        if: steps.changed.outputs.count != '0'
+        run: python3 vale/summarize.py alerts.json >> "$GITHUB_STEP_SUMMARY"
+
+      - name: No pages to check
+        if: steps.changed.outputs.count == '0'
+        run: |
+          {
+            echo "## Vale"
+            echo
+            echo "No changed Markdown pages to check."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fail on errors
+        if: steps.changed.outputs.count != '0'
+        run: |
+          errors=$(python3 vale/summarize.py alerts.json --count-errors)
+          if [ "$errors" -gt 0 ]; then
+            echo "::error::Vale found $errors error-level alert(s) in the changed pages. See the job summary."
+            exit 1
+          fi
+          echo "No error-level alerts."

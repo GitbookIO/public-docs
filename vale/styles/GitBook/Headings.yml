@@ -1,0 +1,33 @@
+# G-14
+extends: capitalization
+message: "G-14: Use sentence case for the heading '%s'."
+level: warning
+scope: heading
+match: $sentence
+exceptions:
+  - GitBook
+  - GitBook Agent
+  - GitBook Assistant
+  - AI Assistant
+  - AI Insights
+  - Git Sync
+  - GitHub
+  - GitLab
+  - Markdown
+  - OpenAPI
+  - API
+  - MCP
+  - SSO
+  - SAML
+  - FAQ
+  - FAQs
+  - URL
+  - PDF
+  - SEO
+  - Slack
+  - Linear
+  - Jira
+  - VS Code
+  - Claude
+  - ChatGPT
+  - I

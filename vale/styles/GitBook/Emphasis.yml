@@ -1,0 +1,10 @@
+# G-50
+extends: existence
+message: "G-50: Don't underline or combine bold and italic for emphasis."
+level: warning
+scope: raw
+nonword: true
+tokens:
+  - '<u>'
+  - '\*\*\*[^*\n]+\*\*\*'
+  - '_\*\*[^*\n]+\*\*_'
