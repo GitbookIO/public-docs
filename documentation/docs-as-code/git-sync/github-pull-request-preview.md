@@ -18,6 +18,19 @@ For every PR created using a target branch synced with a GitBook section, you’
 Preview links are only accessible by users with a GitBook account.
 {% endhint %}
 
+### Git Sync pull request status checks
+
+Git Sync uses `GitBook / Changes` and `GitBook / Preview` status checks for GitHub pull requests and GitLab merge requests. These checks replace legacy per-space checks such as `GitBook (./docs/your-space)`.
+
+The checks have different destinations:
+
+* `GitBook / Changes` links to the diff of the proposed changes in GitBook.
+* `GitBook / Preview` links to the published-site preview with the proposed changes applied.
+
+If your synced site uses a subdirectory, its path stays in the check name. For example, the Changes check for `./docs` is `GitBook / Changes (./docs)`.
+
+If branch protection, merge rules, or other tooling references a legacy check name, update it to the new name. Legacy checks no longer report, so a required legacy check might block merges. Open pull requests and merge requests get the new checks when they’re next updated. If nothing references the legacy names, you don’t need to do anything.
+
 ### Security considerations
 
 For security reasons, by default GitBook doesn’t currently generate previews for PRs opened from forks of your repository. Because the content of the PR preview is accessible under your own domain, whether on `.gitbook.io` or your custom domain, a user could generate malicious content in a fork of your public repository and have it served under your name.
