@@ -6,7 +6,9 @@ description: >-
 
 # Frontmatter reference
 
-Git Sync stores a page's settings as YAML frontmatter at the top of its Markdown file. This page lists every key GitBook reads and writes, the values each one accepts, and what happens to keys GitBook doesn't recognize.
+Git Sync stores a page's settings as YAML frontmatter at the top of its Markdown file. A file contains only the keys for settings that page uses, so it doesn't show which other settings are available.
+
+This page lists every key GitBook reads and writes, the values each one accepts, and what happens to keys GitBook doesn't recognize.
 
 Frontmatter sits at the very top of the file, between two `---` lines, before any content:
 
