@@ -34,7 +34,7 @@ You can use either one alone, but they work best together. With GitBook MCP alon
 If your docs live in a Git repository, your assistant can edit the Markdown files there, and [Git Sync](../docs-as-code/git-sync/README.md) brings the changes into GitBook. In this setup, the `write-docs` skill is enough to write pages.
 
 {% hint style="info" %}
-Agent skills are for assistants that run outside GitBook. GitBook Agent doesn't use them. It follows your style guide and custom instructions.
+Agent skills are for assistants that run outside GitBook. GitBook Agent doesn't use skills, and follows your style guide and custom instructions instead.
 {% endhint %}
 
 ## Serve your readers and their AI tools
