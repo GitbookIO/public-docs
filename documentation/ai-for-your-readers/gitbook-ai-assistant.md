@@ -72,6 +72,13 @@ The Assistant greeting applies to the **Chat** placement only, so it's hidden wh
 Turning **AI Assistant** off and on again resets **Placement** to **Chat**. If your site uses the **Ask** placement, set it again after re-enabling the Assistant.
 {% endhint %}
 
+You can also change how the button that opens the Assistant looks in your site’s header. Under **Appearance**, set **Ask button** to:
+
+* **Default**: the button looks like the other header buttons.
+* **Prominent**: the button is filled with your site’s primary color, so it stands out.
+
+Sites that use a third-party assistant instead of AI Assistant can set **Ask button** too.
+
 ## Using AI Assistant in published docs <a href="#how-do-i-use-gitbook-ai-in-published-docs" id="how-do-i-use-gitbook-ai-in-published-docs"></a>
 
 How readers reach the Assistant depends on its placement.

@@ -22,6 +22,8 @@ When adding a translation or multiple languages as a variant, it’s best practi
 
 Adding multiple variants with languages set will move the language picker to the upper right, giving a cleaner, more direct experience than the default variant picker.
 
+Search on your published site keeps to the variant a reader is viewing. For example, a reader on v2 who searches another section gets results from that section’s v2. If that section has no matching variant, search covers all of its variants.
+
 ### Adding a variant to your docs site
 
 Open **Site structure**. The structure tree shows all the content of your site.

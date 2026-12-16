@@ -10,6 +10,8 @@ Section groups are different from [page](page/ "mention"). Page groups organize 
 
 <figure><picture><source srcset="../../.gitbook/assets/section-group-vs-page-group-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/section-group-vs-page-group-light.svg" alt="A published docs site with numbered callouts. In the top navigation, Guides and API reference are sections, and Connectors is a section group, open as a dropdown listing three sections. In the sidebar, Getting started and Core concepts are page groups, and Permissions is a page with two subpages."></picture><figcaption><p>Section groups organize sections. Page groups organize pages within a section.</p></figcaption></figure>
 
+Readers can search within a group on your published site. In the search filter, they open the group and pick **All of \[group name]** to search every section in it, including sections in nested groups. The site remembers their choice for later searches.
+
 ### Create a group
 
 1. In your site, click **Add…**.

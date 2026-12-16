@@ -85,3 +85,7 @@ Reader access lets you open a site in the dashboard, browse its structure, and r
 ### Where to manage this
 
 A site's members, their roles, and its default permission level are managed from **Site settings → Members**, by anyone with Admin access to the site. See [permissions and inheritance](../collaborate/member-management/permissions-and-inheritance.md) for how that default, team access, and direct member overrides combine to decide a member's role.
+
+A member’s access to a space can differ from their site role, for example when they have a direct override on that space. In the members list, a warning icon marks these members. Click it to open **Custom content permissions**, which lists each space where the member’s access differs, their role there, and the source of that role. From there you can open the space or collection settings, or remove an override.
+
+To check why a member has a certain role on one space, open the space’s sharing settings and click their role under **Users with access**. The access details show what the organization, the linked site, the parent collection, and the space each contribute, and the member’s current effective role.

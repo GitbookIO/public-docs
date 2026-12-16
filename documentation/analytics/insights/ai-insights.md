@@ -49,6 +49,8 @@ In the detail view, use the previous and next arrows to step through questions, 
 
 At the top of the detail view, you can review the question itself, how often visitors asked it, its type, and the topics it belongs to.
 
+Site admins can delete a question, for example when a visitor has pasted sensitive data into it. Click the **Delete question** icon in the question’s row, or **Delete** in its detail view, then confirm. Deleting a question also deletes every answer recorded for it, and it can’t be undone.
+
 ### Conversations and answer quality
 
 Below the summary, you can review the conversations tied to the question and see whether GitBook answered it fully, partially, or not at all. The conversation panel also shows the full Assistant exchange, including any follow-up questions and responses.
