@@ -20,7 +20,7 @@ Choose a feature based on where you work.
 | In Slack, GitHub, Linear, or Jira | [Channels](../gitbook-agent/channels.md) | Lets your team mention `@GitBook` to open change requests from the tool where the work starts. |
 | In an AI coding assistant, such as Claude Code or Codex | [GitBook MCP](../docs-as-code/gitbook-mcp.md) and [agent skills](../docs-as-code/ai-coding-assistants-and-skillmd.md) | Lets your own assistant create and edit GitBook content from your terminal or IDE. |
 
-GitBook Agent and Channels are part of GitBook. They follow your [style guide](../create-content/styleguide/README.md) and any custom instructions you set.
+GitBook Agent and Channels are part of GitBook. They follow your [style guide](../create-content/styleguide/README.md) and any [custom instructions](../gitbook-agent/overview.md#add-a-style-guide-and-custom-instructions) you set.
 
 ## Use your own AI coding assistant
 
@@ -34,7 +34,7 @@ You can use either one alone, but they work best together. With GitBook MCP alon
 If your docs live in a Git repository, your assistant can edit the Markdown files there, and [Git Sync](../docs-as-code/git-sync/README.md) brings the changes into GitBook. In this setup, the `write-docs` skill is enough to write pages.
 
 {% hint style="info" %}
-Agent skills are for assistants that run outside GitBook. GitBook Agent doesn't use skills, and follows your style guide and custom instructions instead.
+Agent skills are for assistants that run outside GitBook. GitBook Agent doesn't use skills, and follows your [style guide](../create-content/styleguide/README.md) and [custom instructions](../gitbook-agent/overview.md#add-a-style-guide-and-custom-instructions) instead.
 {% endhint %}
 
 ## Serve your readers and their AI tools
