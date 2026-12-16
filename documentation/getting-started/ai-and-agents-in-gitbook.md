@@ -18,23 +18,23 @@ Choose a feature based on where you work.
 | --- | --- | --- |
 | In the GitBook app | [GitBook Agent](../gitbook-agent/overview.md) | Drafts, edits, reviews, and translates content in the editor and in change requests. |
 | In Slack, GitHub, Linear, or Jira | [Channels](../gitbook-agent/channels.md) | Lets your team mention `@GitBook` to open change requests from the tool where the work starts. |
-| In an AI coding assistant, such as Claude Code or Codex | [GitBook MCP](../docs-as-code/gitbook-mcp.md) and [agent skills](../docs-as-code/ai-coding-assistants-and-skillmd.md) | Lets your own assistant create and edit GitBook content from your terminal or IDE. |
+| In your own AI tool, such as Claude, ChatGPT, or Codex | [GitBook MCP](../docs-as-code/gitbook-mcp.md) and [agent skills](../docs-as-code/ai-coding-assistants-and-skillmd.md) | Lets that tool create and edit GitBook content from outside the GitBook app. |
 
 GitBook Agent and Channels are part of GitBook. They follow your [style guide](../create-content/styleguide/README.md) and any [custom instructions](../gitbook-agent/overview.md#add-a-style-guide-and-custom-instructions) you set.
 
-## Use your own AI coding assistant
+## Use your own AI tool
 
-An AI coding assistant needs two things to work with GitBook. Each one does a different job.
+An AI tool that isn't part of GitBook needs two things to work with it. Each one does a different job.
 
-* **GitBook MCP gives your assistant access.** It connects the assistant to your GitBook organization, so it can create sites, open change requests, and edit pages.
-* **Agent skills give your assistant instructions.** Skills are files you install in the assistant. They describe GitBook's Markdown, blocks, and configuration files, and workflows such as change requests.
+* **GitBook MCP gives your AI tool access.** It connects the tool to your GitBook organization, so it can create sites, open change requests, and edit pages.
+* **Agent skills give your AI tool instructions.** Skills are files you install in the tool. They describe GitBook's Markdown, blocks, and configuration files, and workflows such as change requests.
 
-You can use either one alone, but they work best together. With GitBook MCP alone, your assistant can change content but has less guidance on GitBook's syntax. With skills alone, it can write GitBook Markdown but can't act in GitBook.
+You can use either one alone, but they work best together. With GitBook MCP alone, your AI tool can change content but has less guidance on GitBook's syntax. With skills alone, your AI tool can write GitBook Markdown but can't act in GitBook.
 
-If your docs live in a Git repository, your assistant can edit the Markdown files there, and [Git Sync](../docs-as-code/git-sync/README.md) brings the changes into GitBook. In this setup, the `write-docs` skill is enough to write pages.
+If your docs live in a Git repository, your AI tool can edit the Markdown files there, and [Git Sync](../docs-as-code/git-sync/README.md) brings the changes into GitBook. In this setup, the `write-docs` skill is enough to write pages.
 
 {% hint style="info" %}
-Agent skills are for assistants that run outside GitBook. GitBook Agent doesn't use skills, and follows your [style guide](../create-content/styleguide/README.md) and [custom instructions](../gitbook-agent/overview.md#add-a-style-guide-and-custom-instructions) instead.
+Agent skills are for AI tools that run outside GitBook. GitBook Agent doesn't use skills, and follows your [style guide](../create-content/styleguide/README.md) and [custom instructions](../gitbook-agent/overview.md#add-a-style-guide-and-custom-instructions) instead.
 {% endhint %}
 
 ## Serve your readers and their AI tools
@@ -66,6 +66,6 @@ GitBook has two MCP servers. They serve different people and expose different co
 
 * **To write in the GitBook app:** start with the [GitBook Agent overview](../gitbook-agent/overview.md).
 * **To update docs from Slack, GitHub, Linear, or Jira:** set up [Channels](../gitbook-agent/channels.md).
-* **To use an AI coding assistant:** connect [GitBook MCP](../docs-as-code/gitbook-mcp.md), then add [agent skills](../docs-as-code/ai-coding-assistants-and-skillmd.md).
+* **To use your own AI tool:** connect [GitBook MCP](../docs-as-code/gitbook-mcp.md), then add [agent skills](../docs-as-code/ai-coding-assistants-and-skillmd.md).
 * **To give readers answers in your docs:** enable [AI Assistant](../ai-for-your-readers/gitbook-ai-assistant.md).
 * **To make your docs easier for AI tools to read:** see [LLM-ready docs](llm-ready-docs.md).
