@@ -24,12 +24,12 @@ GitBook Agent and Channels are part of GitBook. They follow your [style guide](.
 
 ## Use your own AI tool
 
-An AI tool that isn't part of GitBook works with it through two things. Each one does a different job, and you install them separately.
+An AI tool that isn't part of GitBook works with it through two things. Each one does a different job.
 
 * **GitBook MCP gives your AI tool access.** It connects the tool to your GitBook organization, so it can create sites, open change requests, and edit pages.
 * **Agent skills give your AI tool instructions.** Skills are files you install in the tool. They describe GitBook's Markdown, blocks, and configuration files, and workflows such as change requests.
 
-Connecting GitBook MCP doesn't install agent skills, and installing skills doesn't connect GitBook MCP. Each works alone, but they work best together:
+Connecting GitBook MCP doesn't install agent skills. Add the skills as a separate step. Each works alone, but they work best together:
 
 * **GitBook MCP alone:** your AI tool can read and change content, with less guidance on which blocks and formatting to use.
 * **Skills alone:** your AI tool can write GitBook Markdown, but can't act in GitBook.
