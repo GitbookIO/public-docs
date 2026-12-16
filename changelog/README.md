@@ -57,7 +57,7 @@ The version selector shows each version’s `info.version`, specifications serve
 * You can set [page group](../documentation/create-content/content-structure/page/#page-groups) icons from Git Sync by putting an icon before the group title in `SUMMARY.md`.
 * You can [move a variant to another section](../documentation/manage-your-site/site-structure/variants.md#moving-a-variant-to-another-section) by dragging it in the site structure, and the site structure warns you when a section or variant slug clashes with a top-level page in the home space.
 * Variables and [reusable content](../documentation/create-content/reusable-content.md) are marked in the editor while you edit, so you can spot them without hovering. Reusable content blocks say “Editing reusable content” while you edit them in a page, so it’s clear your changes apply everywhere the content is used.
-* In [tables](../documentation/create-content/blocks/table.md), header cells can span several columns and be centered, and typing `/` in an empty cell inserts a list or any other block the cell supports.
+* In [tables](../documentation/create-content/blocks/table.md), typing `/` in an empty cell inserts a list or any other block the cell supports.
 * You can [delete several images at once](../documentation/create-content/blocks/insert-files.md#deleting-a-file) from the Library.
 * You can mark an [annotation](../documentation/create-content/formatting/inline.md#annotations) as a note to show it behind an info icon after its text, instead of underlining the text.
 * The new **Show date** setting hides the dates in an [Updates](../documentation/create-content/blocks/updates.md) block.
@@ -69,7 +69,6 @@ The version selector shows each version’s `info.version`, specifications serve
 * Site admins can [delete AI Assistant questions](../documentation/analytics/insights/ai-insights.md#questions) and their recorded answers from the AI Assistant dashboard, for example when a question contains sensitive data.
 * [Site Members](../documentation/manage-your-site/site-permissions.md#where-to-manage-this) shows where a member’s space and collection access comes from, so you can find access differences.
 * The [Broken links](../documentation/analytics/broken-links.md) screen shows how and when inbound broken links were resolved, with a **Resolved by** filter.
-* When you import a website from GitBook Agent, the import shows how many pages it has found and how long it has been running.
 * GitHub channels set up as a Collaborator can open docs change requests automatically when a pull request is ready for review or merges, instead of waiting for a mention. It’s opt-in under **Settings → Channels → GitHub**, and it turns on once your GitHub App installation accepts pull request events.
 * [Jira channels](../documentation/gitbook-agent/channels.md) write a short brief for each change request, using the issue’s discussion too. Follow-ups in a Jira or Linear thread revise the original change request instead of opening a new one.
 * [Enterprise audit logs](../documentation/account-and-billing/audit-logs/actions.md) now record when change requests are created, updated, merged, or deleted, and when auto-merge is turned on or off. They also cover integration installations and connections, import cancellations, OpenAPI and manual site previews, style guide check requests, ads partner review outcomes, and more staff actions involving moderation, branding, integration routing, and custom domains.
@@ -81,7 +80,6 @@ The version selector shows each version’s `info.version`, specifications serve
 * You can turn the published docs MCP server on or off separately from the **Connect with MCP** page action, so you can use the MCP server without offering it to readers.
 * Cards can show their cover image as a small icon above their content, for logos and other small images, with the new [**Cover style**](../documentation/create-content/blocks/cards.md#showing-covers-as-icons) option.
 * New tables use the [vertical alignment](../documentation/create-content/blocks/table.md#column-options) you last picked for a table column.
-* GitBook Agent in Slack understands GitBook links copied with **Copy URL**, and keeps shortened Slack links intact.
 
 ### Fixes
 
@@ -102,7 +100,6 @@ The version selector shows each version’s `info.version`, specifications serve
 * In tables, the Delete key works while you edit text in a cell. Tab blocks switch with the arrow keys, Home, and End, and headings from reusable content show in the editor’s “On this page”.
 * Creating a tag from the name you typed in a tag picker no longer needs a label or color change first.
 * Redirects whose source contains a `+` now redirect visitors instead of returning a 404 error, and non-default variants in a site’s home section no longer return a 404 error when the section slug matches a root page slug.
-* Missing pages on published sites now return an HTTP 404 status instead of 200.
 * Broken links now finds outbound links to missing pages on sites behind visitor authentication.
 * Importing a large website keeps pages under their sections instead of moving most of them to the top level.
 * Duplicated spaces keep each page’s last updated date, so published pages and the sitemap still show it.
