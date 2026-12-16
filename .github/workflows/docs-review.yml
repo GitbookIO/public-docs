@@ -1,5 +1,6 @@
-name: Vale
+name: GitBook docs review
 
+# Runs Vale with Sarah Dugan's GitBook rules and the Google package.
 # Lints the Markdown pages changed in a pull request with Vale.
 # Error-level alerts in the changed files fail the check. Warnings and suggestions are
 # reported in the job summary and do not fail it. See vale/README.md.
@@ -13,15 +14,15 @@ permissions:
   contents: read
 
 concurrency:
-  group: vale-${{ github.event.pull_request.number || github.ref }}
+  group: docs-review-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 env:
   VALE_VERSION: "3.32.0"
 
 jobs:
-  vale:
-    name: Vale
+  docs-review:
+    name: GitBook docs review
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -91,7 +92,7 @@ jobs:
         if: steps.changed.outputs.count == '0'
         run: |
           {
-            echo "## Vale"
+            echo "## GitBook docs review"
             echo
             echo "No changed Markdown pages to check."
           } >> "$GITHUB_STEP_SUMMARY"

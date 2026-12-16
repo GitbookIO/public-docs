@@ -1,6 +1,6 @@
 # Vale
 
-Vale checks the writing in pull requests to this repository. It runs on every pull request to `main` through the **Vale** workflow in `.github/workflows/vale.yml`, and only on the Markdown pages the pull request changes.
+Vale checks the writing in pull requests to this repository. It runs on every pull request to `main` as the **GitBook docs review** check, defined in `.github/workflows/docs-review.yml`. The check runs Vale with Sarah Dugan's GitBook rules and the Google package, and only on the Markdown pages the pull request changes.
 
 ## What it checks
 
@@ -20,11 +20,11 @@ The workflow skips `SUMMARY.md`, files in hidden folders, `AGENTS.md` and this f
 
 ## Read the results
 
-Open the **Vale** check on the pull request and go to its summary. It shows the count for each level and a table of alerts with the file, line, rule and message. Errors and warnings also appear as annotations on the changed files.
+Open the **GitBook docs review** check on the pull request and go to its summary. It shows the count for each level and a table of alerts with the file, line, rule and message. Errors and warnings also appear as annotations on the changed files.
 
 ## Run Vale locally
 
-1. Install Vale. On macOS, run `brew install vale`. The workflow uses the version set in `VALE_VERSION` in `.github/workflows/vale.yml`.
+1. Install Vale. On macOS, run `brew install vale`. The workflow uses the version set in `VALE_VERSION` in `.github/workflows/docs-review.yml`.
 2. From the root of the repository, run Vale on the pages you changed:
 
    ```bash
