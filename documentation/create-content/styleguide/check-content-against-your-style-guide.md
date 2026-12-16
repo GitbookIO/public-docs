@@ -11,7 +11,7 @@ GitBook Agent follows your style guide whenever it writes or edits content. To c
 | Check                                                                                                               | Covers                          | What the Agent does                                 | Use it when                                         |
 | ------------------------------------------------------------------------------------------------------------------- | ------------------------------- | --------------------------------------------------- | --------------------------------------------------- |
 | [Page check](check-content-against-your-style-guide.md#check-a-page)                                                | One page                        | Leaves comments and changes nothing                 | You’re working on a page                            |
-| [Change request review](check-content-against-your-style-guide.md#request-a-style-guide-review-on-a-change-request) | The changes in a change request | Requests changes and cites the rules they break     | Your changes are ready for review                   |
+| [Change request review](check-content-against-your-style-guide.md#request-a-style-guide-review-on-a-change-request) | The changes in a change request | Comments on issues and cites the rules they break   | Your changes are ready for review                   |
 | [Site check](check-content-against-your-style-guide.md#run-a-style-guide-check-across-your-site)                    | Up to three spaces at a time    | Fixes what it finds in one change request per space | You want existing content to follow the style guide |
 
 {% hint style="info" %}
@@ -30,7 +30,15 @@ When your site has a style guide, GitBook Agent appears as a suggested reviewer 
 2. Add a title and description for your changes, or click **Generate** to have the Agent write them.
 3. Under **Reviewers**, click **Request** next to **GitBook Agent**. You can add other reviewers alongside it, or leave the list empty to notify all reviewers in your organization.
 
-The Agent reviews your changes against the style guide. If it finds violations, it requests changes and cites the rule behind each one.
+GitBook Agent reviews your changes for accuracy, then checks them against the style guide in the same review. Each style guide comment has a **Style guide** badge and cites the rule it's based on. Click **Fix it** on a comment to have the Agent fix the issue, or reply in the thread to discuss it.
+
+The style guide review always approves, so it never requests changes. To check again after you've updated your changes, re-request a review from GitBook Agent.
+
+### Require a style guide review before merging
+
+To make the style guide review a requirement, turn on the **Require style guide review** [merge rule](../../collaborate/merge-rules.md). It passes once GitBook Agent has reviewed the change request against the style guide. Change requests opened by a [site check](check-content-against-your-style-guide.md#run-a-style-guide-check-across-your-site) pass it automatically.
+
+The rule only applies to spaces published on a site that has a style guide. If none of your sites has one, the rule is disabled in merge rules settings, and hovering over it shows why.
 
 ## Run a style guide check across your site
 
