@@ -1,6 +1,6 @@
 # Vale
 
-Vale checks the writing in pull requests to this repository. It runs on every pull request to `main` as the **GitBook docs review** check, defined in `.github/workflows/docs-review.yml`. The check runs Vale with Sarah Dugan's GitBook rules and the Google package, and only on the Markdown pages the pull request changes.
+Vale checks the writing in pull requests to this repository. It runs on every pull request to `main` as the **GitBook docs review / Lint** check, defined in `.github/workflows/docs-review.yml`. The check runs Vale with Sarah Dugan's GitBook rules and the Google package, and only on the Markdown pages the pull request changes. Lint is the first job in the GitBook docs review workflow, and more checks will be added to it later.
 
 ## What it checks
 
@@ -20,7 +20,7 @@ The workflow skips `SUMMARY.md`, files in hidden folders, `AGENTS.md` and this f
 
 ## Read the results
 
-Open the **GitBook docs review** check on the pull request and go to its summary. It shows the count for each level and a table of alerts with the file, line, rule and message. Errors and warnings also appear as annotations on the changed files.
+Open the **GitBook docs review / Lint** check on the pull request and go to its summary. It shows the count for each level and a table of alerts with the file, line, rule and message. Errors and warnings also appear as annotations on the changed files.
 
 ## Run Vale locally
 

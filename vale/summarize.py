@@ -63,7 +63,7 @@ def main():
         return
 
     files = {r["file"] for r in rows}
-    lines = ["## GitBook docs review", "", "Vale results for the changed pages, using the GitBook rules and the Google package.", ""]
+    lines = ["## Lint", "", "Vale results for the changed pages, using the GitBook rules and the Google package.", ""]
     lines.append(
         "%d error(s), %d warning(s) and %d suggestion(s) in %d page(s) with alerts."
         % (counts["error"], counts["warning"], counts["suggestion"], len(files))

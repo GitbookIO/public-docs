@@ -21,8 +21,9 @@ env:
   VALE_VERSION: "3.32.0"
 
 jobs:
-  docs-review:
-    name: GitBook docs review
+  # Lint runs Vale. More checks will be added to this workflow as separate jobs.
+  lint:
+    name: Lint
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -92,7 +93,7 @@ jobs:
         if: steps.changed.outputs.count == '0'
         run: |
           {
-            echo "## GitBook docs review"
+            echo "## Lint"
             echo
             echo "No changed Markdown pages to check."
           } >> "$GITHUB_STEP_SUMMARY"
