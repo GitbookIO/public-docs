@@ -1,0 +1,4 @@
+# Keep run output out of Git.
+*
+!.gitignore
+!README.md

@@ -54,7 +54,25 @@ jobs:
           # Set to true to fail on error-level alerts once rules are tuned.
           fail_on_error: false
 
-  # Add new check jobs here, then add them to `needs` below.
+  # Add new check jobs here. Each planned check and eval has a folder with a
+  # README under .github/docs-evals/. None of these jobs exist yet:
+  #
+  #   Deterministic, add to `needs` below once tuned:
+  #     citations       .github/docs-evals/checks/citations/
+  #     cross-surface   .github/docs-evals/checks/cross-surface/
+  #     freshness       .github/docs-evals/checks/freshness/
+  #
+  #   Judge-graded, report a score. Only regressions may join `needs` later:
+  #     regressions     .github/docs-evals/evals/regressions/
+  #     faithfulness    .github/docs-evals/evals/faithfulness/
+  #     completeness    .github/docs-evals/evals/completeness/
+  #     retrieval       .github/docs-evals/evals/retrieval/
+  #     must-not-say    .github/docs-evals/evals/must-not-say/
+  #     task-success    .github/docs-evals/evals/task-success/
+  #
+  #   Report only, never in `needs`:
+  #     ambiguity       .github/docs-evals/evals/ambiguity/
+  #     tone            .github/docs-evals/evals/tone/
 
   # The one status to require for merging, now or later. It passes when every
   # job in `needs` passed or was skipped, and fails if any of them failed.

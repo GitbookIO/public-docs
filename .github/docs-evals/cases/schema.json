@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "docs-evals-case",
+  "title": "Docs evals case",
+  "description": "One question for the docs evals. See SCHEMA.md.",
+  "type": "object",
+  "required": [
+    "id",
+    "status",
+    "severity",
+    "question",
+    "expected_sources",
+    "facts",
+    "evals",
+    "origin"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "example": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "approved"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "page"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "page": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "must_not_say": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "match"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "match": {
+            "enum": [
+              "exact",
+              "claim"
+            ]
+          }
+        }
+      }
+    },
+    "expected_behavior": {
+      "enum": [
+        "answer",
+        "clarify",
+        "not_covered"
+      ],
+      "default": "answer"
+    },
+    "task": {
+      "type": "object",
+      "required": [
+        "goal",
+        "success_check"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "goal": {
+          "type": "string"
+        },
+        "success_check": {
+          "type": "string"
+        }
+      }
+    },
+    "evals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "regressions",
+          "faithfulness",
+          "completeness",
+          "retrieval",
+          "must-not-say",
+          "task-success",
+          "ambiguity",
+          "tone"
+        ]
+      }
+    },
+    "origin": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "fix",
+            "assistant-feedback",
+            "coverage-gap",
+            "manual"
+          ]
+        },
+        "ref": {
+          "type": "string"
+        }
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

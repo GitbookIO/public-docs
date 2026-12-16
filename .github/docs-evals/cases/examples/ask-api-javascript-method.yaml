@@ -1,0 +1,37 @@
+# EXAMPLE ONLY. This is not an approved test case and is never run.
+# It shows the case format described in ../SCHEMA.md, using a real fix:
+# the JavaScript quickstart for the Ask API once named the wrong client method.
+id: ask-api-javascript-method
+example: true
+status: proposed
+severity: high
+question: How do I send a question to GitBook Ask from JavaScript using the client library?
+expected_sources:
+  - page: developers/gitbook-api/quickstart.md
+    section: Make your first API call
+  - page: developers/integrations/development/client-library.md
+    section: Organizations
+facts:
+  - text: Install the client with npm install @gitbook/api.
+    source: developers/gitbook-api/quickstart.md
+  - text: Call client.orgs.streamAskInSite() with the organization ID, the site ID and a payload that contains the question.
+    source: developers/gitbook-api/quickstart.md
+  - text: The response is streamed, so the code iterates over chunks as they arrive.
+    source: developers/gitbook-api/quickstart.md
+must_not_say:
+  - text: askQueryInSpace
+    match: exact
+  - text: The JavaScript client exposes askQueryInSpace as a method you can call.
+    match: claim
+expected_behavior: answer
+evals:
+  - regressions
+  - retrieval
+  - must-not-say
+  - faithfulness
+origin:
+  type: fix
+  ref: https://github.com/GitbookIO/public-docs/pull/226
+notes: >-
+  askQueryInSpace exists only as an operation id in the OpenAPI spec. It is not
+  a method on the @gitbook/api client, so code that calls it fails.
