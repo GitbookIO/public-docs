@@ -28,7 +28,7 @@ The page title comes from the first `#` heading in the file, not from frontmatte
 
 | Key             | Accepted values                                         | What it does                                                                                                                                      |
 | --------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `description`   | String                                                  | Sets the page description shown under the title and used in page metadata.                                                                        |
+| `description`   | String, up to 200 characters                             | Sets the page description shown under the title and used in page metadata. See [Description](#description).                                       |
 | `icon`          | A [Font Awesome](https://fontawesome.com/search) icon name, such as `book-open` | Sets the [page icon](../../create-content/content-structure/page/#page-icons-and-emojis).                                 |
 | `hidden`        | `true`                                                  | [Hides the page](../../create-content/content-structure/page/#visibility) from the published table of contents.                                   |
 | `expanded`      | `true`                                                  | [Expands the page's sub-pages](../../create-content/content-structure/page/#expand-sub-pages) in the published table of contents.                 |
@@ -46,6 +46,12 @@ The page title comes from the first `#` heading in the file, not from frontmatte
 
 GitBook writes a key only when its setting is on. A value such as `hidden: false` has no effect, and GitBook removes it the next time it writes the file.
 
+### Description
+
+A description can be up to 200 characters. GitBook removes line breaks and cuts a longer description at 200 characters when it imports the page.
+
+The next time GitBook writes the file, it saves the shortened description to your repository. Keep descriptions within the limit so the text in your repository doesn't change.
+
 ### Tags
 
 Each entry is the slug of a tag that exists in your space. Use a string for a standard tag. Use an object with `primary: true` on one entry to make it the page's primary tag.
@@ -57,7 +63,9 @@ tags:
     primary: true
 ```
 
-GitBook ignores slugs that don't match an existing tag.
+Git Sync doesn't create a tag from a frontmatter entry. Add the tag to `.gitbook/tags.yaml` first, or create it in GitBook. See [Manage tags with Git Sync](../../create-content/content-structure/page/tags.md#manage-tags-with-git-sync).
+
+An entry can't be the slug of a category. GitBook stops the import with an error that names the page and the category.
 
 ### Cover
 
