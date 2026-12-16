@@ -1,0 +1,37 @@
+# AI review of docs pull requests. Suggestions only: this workflow never fails a pull request.
+# See .github/docs-ai-review/README.md.
+name: Docs AI review
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: write   # to post and update the review comment
+
+concurrency:
+  group: docs-ai-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    name: AI review
+    if: github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the merge commit
+        uses: actions/checkout@v7
+        with:
+          # The merge commit and its parents, to compare with the base branch.
+          fetch-depth: 2
+
+      - name: Review changed docs
+        env:
+          # Skipped with a notice when the secret is missing, such as on fork pull requests.
+          DOCS_REVIEW_API_KEY: ${{ secrets.DOCS_REVIEW_API_KEY }}
+          DOCS_REVIEW_MODEL: ${{ vars.DOCS_REVIEW_MODEL }}
+          DOCS_REVIEW_BASE_URL: ${{ vars.DOCS_REVIEW_BASE_URL }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/docs-ai-review/review.py --base HEAD^1 --summary "$GITHUB_STEP_SUMMARY" --comment
