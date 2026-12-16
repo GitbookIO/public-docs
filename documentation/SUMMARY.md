@@ -6,6 +6,7 @@
 ## Get started <a href="#getting-started" id="getting-started"></a>
 
 * [Quickstart](getting-started/quickstart.md)
+* [AI and agents in GitBook](getting-started/ai-and-agents-in-gitbook.md)
 * [LLM-ready docs](getting-started/llm-ready-docs.md)
 * [Import and migrate to GitBook](getting-started/import.md)
 
