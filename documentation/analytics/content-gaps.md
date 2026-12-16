@@ -144,6 +144,13 @@ Everything on the Content gaps page is also available through the [GitBook API](
 
 On the Content gaps page, click **Settings** to see which sources GitBook scans and what each one contributes.
 
+### Drafting change requests automatically
+
+Site admins can choose what GitBook does with the gaps it finds:
+
+* **Suggest only** (default): GitBook lists each gap and waits for you to act on it.
+* **Draft for review**: GitBook Agent opens draft change requests for content gaps automatically, for your team to review and merge.
+
 ### Sources
 
 The **Sources** list shows every connection that’s ingesting, what it has scanned, and how many gaps came from it. Each source reports in its own units: pages for a website, videos for a YouTube channel, discussions for GitHub Discussions, and conversations for a support platform.

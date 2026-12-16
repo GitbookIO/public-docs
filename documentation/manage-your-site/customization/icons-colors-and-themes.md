@@ -16,6 +16,12 @@ Find these settings in **Customize → General**, under **Identity**. Everything
 
 You can set any title you choose for your site. Note: this setting will only affect the title that displays _in the published documentation_. If you want to edit the title in the GitBook app, edit it at the top of the section.
 
+### Description
+
+Add a short description of what your site covers, up to 256 characters. Like the title, you can set it for each language.
+
+GitBook uses the description as the meta description of pages that don’t have their own, and as the summary at the top of your site’s [llms.txt](../../getting-started/llm-ready-docs.md).
+
 ### Icon
 
 You can set an emoji, or upload an icon of your own. The icon you set in **Customize → General** will be used as the favicon for your docs site. Changes can take a few minutes to appear on your published docs. If you don't see the new favicon, your browser may have cached the old one, so try a different browser.

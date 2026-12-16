@@ -22,6 +22,10 @@ For the root landing page, add `/.md` to the site URL. For example, `https://git
 
 It lists every published page with a Markdown version. AI tools can use this index to discover your documentation.
 
+If your site has a [description](../manage-your-site/customization/icons-colors-and-themes.md#description), llms.txt opens with it as a summary, so AI tools know what the site covers before they read the index.
+
+On large sites, GitBook splits the index once it passes 100,000 characters. The root `/llms.txt` then links to smaller llms.txt files for the parts it leaves out, such as `<section>/llms.txt` for a section, so AI tools load less irrelevant content.
+
 <a href="https://gitbook.com/docs/llms.txt" class="button primary">Check out the /llms.txt for the GitBook docs</a>
 
 ## llms-full.txt

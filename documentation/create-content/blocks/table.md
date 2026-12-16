@@ -30,6 +30,12 @@ Merging works with **Text** and **Number** cells only. GitBook blocks merging fo
 
 Merges use native `colspan` and `rowspan` when you use Git Sync. Merges are positional: the anchor cell and spans follow the table’s current row order and visible-column order.
 
+#### Merging header cells
+
+To make a header span several columns, open the **Column options** menu and click **Merge header with next column**. Click **Unmerge header** to split it again. A header can span up to 50 columns.
+
+With Git Sync, a table with merged headers is exported as HTML instead of a Markdown table.
+
 ### Copying and pasting cells
 
 Select a range of cells to copy, cut, or paste them, instead of moving content one cell at a time. You can paste copied cells into any table row. If the cells you paste run past the edge of the table, the table grows to fit them.
@@ -68,6 +74,8 @@ You can add new columns by clicking the **Add column** button that appears when 
 
 Inside the **Column options** menu you can also switch automatic sizing on and off, add a new column to the right, hide the column, or delete the column.
 
+Use **Vertical alignment** to align a column’s cells to the **Top**, **Middle**, or **Bottom**. GitBook remembers the alignment you last picked and uses it for the next tables you insert.
+
 ### Row options
 
 Hover over the row and click the **Row options** <picture><source srcset="../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Row options menu icon in GitBook"></picture> button that appears on the left of it to open the **Row options** menu. You’ll see a number of options:
@@ -84,6 +92,10 @@ Large tables on your published site automatically include a search bar, so reade
 To turn the search bar on or off for a table, open the **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> to the left of the table, then toggle **Show search** under **Table layout**.
 
 In Markdown, add `data-search="false"` to the `<table>` element to hide the search bar.
+
+### Adding blocks to cells
+
+In an empty cell, type `/` to open the insert palette with every block a cell supports, such as a list. In a cell that already has text, `/` shows inline content only.
 
 ### Images in tables
 

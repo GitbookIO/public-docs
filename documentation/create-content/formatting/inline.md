@@ -18,6 +18,8 @@ With annotations, you can add extra context to your words without breaking the r
 
 To create an annotation, select the text you would like to annotate and click the **Annotate** option in the context menu. Once you’ve written your annotation, click outside of it to continue writing in the text block.
 
+An annotation is a **Definition** by default, which underlines its text. To show the text as normal text followed by an info icon instead, set **Type** to **Note** in the annotation form.
+
 ### Markdown representation
 
 You can write content as [Markdown footnotes](https://www.markdownguide.org/extended-syntax/#footnotes) to add them as annotations in GitBook. Footnote indicators should appear immediately after the word you wish to annotate; they should not appear after punctuation marks or other symbols.
@@ -34,6 +36,12 @@ Here's a simple footnote[^1], and here's a longer one[^bignote].
     `{ my code }`
 
     Add as many paragraphs as you like.
+```
+
+A note is written as a footnote link with the title `note`:
+
+```markdown
+[Apply redactions](#user-content-fn-1 "note")[^1]
 ```
 
 ### Rendered example

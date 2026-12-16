@@ -40,6 +40,8 @@ To rename a file, open the **Actions menu** <picture><source srcset="../../.gitb
 
 To delete a file, open the **Actions menu** <picture><source srcset="../../.gitbook/assets/25_01_10_actions_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_actions_icon_light.svg" alt="The Actions menu icon in GitBook"></picture> for the file and click **Delete**. After confirming in the dialog that you’re sure you want to delete the file, your file will be deleted.
 
+In the Library’s **Images** list, you can also select several images and delete them with one confirmation. Shift-click selects a range, and Cmd+A or Ctrl+A selects every image that matches your search.
+
 {% hint style="warning" %}
 **Note:** Make sure you update any pages that included your deleted file! File blocks that reference a deleted file will show an empty block, or a _Could not load image_ error.
 {% endhint %}

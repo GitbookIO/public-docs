@@ -64,7 +64,8 @@ The report shows:
 * **Searches**: how often readers search, and the terms they use.
 * **Result opens**: which results readers open after searching.
 * **Click positions**: how far down the list readers click.
-* **Picked low in results**: the searches where readers opened a result below the top four, with the page they picked. These are the best candidates for [search keywords](../../create-content/content-structure/page/README.md#search-keywords): add the term readers typed to the page they were looking for, so it ranks higher next time.
+* **No results**: the searches that found nothing, ranked by volume. These show what readers expect to find and can’t.
+* **Picked low in results**: the searches where readers opened a result below the top four, with the page they picked. These are the best candidates for [search keywords](../../create-content/content-structure/page/#search-keywords): add the term readers typed to the page they were looking for, so it ranks higher next time.
 
 GitBook Agent can read the Search report. Ask it which searches need fixing, and ask it to add the right keywords to the matching pages.
 

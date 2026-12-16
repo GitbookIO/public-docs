@@ -12,6 +12,8 @@ Insert an updates block on any page. Once it's on the page, hover above or below
 
 To change the date format, click the date in the block. You can display the full date, a shortened version, or numbers only (for example, 12/25/2025).
 
+To hide the dates on your published site, click the date and turn off **Show date**. Each update keeps its date, so the order of updates and the RSS feed still work.
+
 ### Tags
 
 Each update can have its own tags. Use the tag picker below the date to add, remove, or reorder them.

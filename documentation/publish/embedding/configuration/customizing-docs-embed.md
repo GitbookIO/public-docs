@@ -148,6 +148,16 @@ window.GitBook("configure", {
 });
 ```
 
+### Removing the background gradient
+
+By default, the embed shows a radial gradient in your site’s primary color at the bottom of the frame. Set `background` to `"plain"` to remove it.
+
+```javascript
+window.GitBook("configure", {
+  background: "plain",
+});
+```
+
 ### Configuring tabs
 
 Override which tabs are displayed. All tabs are enabled by default provided your site supports them. For example, if your site does not have the Assistant enabled, it will not be shown. If you set `tabs`, the embed shows only the tabs you list.

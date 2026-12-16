@@ -21,6 +21,12 @@ To add a channel, open your site’s **Extend → Channels**.
 
 Use Channels when support questions, bug reports, or product feedback start in Slack, GitHub, Linear, or Jira and you want GitBook to respond in place.
 
+### Data handling and privacy
+
+The [GitBook AI Policy](../../policies/policies/gitbook-ai-policy.md#channels-data-handling) applies to AI processing through Channels.
+
+The [Connections data retention and privacy guidance](../ai-for-your-readers/connections.md#data-retention-and-privacy), including redaction, retention, and deletion after you disconnect, also applies to Channels.
+
 {% hint style="info" %}
 #### Looking to embed AI Assistant in your website or product?
 
@@ -222,6 +228,8 @@ After Linear redirects you back, finish the channel setup in GitBook.
 Choose the role the channel should use and save the configuration.
 {% endstep %}
 {% endstepper %}
+
+Follow-ups in a Linear thread revise the change request GitBook Agent already opened for that issue, instead of opening a new one.
 {% endtab %}
 
 {% tab title="Jira" %}
@@ -282,7 +290,7 @@ For example, use the title “Document API key rotation” and include the rotat
 
 Add `gitbook` to the ticket’s labels and save it.
 
-GitBook Agent drafts a change request from the ticket’s title and description, then adds a comment and a link to the change request in Jira.
+GitBook Agent writes a short brief from the ticket’s title, description, and comments, and drafts a change request from it. It then adds a comment and a link to the change request in Jira. Restricted comments and Jira Service Management internal notes are left out of the brief.
 {% endstep %}
 
 {% step %}
