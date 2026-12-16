@@ -29,7 +29,7 @@ An AI tool that isn't part of GitBook works with it through two things. Each one
 * **GitBook MCP gives your AI tool access.** It connects the tool to your GitBook organization, so it can create sites, open change requests, and edit pages.
 * **GitBook skills give your AI tool instructions.** Skills are files you install in the tool. They describe GitBook's Markdown, blocks, and configuration files, and workflows such as change requests.
 
-Connecting GitBook MCP doesn't install GitBook skills. Add GitBook skills as a separate step. Each works alone, but they work best together:
+Connecting GitBook MCP doesn't install GitBook skills. Add them as a separate step. Each works alone, but they work best together:
 
 * **GitBook MCP alone:** your AI tool can read and change content, with less guidance on which blocks and formatting to use.
 * **GitBook skills alone:** your AI tool can write GitBook Markdown, but can't act in GitBook.
