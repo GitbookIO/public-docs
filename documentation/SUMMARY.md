@@ -96,7 +96,7 @@
   * [Troubleshooting](docs-as-code/git-sync/troubleshooting.md)
 * [GitBook MCP](docs-as-code/gitbook-mcp.md)
 * [GitBook CLI](docs-as-code/gitbook-cli.md)
-* [Agent skills](docs-as-code/ai-coding-assistants-and-skillmd.md "Agent skills")
+* [GitBook skills](docs-as-code/ai-coding-assistants-and-skillmd.md "GitBook skills")
 * [Guides](docs-as-code/guides.md)
 
 ## Collaborate and review <a href="#collaborate" id="collaborate"></a>
