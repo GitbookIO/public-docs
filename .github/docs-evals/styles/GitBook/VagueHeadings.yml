@@ -1,0 +1,8 @@
+# AEO-2 and AEO-12
+extends: existence
+message: "AEO-2: '%s' is a vague heading. Name the topic, question, or task."
+level: warning
+scope: heading
+ignorecase: true
+tokens:
+  - '^(?:overview|introduction|more information|other options|getting started|general|miscellaneous|details)$'

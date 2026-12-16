@@ -1,27 +1,32 @@
 # Docs checks for pull requests.
 #
 # This workflow is the foundation for merging docs pull requests automatically
-# once they pass a set of checks. For now it only reports: nothing here blocks
-# a merge. See .github/docs-evals/README.md.
+# once they pass a set of checks. Today only structural problems in GitBook
+# blocks fail a check. Style findings, images and changelog changes are
+# reported and never block. See .github/docs-evals/README.md.
 #
 # To add a check, add a job under `jobs` and list it in the `needs` of the
 # `docs-checks-passed` job at the bottom.
 name: Docs checks
 
+# Runs on pull requests to any branch, so stacked pull requests are checked too.
 on:
   pull_request:
-    branches: [main]
 
 permissions:
   contents: read
-  pull-requests: read
 
 concurrency:
   group: docs-checks-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
+env:
+  VALE_VERSION: "3.32.0"
+  SCRIPTS: .github/docs-evals/scripts
+
 jobs:
   # Check 1: style and spelling with Vale, on the Markdown files changed in the PR.
+  # Config: .vale.ini. Rules: .github/docs-evals/styles. Warning mode: nothing here fails.
   vale:
     name: Vale
     runs-on: ubuntu-latest
@@ -34,25 +39,99 @@ jobs:
 
       - name: List changed Markdown files
         id: changed
+        run: $SCRIPTS/changed_files.sh
+
+      - name: Install Vale
+        if: steps.changed.outputs.count != '0'
         run: |
-          files=$(git -c core.quotePath=false diff --name-only --diff-filter=ACMR HEAD^1 HEAD -- '*.md' | jq -R . | jq -sc .)
-          echo "files=$files" >> "$GITHUB_OUTPUT"
-          echo "count=$(echo "$files" | jq length)" >> "$GITHUB_OUTPUT"
+          set -euo pipefail
+          release="https://github.com/vale-cli/vale/releases/download/v${VALE_VERSION}"
+          archive="vale_${VALE_VERSION}_Linux_64-bit.tar.gz"
+          mkdir -p "$RUNNER_TEMP/vale-bin"
+          cd "$RUNNER_TEMP/vale-bin"
+          curl -sSfL -O "$release/$archive" -O "$release/vale_${VALE_VERSION}_checksums.txt"
+          grep " $archive\$" "vale_${VALE_VERSION}_checksums.txt" | sha256sum -c -
+          tar -xzf "$archive" vale
+          echo "$RUNNER_TEMP/vale-bin" >> "$GITHUB_PATH"
 
       - name: Run Vale
         if: steps.changed.outputs.count != '0'
-        uses: vale-cli/vale-action@c8d0903ea2284a85b26b152d5527817dab41f796 # v3.0.1
+        run: |
+          set -euo pipefail
+          mapfile -t files < "${{ steps.changed.outputs.list }}"
+          # Vale exits 1 when it finds error-level alerts. Any other failure is a real error.
+          vale --output=JSON "${files[@]}" > alerts.json || [ $? -eq 1 ]
+          test -s alerts.json
+
+      - name: Annotate added lines and write the report
+        if: steps.changed.outputs.count != '0'
+        run: python3 $SCRIPTS/vale_report.py alerts.json --base HEAD^1 --summary "$GITHUB_STEP_SUMMARY"
+
+      # Dry run: shows the fixes apply_fixes.py would make. Nothing is committed.
+      # Committing fixes to the author's branch is the next step, and needs
+      # contents: write. It can't push to a pull request from a fork.
+      - name: Show the fixes that apply_fixes.py would make
+        if: steps.changed.outputs.count != '0'
+        run: |
+          set -euo pipefail
+          python3 $SCRIPTS/apply_fixes.py alerts.json --base HEAD^1 --dry-run
+          cat fixes.md >> "$GITHUB_STEP_SUMMARY"
+
+  # Check 2: GitBook block syntax. Broken tags fail the job. Shape issues only flag.
+  blocks:
+    name: Blocks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the merge commit
+        uses: actions/checkout@v7
         with:
-          files: ${{ steps.changed.outputs.files }}
-          # Config, rules and vocabulary: .vale.ini and .github/docs-evals/styles.
-          sync: false
-          # Annotate only the lines this PR adds or changes, so existing content
-          # does not flood the results. Use diff_context to include nearby lines.
-          filter_mode: added
-          reporter: github-pr-annotations
-          # Warning mode: findings show as annotations and never fail the job.
-          # Set to true to fail on error-level alerts once rules are tuned.
-          fail_on_error: false
+          fetch-depth: 2
+
+      - name: List changed Markdown files
+        id: changed
+        run: $SCRIPTS/changed_files.sh
+
+      - name: Check blocks
+        if: steps.changed.outputs.count != '0'
+        run: |
+          set -uo pipefail
+          mapfile -t files < "${{ steps.changed.outputs.list }}"
+          # block_checks.py exits 1 when it finds a broken block. Keep that status for the end.
+          status=0
+          python3 .github/docs-evals/checks/blocks/block_checks.py "${files[@]}" \
+            --base HEAD^1 --json "$RUNNER_TEMP/blocks.json" > "$RUNNER_TEMP/blocks.md" || status=$?
+          cat "$RUNNER_TEMP/blocks.md" >> "$GITHUB_STEP_SUMMARY"
+          # Annotate broken blocks as errors and flagged ones as warnings. Suggestions stay in the summary.
+          jq -r '.findings[] | select(.level != "suggestion")
+            | "::\(if .level == "broken" then "error" else "warning" end) file=\(.file),line=\(.line),title=\(.rule)::\(.message)"' \
+            "$RUNNER_TEMP/blocks.json"
+          exit $status
+
+  # Check 3: flags changed pages that contain an image. Never fails.
+  images:
+    name: Images
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the merge commit
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+
+      - name: Flag changed pages with images
+        run: python3 $SCRIPTS/flag_changes.py images --base HEAD^1 --summary "$GITHUB_STEP_SUMMARY"
+
+  # Check 4: flags any change under changelog/. Never fails.
+  changelog:
+    name: Changelog
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the merge commit
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+
+      - name: Flag changelog changes
+        run: python3 $SCRIPTS/flag_changes.py changelog --base HEAD^1 --summary "$GITHUB_STEP_SUMMARY"
 
   # Add new check jobs here. Each planned check and eval has a folder with a
   # README under .github/docs-evals/. None of these jobs exist yet:
@@ -73,6 +152,9 @@ jobs:
   #   Report only, never in `needs`:
   #     ambiguity       .github/docs-evals/evals/ambiguity/
   #     tone            .github/docs-evals/evals/tone/
+  #
+  # Also planned, not jobs yet: an AI review of the diff, and a router that
+  # picks a route for each pull request (see the README).
 
   # The one status to require for merging, now or later. It passes when every
   # job in `needs` passed or was skipped, and fails if any of them failed.
@@ -80,7 +162,7 @@ jobs:
   docs-checks-passed:
     name: Docs checks passed
     if: always()
-    needs: [vale]
+    needs: [vale, blocks, images, changelog]
     runs-on: ubuntu-latest
     steps:
       - name: Check the results of the required jobs

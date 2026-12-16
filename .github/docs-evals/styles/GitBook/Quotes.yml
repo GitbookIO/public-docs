@@ -1,0 +1,10 @@
+# G-32. Suggestion until the team decides: nearly every page uses straight quotes today, so
+# fixing only added lines would mix both styles on one page. Set to error to turn the fix on.
+# G-32. Vale skips code spans and code blocks, so this only sees prose.
+extends: existence
+message: "G-32: Use curly quotes and apostrophes in prose."
+level: suggestion
+nonword: true
+tokens:
+  - '"'
+  - "\\w'\\w"

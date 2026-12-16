@@ -1,0 +1,12 @@
+# G-6
+extends: substitution
+action:
+  name: replace
+message: "G-6: Use '%s', not '%s'. Time anchors go stale."
+level: error
+ignorecase: true
+swap:
+  is now available: is available
+  are now available: are available
+  now supports: supports
+  now support: support

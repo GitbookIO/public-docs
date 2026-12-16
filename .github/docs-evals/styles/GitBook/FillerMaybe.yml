@@ -1,0 +1,9 @@
+# G-5, the words with an allowed meaning ("just" as "only", "quick" as a real duration).
+extends: existence
+message: "G-5: Check '%s'. Remove it if it only reassures the reader."
+level: suggestion
+ignorecase: true
+tokens:
+  - just
+  - quick
+  - quickly

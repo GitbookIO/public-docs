@@ -1,0 +1,23 @@
+# G-35. Common British spellings; Vale.Spelling catches the rest.
+extends: substitution
+action:
+  name: replace
+message: "G-35: Use the American spelling '%s', not '%s'."
+level: error
+ignorecase: true
+swap:
+  colour: color
+  colours: colors
+  behaviour: behavior
+  behaviours: behaviors
+  customise: customize
+  customisation: customization
+  organise: organize
+  organisation: organization
+  organisations: organizations
+  centre: center
+  licence: license
+  favourite: favorite
+  cancelled: canceled
+  labelled: labeled
+  catalogue: catalog

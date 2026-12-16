@@ -1,0 +1,11 @@
+# G-40 and G-41
+extends: existence
+message: "G-40/G-41: Use 'Month D, YYYY', 24-hour time, and 'percent' ('%s')."
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\b\d{1,2}/\d{1,2}/\d{2,4}\b'
+  - '\b\d{1,2}(?::\d{2})?\s?(?:am|pm|a\.m\.|p\.m\.)(?=\W|$)'
+  - '\b\d{1,2}(?:st|nd|rd|th) (?:of )?(?:January|February|March|April|May|June|July|August|September|October|November|December)\b'
+  - '\bper cent\b'

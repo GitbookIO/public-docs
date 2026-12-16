@@ -1,0 +1,9 @@
+# G-47
+extends: existence
+message: "G-47: Separate navigation steps with → inside one bold span."
+level: warning
+scope: raw
+nonword: true
+tokens:
+  - '\*\*[^*\n]+\*\*\s*(?:>|->|→|/)\s*\*\*[^*\n]+\*\*'
+  - '\*\*[^*\n]+ (?:>|->) [^*\n]+\*\*'
