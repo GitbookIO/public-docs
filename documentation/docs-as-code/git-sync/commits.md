@@ -1,3 +1,7 @@
+---
+description: Customize the commit messages GitBook writes to your Git repository and autolink change request IDs
+---
+
 # Commit messages & Autolink
 
 By default, when exporting content from GitBook to the Git repository, GitBook will generate a commit message based on the merged change request:

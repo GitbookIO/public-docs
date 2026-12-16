@@ -1,3 +1,7 @@
+---
+description: Definitions of the terms used in the GitBook app and documentation
+---
+
 # Glossary
 
 ### A

@@ -1,3 +1,7 @@
+---
+description: The policies and procedures that govern the use of GitBook
+---
+
 # Site Policy on GitBook
 
 The universe of policies and procedures that govern the use of GitBook.

@@ -1,3 +1,7 @@
+---
+description: Why SSO login can be blocked for members who joined before SAML was configured, and how to fix it
+---
+
 # Members vs non-SSO
 
 Users who have created a GitBook account with an email used in your SAML Identity Provider, or joined your organization prior to the configuration of SAML, might see their login with SSO being blocked with a message prompting them to "_Log in with your existing credentials_":

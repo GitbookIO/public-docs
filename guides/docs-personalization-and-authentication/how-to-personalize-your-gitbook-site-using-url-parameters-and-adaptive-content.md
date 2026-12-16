@@ -1,3 +1,7 @@
+---
+description: Use URL parameters and adaptive content to tailor your GitBook docs to each visitor
+---
+
 # How to personalize your GitBook site using URL parameters and adaptive content
 
 {% hint style="info" %}

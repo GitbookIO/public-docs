@@ -1,3 +1,7 @@
+---
+description: What counts as a trademark policy violation on GitBook, how GitBook responds, and how to report one
+---
+
 # Trademark Policy
 
 ## What is a GitBook Trademark Policy Violation?
