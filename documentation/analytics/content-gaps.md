@@ -123,6 +123,8 @@ The screen reports progress while the Agent works, then lists what it produced w
 
 Merging the change request resolves the gap and removes it from the queue. Filter by **Resolved** to find it again.
 
+If a gap is resolved another way, GitBook archives the change requests GitBook Agent drafted for it, as long as nobody else has edited, commented on, or reviewed them.
+
 ### Rejecting a gap
 
 Click **Reject** when a gap is not worth filling — the question is out of scope, the page already answers it, or the finding misread the evidence. Rejecting keeps the gap out of the open list, and GitBook won’t re-open it.
