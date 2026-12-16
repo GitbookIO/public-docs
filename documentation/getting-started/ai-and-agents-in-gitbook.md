@@ -24,10 +24,16 @@ GitBook Agent and Channels are part of GitBook. They follow your [style guide](.
 
 ## Use your own AI tool
 
-An AI tool that isn't part of GitBook works with it through two things. Each one does a different job.
+An AI tool that isn't part of GitBook works with it through two things. GitBook MCP lets the AI tool take actions in GitBook. GitBook skills tell it how to do the work well.
 
-* **GitBook MCP gives your AI tool access.** It connects the tool to your GitBook organization, so it can create sites, open change requests, and edit pages.
-* **GitBook skills give your AI tool instructions.** Skills are files you install in the tool. They describe GitBook's Markdown, blocks, and configuration files, and workflows such as change requests.
+| | GitBook MCP | GitBook skills |
+| --- | --- | --- |
+| What it is | A connection that adds actions your AI tool can take | Instruction files your AI tool reads |
+| Example | Open a change request | When to open a change request, what to put in it, and who to ask for review |
+| Sign-in | Your GitBook account | None |
+| Where it works | Any AI tool that supports MCP, such as Claude, ChatGPT, Codex, Grok Build, or VS Code | AI tools that support skills, such as Claude Code, Codex, or Grok Build |
+
+MCP calls these actions tools. The same tools appear in every AI tool you connect, because they come from GitBook MCP and not from the AI tool.
 
 Connecting GitBook MCP doesn't install GitBook skills. Add them as a separate step. Each works alone, but they work best together:
 
