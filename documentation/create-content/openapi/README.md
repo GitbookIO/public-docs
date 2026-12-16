@@ -8,10 +8,6 @@ description: >-
 
 Manually writing REST API documentation can be a time-consuming process. Fortunately, GitBook streamlines this task by allowing you to import OpenAPI documents, which detail your API’s structure and functionality.
 
-{% hint style="warning" %}
-OpenAPI specifications are public by default. Anyone with a public specification’s URL can download it, even when your docs site uses authenticated access. To block that URL, set the specification to private. This also turns off the **Download** link and the **Test it** button.
-{% endhint %}
-
 The OpenAPI Specification (OAS) is a framework that developers use to document REST APIs. Written in JSON or YAML, it outlines all your endpoints, parameters, schemas, and authentication schemes.
 
 Once imported into GitBook, these documents are transformed into interactive and testable API blocks that visually represent your API methods—whether the specification is provided as a file or loaded from a URL.

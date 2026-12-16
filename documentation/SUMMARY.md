@@ -112,6 +112,7 @@
   * [Permissions and inheritance](collaborate/member-management/permissions-and-inheritance.md)
   * [Roles](collaborate/member-management/roles.md)
   * [Teams](collaborate/member-management/teams.md)
+  * [API access and service accounts](collaborate/member-management/api-access-and-service-accounts.md)
 * [Inviting your team](collaborate/share.md)
 * [Guides](collaborate/guides.md)
 
