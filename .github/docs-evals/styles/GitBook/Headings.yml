@@ -1,0 +1,59 @@
+# Prefers sentence case in headings: capitalize the first word and proper nouns only.
+# Add product names and other terms that keep their capitals to `exceptions`.
+# Page titles (# Heading) are checked too.
+extends: capitalization
+message: "Use sentence case in headings: '%s'."
+link: https://github.com/GitbookIO/public-docs/blob/main/.github/docs-evals/README.md#add-a-rule
+level: warning
+scope: heading
+match: $sentence
+indicators:
+  - ":"
+exceptions:
+  - GitBook
+  - GitBook Agent
+  - Git Sync
+  - GitHub
+  - GitLab
+  - Bitbucket
+  - Markdown
+  - MCP
+  - OpenAPI
+  - Swagger
+  - API
+  - APIs
+  - SDK
+  - CLI
+  - URL
+  - URLs
+  - UI
+  - AI
+  - LLM
+  - LLMs
+  - SSO
+  - SAML
+  - SCIM
+  - OAuth
+  - SEO
+  - AEO
+  - HTML
+  - CSS
+  - JSON
+  - YAML
+  - CSV
+  - PDF
+  - Slack
+  - Google
+  - Google Analytics
+  - Notion
+  - Intercom
+  - Zapier
+  - Mermaid
+  - KaTeX
+  - Cloudflare
+  - Vercel
+  - Netlify
+  - Docusaurus
+  - Mintlify
+  - Insights
+  - Ask

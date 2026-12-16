@@ -1,0 +1,24 @@
+# Flags promotional wording. Docs state what a feature does and let the reader decide.
+# To add a word, append it to `tokens`. Matching is case-insensitive.
+extends: existence
+message: "Avoid the hype word '%s'. Describe what the feature does instead."
+link: https://github.com/GitbookIO/public-docs/blob/main/.github/docs-evals/README.md#add-a-rule
+level: warning
+ignorecase: true
+tokens:
+  - revolutionary
+  - game-changing
+  - game changer
+  - cutting-edge
+  - state-of-the-art
+  - best-in-class
+  - world-class
+  - next-generation
+  - blazing fast
+  - seamless
+  - seamlessly
+  - effortless
+  - effortlessly
+  - magical
+  - supercharge
+  - unparalleled

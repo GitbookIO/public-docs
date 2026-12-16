@@ -1,0 +1,68 @@
+# Product names and technical terms for the GitBook vocabulary.
+#
+# One term per line. Each line is a regular expression, matched case-sensitively.
+# These terms pass the spelling check, and Vale.Terms flags the same word with
+# different capitalization (for example "Gitbook" or "git sync").
+#
+# Add new product terms here.
+GitBook
+GitBook Agent
+Git Sync
+GitHub
+GitLab
+Bitbucket
+MCP
+OpenAPI
+Swagger
+API
+APIs
+SDK
+SDKs
+CLI
+URL
+URLs
+UI
+AI
+LLM
+LLMs
+SSO
+SAML
+SCIM
+OAuth
+SEO
+AEO
+Markdown
+YAML
+JSON
+CSV
+HTML
+CSS
+webhook
+webhooks
+changelog
+changelogs
+frontmatter
+favicon
+favicons
+subdomain
+subdomains
+Mermaid
+KaTeX
+Slack
+Notion
+Intercom
+Zapier
+Algolia
+PostHog
+Mixpanel
+Amplitude
+Fathom
+Plausible
+Cloudflare
+Vercel
+Netlify
+Docusaurus
+Mintlify
+Gauge
+llms\.txt
+llms-full\.txt

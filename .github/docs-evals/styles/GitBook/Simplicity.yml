@@ -1,0 +1,13 @@
+# Flags words that make a task sound easier than it may be for the reader.
+# To add a word, append it to `tokens`. Matching is case-insensitive.
+extends: existence
+message: "Avoid '%s'. State the step without judging how easy it is."
+link: https://github.com/GitbookIO/public-docs/blob/main/.github/docs-evals/README.md#add-a-rule
+level: warning
+ignorecase: true
+tokens:
+  - just
+  - simply
+  - easily
+  - obviously
+  - of course

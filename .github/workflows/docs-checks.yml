@@ -1,0 +1,76 @@
+# Docs checks for pull requests.
+#
+# This workflow is the foundation for merging docs pull requests automatically
+# once they pass a set of checks. For now it only reports: nothing here blocks
+# a merge. See .github/docs-evals/README.md.
+#
+# To add a check, add a job under `jobs` and list it in the `needs` of the
+# `docs-checks-passed` job at the bottom.
+name: Docs checks
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: docs-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  # Check 1: style and spelling with Vale, on the Markdown files changed in the PR.
+  vale:
+    name: Vale
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the merge commit
+        uses: actions/checkout@v7
+        with:
+          # The merge commit and its parents, to list the files this PR changes.
+          fetch-depth: 2
+
+      - name: List changed Markdown files
+        id: changed
+        run: |
+          files=$(git -c core.quotePath=false diff --name-only --diff-filter=ACMR HEAD^1 HEAD -- '*.md' | jq -R . | jq -sc .)
+          echo "files=$files" >> "$GITHUB_OUTPUT"
+          echo "count=$(echo "$files" | jq length)" >> "$GITHUB_OUTPUT"
+
+      - name: Run Vale
+        if: steps.changed.outputs.count != '0'
+        uses: vale-cli/vale-action@c8d0903ea2284a85b26b152d5527817dab41f796 # v3.0.1
+        with:
+          files: ${{ steps.changed.outputs.files }}
+          # Config, rules and vocabulary: .vale.ini and .github/docs-evals/styles.
+          sync: false
+          # Annotate only the lines this PR adds or changes, so existing content
+          # does not flood the results. Use diff_context to include nearby lines.
+          filter_mode: added
+          reporter: github-pr-annotations
+          # Warning mode: findings show as annotations and never fail the job.
+          # Set to true to fail on error-level alerts once rules are tuned.
+          fail_on_error: false
+
+  # Add new check jobs here, then add them to `needs` below.
+
+  # The one status to require for merging, now or later. It passes when every
+  # job in `needs` passed or was skipped, and fails if any of them failed.
+  # It always runs, so a failed or cancelled job cannot leave it pending.
+  docs-checks-passed:
+    name: Docs checks passed
+    if: always()
+    needs: [vale]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the results of the required jobs
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          echo "$NEEDS" | jq -r 'to_entries[] | "\(.key): \(.value.result)"'
+          if echo "$NEEDS" | jq -e 'any(.[]; .result == "failure" or .result == "cancelled")' > /dev/null; then
+            echo "At least one docs check did not pass."
+            exit 1
+          fi
