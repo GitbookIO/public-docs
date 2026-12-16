@@ -14,13 +14,19 @@ Find these settings in **Customize → Navigation**. Pagination is on **Customiz
 
 Change the position and look of the search bar between prominent (centered in the header) and subtle (located in the upper right corner). Turning off the header entirely will place the search bar in the sidebar instead.
 
+**Full-screen search**
+
+Turn on **Full-screen search** to open search over the whole page instead of in a popover. Each result shows its title, a few lines of matching text, and its path, and readers can filter results by section, version, and language. Pressing **Back** in the browser closes the search and returns readers to the page they were on.
+
+Full-screen search is off by default and applies to your whole site. If you turn off the header, the setting moves to its own **Search** panel on the same page.
+
 **Navigation**
 
 Add header links to your site. You could use header links to point to important parts of your documentation, or link back to your main website.
 
 You can choose what appearance you would like your link to have—normal link, primary button, or secondary button. When enabled, simply add a title and a URL for each link. We support two levels of header navigation, meaning you can have sub‑links that appear in a dropdown menu.
 
-If your site uses authenticated access or adaptive content, you can add sign-in and sign-out links or buttons. Use GitBook's [built-in login and logout URLs](../../publish/site-audience/authenticated-access/README.md#built-in-login-and-logout-urls) as the link URL. Enter the full URL, including your site's domain. For example, `https://docs.example.com/~gitbook/auth/login` or `https://docs.example.com/~gitbook/auth/logout`.
+If your site uses authenticated access or adaptive content, you can add sign-in and sign-out links or buttons. Use GitBook's [built-in login and logout URLs](../../publish/site-audience/authenticated-access/#built-in-login-and-logout-urls) as the link URL. Enter the full URL, including your site's domain. For example, `https://docs.example.com/~gitbook/auth/login` or `https://docs.example.com/~gitbook/auth/logout`.
 
 Use `localizedTitle` to localize header link and button titles, alongside site, section, and section group titles.
 
