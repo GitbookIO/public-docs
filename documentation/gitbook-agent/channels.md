@@ -21,6 +21,12 @@ To add a channel, open your site’s **Extend → Channels**.
 
 Use Channels when support questions, bug reports, or product feedback start in Slack, GitHub, Linear, or Jira and you want GitBook to respond in place.
 
+### Data handling and privacy
+
+The [GitBook AI Policy](../../policies/policies/gitbook-ai-policy.md#channels-data-handling) applies to AI processing through Channels.
+
+The [Connections data retention and privacy guidance](../ai-for-your-readers/connections.md#data-retention-and-privacy), including redaction, retention, and deletion after you disconnect, also applies to Channels.
+
 {% hint style="info" %}
 #### Looking to embed AI Assistant in your website or product?
 
