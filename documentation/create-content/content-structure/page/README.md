@@ -148,8 +148,14 @@ To change the title, slug, or icon of a page group:
 2. Click **Rename**.
 3. Update the title, slug, or icon.
 
-{% hint style="warning" %}
-`SUMMARY.md` doesn't store page-group icons. GitBook stores them, and Git Sync doesn't round-trip them. If your repository recreates a page group, GitBook doesn't restore the original icon automatically. Set the icon again in GitBook.
+If you’re using Git Sync, put the icon before the group title in `SUMMARY.md`:
+
+```md
+## <i class="fa-book">:book:</i> Guides
+```
+
+{% hint style="info" %}
+Deleting the icon from a heading in `SUMMARY.md` doesn’t remove it. Replace it with an emoji, or remove it in GitBook.
 {% endhint %}
 
 #### External links

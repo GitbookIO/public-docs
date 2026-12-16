@@ -66,9 +66,23 @@ Once the change request is approved, open the **Overview** tab and click **Merge
 
 GitBook applies the changes to your live docs immediately. If your section uses merge rules, GitBook checks them before merging.
 
-Merging can't be undone. To revert or adjust content, open a new change request.
+To undo a merge, [revert the change request](./#revert-a-merged-change-request).
 {% endstep %}
 {% endstepper %}
+
+### Revert a merged change request
+
+Open the merged change request and click **Revert** in its header. GitBook opens a new draft change request that puts the changed pages back as they were before the merge. Review the draft, then merge it to apply the revert.
+
+You can revert a merged change request once. After that, **Revert** becomes a link to the revert.
+
+You can’t revert a change request when:
+
+* It changed anything other than the content of existing pages, such as adding, moving, or deleting a page.
+* It changed more than 100 pages.
+* One of its pages has since been edited, moved, or deleted, or had its visibility changed.
+
+In these cases, **Revert** is disabled and its tooltip gives the reason. To return the whole space to an earlier version instead, use [version history](../../create-content/version-control.md).
 
 ### Working with change requests
 
