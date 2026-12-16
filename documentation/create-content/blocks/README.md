@@ -1,5 +1,5 @@
 ---
-description: Add and edit blocks within your content
+description: Insert, exit, and select blocks in the GitBook editor, and find the page for each block type.
 ---
 
 # Blocks
@@ -7,6 +7,37 @@ description: Add and edit blocks within your content
 GitBook is a block-based editor, meaning you can add different kinds of blocks to your content — from standard text and images to interactive blocks. Your pages can include any combination of blocks you want, and there’s no limit to the number of blocks you can have on a page.
 
 <figure><img src="../../.gitbook/assets/25_12_10_creating_content_blocks@2x.png" alt="A GitBook screenshot showing the available content blocks"><figcaption><p>GitBook's built-in content blocks.</p></figcaption></figure>
+
+### Available blocks
+
+Each block has its own page, which covers its options and how it appears in Markdown.
+
+| Block | Use it to |
+| ----- | --------- |
+| [Paragraphs](paragraph.md) | Add formatted text and inline images. |
+| [Headings](heading.md) | Organize a page into sections. |
+| [Unordered lists](unordered-list.md) | Create a bullet point list. |
+| [Ordered lists](ordered-list.md) | Create a numbered list. |
+| [Task lists](task-list.md) | Show tasks that can be checked off. |
+| [Hints](hint.md) | Draw attention to tips, warnings, and other important information. |
+| [Quotes](quote.md) | Highlight text from another source. |
+| [Code blocks](code-block.md) | Include sample code, configurations, and snippets. |
+| [Files](insert-files.md) | Add files such as PDFs, videos, and documents. |
+| [Images](insert-images.md) | Add an image or a gallery of images. |
+| [Embed a URL](embed-a-url.md) | Embed videos, music, and other content from a URL. |
+| [Tables](table.md) | Organize data in rows and columns. |
+| [Cards](cards.md) | Display information as a set of cards, with or without images. |
+| [Tabs](tabs.md) | Show related information in tabs instead of one long page. |
+| [Expandable](expandable.md) | Collapse longer content, or create FAQs. |
+| [Stepper](stepper.md) | Lay out a step-by-step guide. |
+| [Updates](updates.md) | Add dated updates, such as a changelog. |
+| [Drawings](drawing.md) | Create a drawing in GitBook and add it to a page. |
+| [Mermaid blocks](mermaid-blocks.md) | Create diagrams with Mermaid syntax. |
+| [Math & TeX](math-and-tex.md) | Display a mathematical formula. |
+| [Page links](page-link.md) | Link to a related page. |
+| [Prompt](prompt.md) | Share a reusable AI prompt. |
+| [Columns](columns.md) | Arrange content side by side. |
+| [Conditional content](conditional-content.md) | Control who can see a block, based on visitor data. |
 
 ### Inserting a new content block
 
