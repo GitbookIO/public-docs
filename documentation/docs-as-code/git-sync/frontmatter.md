@@ -24,7 +24,7 @@ hidden: true
 ```
 {% endcode %}
 
-The page title comes from the first `#` heading in the file, not from frontmatter.
+The page title doesn't usually come from frontmatter. If your repository has a `SUMMARY.md` file, the title is the page's link text in that file. Without one, GitBook uses the heading that opens the file, and reads a `title` key in frontmatter only when the file doesn't start with a heading.
 
 ### Supported keys
 
@@ -34,9 +34,9 @@ The page title comes from the first `#` heading in the file, not from frontmatte
 | `icon`          | A [Font Awesome](https://fontawesome.com/search) icon name, such as `book-open` | Sets the [page icon](../../create-content/content-structure/page/#page-icons-and-emojis).                                 |
 | `hidden`        | `true`                                                  | [Hides the page](../../create-content/content-structure/page/#visibility) from the published table of contents.                                   |
 | `expanded`      | `true`                                                  | [Expands the page's sub-pages](../../create-content/content-structure/page/#expand-sub-pages) in the published table of contents.                 |
-| `noIndex`       | `true`                                                  | Removes the page from your site's search and from search engines.                                                                                 |
+| `noIndex`       | `true`                                                  | Removes the page from your site's search, from GitBook Assistant's answers, and from search engines.                                              |
 | `noRobotsIndex` | `true`                                                  | Removes the page from search engines only.                                                                                                        |
-| `keywords`      | List of strings, up to 20                               | Adds [search keywords](../../create-content/content-structure/page/#search-keywords) to the page.                                                 |
+| `keywords`      | List of up to 20 strings, each up to 100 characters     | Adds [search keywords](../../create-content/content-structure/page/#search-keywords) to the page. GitBook drops duplicates, ignoring case.        |
 | `tags`          | List of tag slugs                                       | Adds [tags](../../create-content/content-structure/page/tags.md) to the page. See [Tags](#tags).                                    |
 | `cover`         | File path or URL, or an object with `light` and `dark`  | Sets the [page cover](../../create-content/content-structure/page/#page-covers). See [Cover](#cover).                               |
 | `coverY`        | Number                                                  | Sets the cover image's vertical position.                                                                                                         |
@@ -44,9 +44,12 @@ The page title comes from the first `#` heading in the file, not from frontmatte
 | `layout`        | `docs`, `editorial`, `landing`, or an object            | Sets the [page layout](../../create-content/content-structure/page/#layout). See [Layout](#layout).                                 |
 | `if`            | Expression                                              | Shows the page only to visitors who match an [adaptive content](../../publish/adaptive-content/adapting-your-content.md) condition.               |
 | `vars`          | Map of names to values                                  | Defines [page variables](../../create-content/variables-and-expressions.md), available as `page.vars.<name>`.                                     |
+| `tagTitle`      | String                                                  | Sets a custom title for the page's HTML `<title>` tag, in place of the page title. The sync fails if it's longer than a page title can be.        |
 | `metaLinks`     | Object with `canonical` and `alternates`                | Sets the page's [canonical and alternate URLs](../../create-content/content-structure/page/#metadata-seo). See [Meta links](#meta-links). |
 
 GitBook writes a key only when its setting is on. A value such as `hidden: false` has no effect, and GitBook removes it the next time it writes the file.
+
+GitBook ignores an `icon` name it doesn't recognize and an `if` expression it can't parse. It doesn't report an error, and it removes the key the next time it writes the file.
 
 ### Description
 
@@ -67,22 +70,22 @@ tags:
 
 Git Sync doesn't create a tag from a frontmatter entry. Add the tag to `.gitbook/tags.yaml` first, or create it in GitBook. See [Manage tags with Git Sync](../../create-content/content-structure/page/tags.md#manage-tags-with-git-sync).
 
-GitBook doesn't report an error for a slug that isn't in your tag library, so check each slug against `.gitbook/tags.yaml`.
+GitBook doesn't report an error for a slug that isn't in your tag library, and it keeps the entry in the file, so check each slug against `.gitbook/tags.yaml`.
 
 An entry can't be the slug of a category. GitBook stops the import with an error that names the page and the category.
 
 ### Cover
 
-`cover` takes a path to an image in your repository or a URL. To set different images for light and dark mode, use an object:
+`cover` takes a path to an image in your repository or a URL. A path is relative to the Markdown file, the same as an image in the page's content. To set different images for light and dark mode, use an object:
 
 ```yaml
 cover:
-  light: .gitbook/assets/cover-light.png
-  dark: .gitbook/assets/cover-dark.png
+  light: ../.gitbook/assets/cover-light.png
+  dark: ../.gitbook/assets/cover-dark.png
 coverY: -40
 ```
 
-Control whether the cover shows, and how, under `layout.cover`.
+This example is for a page one folder below the repository root. Control whether the cover shows, and how, under `layout.cover`.
 
 ### Layout
 
@@ -128,7 +131,9 @@ layout:
     visible: false
 ```
 
-Keys you leave out use the default layout’s values. A value outside the accepted lists fails the sync with a “Failed to parse Markdown content” error that names the file.
+Keys you leave out use the default layout’s values. A value outside the accepted lists, such as `width: narrow`, fails the sync with a “Failed to parse Markdown content” error that names the file.
+
+GitBook ignores a misspelled key inside `layout` without an error. It also ignores a preset name it doesn't recognize, and removes it the next time it writes the file.
 
 ### Meta links
 
@@ -168,5 +173,7 @@ Frontmatter must be valid YAML. Quote any value that contains a colon or another
 ```yaml
 description: "Authentication: how it works"
 ```
+
+Invalid YAML fails the sync with a “Failed to parse YAML front matter” error that names the file.
 
 GitBook may change the quoting style of a value when it writes the file. The value stays the same.
