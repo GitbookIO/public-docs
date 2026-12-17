@@ -7,7 +7,10 @@ name: GitBook docs review
 
 on:
   pull_request:
-    branches: [main]
+    # [test] docs/vale-checks is listed so the stacked test PR runs this workflow.
+    # Remove it before merging.
+    branches: [main, docs/vale-checks]
+    types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
 
 permissions:
@@ -107,3 +110,45 @@ jobs:
             exit 1
           fi
           echo "No error-level alerts."
+
+  # Agent review asks GitBook Agent to review the pull request against the style guide.
+  # It posts one "@gitbook review" comment per pull request and does not block merging.
+  agent-review:
+    name: Agent review
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Runs when a non-draft pull request is opened, reopened, or marked ready for review.
+    # Skips pull requests from forks, which get a read-only token.
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      contains(fromJSON('["opened", "reopened", "ready_for_review"]'), github.event.action)
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Request a GitBook Agent review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REVIEW_COMMENT: "@gitbook review this PR against our styleguide"
+        run: |
+          set -euo pipefail
+          # Only review pull requests that change docs pages, with the same exclusions as Lint.
+          pages=$(gh api --paginate "repos/$REPO/pulls/$PR_NUMBER/files"             --jq '.[] | select(.status != "removed") | .filename'             | grep -E '\.md$'             | grep -vE '(^|/)SUMMARY\.md$|^\.|^vale/|^AGENTS\.md$' || true)
+          if [ -z "$pages" ]; then
+            echo "No changed Markdown pages. Skipping the agent review."
+            echo "No changed Markdown pages, so no agent review was requested." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          # Post the request once per pull request.
+          existing=$(gh api --paginate "repos/$REPO/issues/$PR_NUMBER/comments"             --jq '.[] | select(.body | test("^@gitbook review"; "i")) | .html_url' | head -n 1)
+          if [ -n "$existing" ]; then
+            echo "A review was already requested: $existing"
+            echo "A GitBook Agent review was already requested: $existing" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          url=$(gh api "repos/$REPO/issues/$PR_NUMBER/comments" -f body="$REVIEW_COMMENT" --jq '.html_url')
+          echo "Requested a review: $url"
+          echo "Requested a GitBook Agent review: $url" >> "$GITHUB_STEP_SUMMARY"
