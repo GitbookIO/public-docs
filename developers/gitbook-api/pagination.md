@@ -1,5 +1,5 @@
 ---
-description: Learn how to view and navigate paginate paginated results from the GitBook API
+description: Learn how to navigate paginated results from the GitBook API
 ---
 
 # Pagination
