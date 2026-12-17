@@ -42,6 +42,12 @@ Select a range of cells to copy, cut, or paste them, instead of moving content o
 
 Version one doesn't support rectangular merges, such as a `2x2` selection. When you merge cells, select the value to keep. GitBook clears the other values. Unmerging doesn't restore cleared values.
 
+### Cell color
+
+Select one or more cells and choose a **Background color** from cell options. Colors come from your site’s brand colors and the palette, and adapt to light and dark mode. Coloring a merged cell colors every cell it covers, so the color stays if you unmerge.
+
+In Markdown, colored cells use `<td style="background-color:green;">` with a palette color name, such as `green` or `$primary`.
+
 ### Changing a column type
 
 Depending on the data you want to display, you can set different data types for your table columns. These add formatting, embellishments, or restrictions to every cell in the column:
