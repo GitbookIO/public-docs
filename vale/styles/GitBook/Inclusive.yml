@@ -1,0 +1,20 @@
+# G-24 and G-25
+extends: substitution
+action:
+  name: replace
+message: "G-24/G-25: Use '%s', not '%s'."
+level: error
+ignorecase: true
+swap:
+  guys: everyone
+  he or she: they
+  his or her: their
+  businessman: businessperson
+  manpower: workforce
+  sanity check: confirmation check
+  whitelist: allowlist
+  whitelisted: allowlisted
+  blacklist: denylist
+  blacklisted: denylisted
+  master/slave: primary/replica
+  dummy value: placeholder value

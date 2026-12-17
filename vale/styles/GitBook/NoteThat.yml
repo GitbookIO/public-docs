@@ -1,0 +1,8 @@
+# G-29
+extends: existence
+message: "G-29: Don't write '%s'. Use a hint block or rephrase."
+level: warning
+ignorecase: true
+tokens:
+  - note that
+  - please note

@@ -1,0 +1,8 @@
+# G-36
+extends: existence
+message: "G-36: Use 'and' in body text, not an ampersand."
+level: error
+scope: paragraph
+nonword: true
+tokens:
+  - '\w\s&\s\w'

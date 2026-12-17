@@ -1,0 +1,15 @@
+# G-4
+extends: substitution
+action:
+  name: replace
+message: "G-4: Use '%s', not '%s'."
+level: error
+ignorecase: false
+swap:
+  e-mail: email
+  E-mail: Email
+  Internet: internet
+  open-source: open source
+  web site: website
+  signin: sign-in
+  '[Ll]ogin to': log in to

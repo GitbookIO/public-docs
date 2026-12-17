@@ -1,0 +1,9 @@
+# G-3
+extends: existence
+action:
+  name: remove
+message: "G-3: Don't use 'please' in instructions."
+level: error
+ignorecase: true
+tokens:
+  - please

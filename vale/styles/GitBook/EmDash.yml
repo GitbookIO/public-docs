@@ -1,0 +1,8 @@
+# G-13
+extends: existence
+message: "G-13: Put a space on each side of an em dash."
+level: error
+nonword: true
+tokens:
+  - '\S—'
+  - '—\S'
