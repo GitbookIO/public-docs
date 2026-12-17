@@ -40,7 +40,7 @@ The page title comes from the first `#` heading in the file, not from frontmatte
 | `tags`          | List of tag slugs                                       | Adds [tags](../../create-content/content-structure/page/tags.md) to the page. See [Tags](#tags).                                    |
 | `cover`         | File path or URL, or an object with `light` and `dark`  | Sets the [page cover](../../create-content/content-structure/page/#page-covers). See [Cover](#cover).                               |
 | `coverY`        | Number                                                  | Sets the cover image's vertical position.                                                                                                         |
-| `coverHeight`   | Number                                                  | Sets the cover's height.                                                                                                                          |
+| `coverHeight`   | Number                                                  | Sets the cover's height. The default is 240, and the app allows 10 to 700.                                                                        |
 | `layout`        | `docs`, `editorial`, `landing`, or an object            | Sets the [page layout](../../create-content/content-structure/page/#layout). See [Layout](#layout).                                 |
 | `if`            | Expression                                              | Shows the page only to visitors who match an [adaptive content](../../publish/adaptive-content/adapting-your-content.md) condition.               |
 | `vars`          | Map of names to values                                  | Defines [page variables](../../create-content/variables-and-expressions.md), available as `page.vars.<name>`.                                     |
@@ -66,6 +66,8 @@ tags:
 ```
 
 Git Sync doesn't create a tag from a frontmatter entry. Add the tag to `.gitbook/tags.yaml` first, or create it in GitBook. See [Manage tags with Git Sync](../../create-content/content-structure/page/tags.md#manage-tags-with-git-sync).
+
+GitBook doesn't report an error for a slug that isn't in your tag library, so check each slug against `.gitbook/tags.yaml`.
 
 An entry can't be the slug of a category. GitBook stops the import with an error that names the page and the category.
 
@@ -126,7 +128,7 @@ layout:
     visible: false
 ```
 
-Keys you leave out use the default layout’s values. GitBook rejects a custom layout that has a value outside the accepted lists.
+Keys you leave out use the default layout’s values. A value outside the accepted lists fails the sync with a “Failed to parse Markdown content” error that names the file.
 
 ### Meta links
 
