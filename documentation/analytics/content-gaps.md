@@ -123,6 +123,8 @@ The screen reports progress while the Agent works, then lists what it produced w
 
 Merging the change request resolves the gap and removes it from the queue. Filter by **Resolved** to find it again.
 
+If a gap is resolved another way, GitBook archives the change requests GitBook Agent drafted for it, as long as nobody else has edited, commented on, or reviewed them.
+
 ### Rejecting a gap
 
 Click **Reject** when a gap is not worth filling — the question is out of scope, the page already answers it, or the finding misread the evidence. Rejecting keeps the gap out of the open list, and GitBook won’t re-open it.
@@ -143,6 +145,13 @@ Everything on the Content gaps page is also available through the [GitBook API](
 ## Settings
 
 On the Content gaps page, click **Settings** to see which sources GitBook scans and what each one contributes.
+
+### Drafting change requests automatically
+
+Site admins can choose what GitBook does with the gaps it finds:
+
+* **Suggest only** (default): GitBook lists each gap and waits for you to act on it.
+* **Draft for review**: GitBook Agent opens draft change requests for content gaps automatically, for your team to review and merge.
 
 ### Sources
 

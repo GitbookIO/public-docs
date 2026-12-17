@@ -23,6 +23,10 @@ The domain status is **Pending** until GitBook finds the record. DNS changes can
 
 Each domain has an **Auto-join** switch. It lets anyone signing in with an email address on that domain automatically join the organization. Each domain has its own **Role** and **Team**. Auto-join doesn’t work until the domain is verified.
 
+{% hint style="warning" %}
+With Auto-join enabled, as users join your organization, you are billed for those users.&#x20;
+{% endhint %}
+
 Only work email domains are accepted. Personal email domains, such as `gmail.com`, can’t be added.
 
 In **Settings → Access → New members**, set the **Default role** for new members who join automatically through an allowed email domain or the identity provider.

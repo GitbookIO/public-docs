@@ -26,6 +26,8 @@ The first page in your table of contents is always your section's landing page, 
 
 Or hover between pages in the table of contents and click the **+** icon that appears.
 
+In a section that’s locked for live edits, you can also click the **+** button beside **Pages**. GitBook opens a new change request with the new page ready to edit, so you don’t need to click **Edit** first.
+
 You can also create and edit pages in a change request through the [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference/change-requests/change-request-content/apply-a-batch-of-content-changes-to-a-change-request).
 
 <figure><img src="../../../.gitbook/assets/25_12_10_creating_content_content_structure_page@2x.png" alt="A GitBook screenshot showing an empty page listed in the table of contents"><figcaption><p>An empty page in GitBook. You can see it listed in the table of contents on the left-hand side.</p></figcaption></figure>
@@ -148,8 +150,14 @@ To change the title, slug, or icon of a page group:
 2. Click **Rename**.
 3. Update the title, slug, or icon.
 
-{% hint style="warning" %}
-`SUMMARY.md` doesn't store page-group icons. GitBook stores them, and Git Sync doesn't round-trip them. If your repository recreates a page group, GitBook doesn't restore the original icon automatically. Set the icon again in GitBook.
+If you’re using Git Sync, put the icon before the group title in `SUMMARY.md`:
+
+```md
+## <i class="fa-book">:book:</i> Guides
+```
+
+{% hint style="info" %}
+Deleting the icon from a heading in `SUMMARY.md` doesn’t remove it. Replace it with an emoji, or remove it in GitBook.
 {% endhint %}
 
 #### External links

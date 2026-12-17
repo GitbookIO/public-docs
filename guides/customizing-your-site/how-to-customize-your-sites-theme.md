@@ -21,7 +21,7 @@ This video and guide will take you through customizing your site’s theme, cove
 {% step %}
 ### Open the customization settings
 
-In the sidebar, click into your docs site to open its overview. Then open [**Customize**](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization).
+In the sidebar, click into your docs site to open its overview. Then open [**Customize**](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization). Your site’s title, icon, and logo are on **General**, and its look is on **Style**.
 {% endstep %}
 
 {% step %}
@@ -29,27 +29,27 @@ In the sidebar, click into your docs site to open its overview. Then open [**Cus
 
 Decide whether you’re customizing the whole site or just part of it.
 
-Use **site-wide customization** for consistent branding. Use **section-specific customizations** when different sections need different styles.
+Use **site-wide customization** for consistent branding. Use **section-specific customizations** when different sections need different styles. Switch between them with the picker at the top of the settings panel.
 {% endstep %}
 
 {% step %}
 ### Set core branding
 
-Start with the basics: set your site **title**, **icon**, and **logo**.
+Start with the basics on **General**: set your site **title**, **icon**, and **logo**.
 
-Then choose a site-wide **theme** (for example, gradients) and your **primary color**. These choices drive the look across the site.
+Then, on **Style**, choose a site-wide **theme** (for example, gradients) and your **primary color**. These choices drive the look across the site.
 {% endstep %}
 
 {% step %}
 ### Adjust colors and themes
 
-Fine-tune the color system for your site.
+Fine-tune the color system for your site. Each color has a light half and a dark half: click a half to set the color for that mode.
 
-Update **subtle** and **bold** colors for backgrounds and accents. Adjust **semantic colors** for things like hints and callouts.
+Update **subtle** and **bold** colors for backgrounds and accents. Adjust **semantic colors** for things like hints and callouts under **More colors**.
 
 If you want deeper control over hints and callouts, customize your [semantic colors](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/manage-your-site/customization/icons-colors-and-themes#semantic-colors-premium-and-ultimate).
 
-If you want, enable a **light/dark mode toggle** for users. Then choose the default mode.
+If you want, enable a **light/dark mode toggle** for users under **Light & dark**. Then choose the default mode.
 {% endstep %}
 
 {% step %}
@@ -59,7 +59,7 @@ If you want, enable a **light/dark mode toggle** for users. Then choose the defa
 
 Set the main **font**, add **custom fonts** if needed, and pick a **monospace font** for code blocks.
 
-Then tweak the UI styling. Adjust icon style, corners, shadows, and link appearance until it matches your brand.
+Then tweak the UI styling under **Details**. Adjust icon style, corners, shadows, and link appearance until it matches your brand.
 {% endstep %}
 
 {% step %}
@@ -70,7 +70,7 @@ Preview changes as you go. When everything looks right, click **Save** to publis
 {% endstepper %}
 
 {% hint style="info" %}
-Make sure you hit **Save** before you navigate away from the Customization screen. Your changes won’t appear on your docs site until you save them.
+Make sure you hit **Save** before you navigate away from **Customize**. Your changes won’t appear on your docs site until you save them.
 {% endhint %}
 
 ### Related documentation

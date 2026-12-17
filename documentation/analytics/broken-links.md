@@ -70,6 +70,8 @@ Severity has three levels:
 
 Type a URL, or part of one, in the search box to find a specific finding. Use the filter bar to narrow findings by **Status**, **Severity**, or **Type**. By default the list shows only **Open** findings, with suggested fixes first. Switch the sort to **Severity** to see the most-visited broken URLs first, or to **Recently updated** to see the latest changes first. Opening a finding and going back keeps your search, filters, and sort.
 
+Resolved inbound broken links show how and when they were resolved, for example by GitBook Agent, with a manual redirect, or without a redirect. When **Status** is **Resolved**, use the **Resolved by** filter to show only the links resolved by **GitBook Agent** or only those resolved by hand (**Manual**).
+
 ## Fixing a broken URL
 
 1. Select a finding in the list to open its details.
@@ -102,12 +104,12 @@ You can also resolve or ignore a finding directly from the list, using the actio
 
 A finding has one of these statuses:
 
-| Status                | Meaning                                                                                |
-| --------------------- | -------------------------------------------------------------------------------------- |
-| **Open**              | The finding is waiting for review.                                                     |
+| Status                | Meaning                                                                                                                                |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| **Open**              | The finding is waiting for review.                                                                                                     |
 | **Awaiting approval** | GitBook drafted a fix that isn’t live yet. See [Fixing broken links automatically](broken-links.md#fixing-broken-links-automatically). |
-| **Resolved**          | A redirect was created, the URL resolves again, or you resolved it without a redirect. |
-| **Ignored**           | You chose to ignore the finding.                                                       |
+| **Resolved**          | A redirect was created, the URL resolves again, or you resolved it without a redirect.                                                 |
+| **Ignored**           | You chose to ignore the finding.                                                                                                       |
 
 Findings are also resolved automatically when the next audit finds that the broken URL now resolves, either because a page exists at that path again, including a translated page, or because a live redirect covers it.
 
@@ -152,13 +154,13 @@ GitBook can fix the broken links it finds after each audit, so you don’t have 
 
 The autonomy level sets how many redirects GitBook applies on its own:
 
-| Autonomy level        | What GitBook does                                                                                           |
-| --------------------- | ----------------------------------------------------------------------------------------------------------- |
-| **Suggest fixes**     | Drafts redirects for you to approve, and applies none on its own.                                           |
-| **Fix clear matches** | Applies redirects from a single path to a page in the same space, and drafts the rest for you to approve.   |
-| **Fix close matches** | Also applies redirects that cover a whole section or a link with heavy traffic.                             |
+| Autonomy level        | What GitBook does                                                                                         |
+| --------------------- | --------------------------------------------------------------------------------------------------------- |
+| **Suggest fixes**     | Drafts redirects for you to approve, and applies none on its own.                                         |
+| **Fix clear matches** | Applies redirects from a single path to a page in the same space, and drafts the rest for you to approve. |
+| **Fix close matches** | Also applies redirects that cover a whole section or a link with heavy traffic.                           |
 
-At every level, GitBook never redirects a link it isn’t sure about, and never merges a change request.
+At every level, GitBook never redirects a link it isn’t sure about.
 
 {% hint style="info" %}
 Only site admins can change these settings. Other members see the settings with the controls disabled.
@@ -173,7 +175,9 @@ For inbound broken links, GitBook either applies a redirect or drafts one, depen
 
 GitBook skips any path that already has a redirect, so it never overwrites a redirect or a draft you created.
 
-For outbound broken links, GitBook Agent drafts change requests that update or remove the failing links, grouping the links in the same space into one change request. These findings also move to **Awaiting approval**, and nothing changes in your content until someone merges the change request. The autonomy level doesn’t affect outbound broken links.
+For outbound broken links, GitBook Agent drafts change requests that update or remove the failing links, grouping the links in the same space into one change request. These findings also move to **Awaiting approval**, and nothing changes in your content until the change request is approved and merged.
+
+At **Fix clear matches** and **Fix close matches**, these change requests arrive with [auto-merge](../collaborate/change-requests/#turn-on-auto-merge) turned on. Once someone who can merge in the space approves one, GitBook merges it. The space’s merge rules still apply, and auto-merge turns off if someone edits the change request. At **Suggest fixes**, someone has to merge it.
 
 ### Reviewing automatic fixes
 
@@ -181,6 +185,8 @@ To find the fixes that need a decision, filter the **Findings** view by the **Aw
 
 * For a drafted redirect, click **Approve** to make the redirect live, or **Reject** to discard it.
 * For a drafted change request, click **Review and approve** to open the change request, then review and merge it. Click **Reject** if the link doesn’t need that fix.
+
+If the findings a GitBook Agent change request fixes are all resolved another way, for example because the link works again, GitBook archives the change request. It only archives change requests that nobody else has edited, commented on, or reviewed.
 
 Once GitBook has applied at least one redirect, a **Fixed for you** card in the summary shows how many broken URLs it redirected in the last 30 days.
 

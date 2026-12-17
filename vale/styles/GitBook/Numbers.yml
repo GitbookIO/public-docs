@@ -1,0 +1,7 @@
+# G-12. Numerals stay for versions, steps, measurements, and technical values, so this only suggests.
+extends: existence
+message: "G-12: Spell out zero through nine in prose ('%s')."
+level: suggestion
+nonword: true
+tokens:
+  - '(?<![\w.,:/$#-])[0-9](?![\w.,:/%-])'

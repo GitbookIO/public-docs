@@ -29,6 +29,87 @@ tags:
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-16" tags="new-releases,improvements,fixes" %}
+## Auto-merge and revert change requests
+
+When a check or merge rule is still blocking an open [change request](../documentation/collaborate/change-requests/), you can now turn on [auto-merge](../documentation/collaborate/change-requests/#turn-on-auto-merge). GitBook merges the change request once its merge rules pass and its discussions are resolved. The merge status panel and the header tooltip show what auto-merge is still waiting on.
+
+You can also [revert a merged change request](../documentation/collaborate/change-requests/#revert-a-merged-change-request). GitBook opens a new draft change request that puts the changed pages back, so you can review the revert before it goes live.
+
+## Service accounts and API token controls
+
+Admins can now create [service accounts](../documentation/collaborate/member-management/api-access-and-service-accounts.md). Service accounts support both [API tokens](../developers/gitbook-api/authentication.md) and OAuth 2.0, and they’re available on Pro, Enterprise, and Community plans.
+
+Admins can also block or allow personal API tokens for the whole organization and for each member.
+
+## OpenAPI specifications from your site
+
+You can now see and manage a site’s [OpenAPI](../documentation/create-content/openapi/) specifications, and your organization’s, from the site itself, in a single list. From a specification’s screen, you can preview the whole site with any version of that specification before you publish it.
+
+The version selector shows each version’s `info.version`, specifications served as minified JSON open indented in the spec editor, and new API references use one page per operation by default.
+
+### Improvements
+
+* Site search now ranks guides above reference pages, so readers find the guide first. Searches about a release, such as “when was it released”, find your release notes, and naming a reference section keeps its pages in score order.
+* On published sites, readers can filter search results by [section group](../documentation/create-content/content-structure/section-group.md), and searching a versioned section looks in the version they’re reading. Quoted phrases are highlighted in the results.
+* Search through MCP and the API returns more of the sections that match, with the headings above each one, and shows the section of each page that best answers the question.
+* A new [**Expand sub-pages**](../documentation/create-content/content-structure/page/#expand-sub-pages) page option shows a page’s sub-pages in the published table of contents by default. You can also set it with `expanded: true` in Git Sync frontmatter.
+* You can set [page group](../documentation/create-content/content-structure/page/#page-groups) icons from Git Sync by putting an icon before the group title in `SUMMARY.md`.
+* You can [move a variant to another section](../documentation/manage-your-site/site-structure/variants.md#moving-a-variant-to-another-section) by dragging it in the site structure, and the site structure warns you when a section or variant slug clashes with a top-level page in the home space.
+* Variables and [reusable content](../documentation/create-content/reusable-content.md) are marked in the editor while you edit, so you can spot them without hovering. Reusable content blocks say “Editing reusable content” while you edit them in a page, so it’s clear your changes apply everywhere the content is used.
+* In [tables](../documentation/create-content/blocks/table.md), typing `/` in an empty cell inserts a list or any other block the cell supports.
+* You can [delete several images at once](../documentation/create-content/blocks/insert-files.md#deleting-a-file) from the Library.
+* You can mark an [annotation](../documentation/create-content/formatting/inline.md#annotations) as a note to show it behind an info icon after its text, instead of underlining the text.
+* The new **Show date** setting hides the dates in an [Updates](../documentation/create-content/blocks/updates.md) block.
+* Editing a [page cover](../documentation/create-content/content-structure/page/#page-covers) happens in one **Cover options** menu, from the page header, the page actions menu, or the cover itself. A hidden cover comes back with **Add cover**.
+* A **+** button beside **Pages** lets contributors [add a page](../documentation/create-content/content-structure/page/#create-a-new-page) in a new change request without clicking **Edit** first.
+* You can make the [Ask button](../documentation/ai-for-your-readers/gitbook-ai-assistant.md#choose-your-sites-search-experience) stand out on your docs site with the prominent style under **Customization → AI → Appearance**. Sites that use a third-party assistant can do the same from the AI Assistant customization.
+* A [site description](../documentation/manage-your-site/customization/icons-colors-and-themes.md#description) in site customization becomes the meta description of pages without their own and appears at the top of the site’s llms.txt. Very large sites now [split their llms.txt file](../documentation/getting-started/llm-ready-docs.md) into smaller files, so AI agents load less irrelevant content.
+* In [Insights](../documentation/analytics/insights/), a No results card in the Search report ranks searches that found nothing by volume. The Traffic report counts unique visitors by any visitor attribute, such as their organization, and you can pick referrer, link, ad, and UTM values from a list when you filter.
+* Site admins can [delete AI Assistant questions](../documentation/analytics/insights/ai-insights.md#questions) and their recorded answers from the AI Assistant dashboard, for example when a question contains sensitive data.
+* [Site Members](../documentation/manage-your-site/site-permissions.md#where-to-manage-this) shows where a member’s space and collection access comes from, so you can find access differences.
+* The [Broken links](../documentation/analytics/broken-links.md) screen shows how and when inbound broken links were resolved, with a **Resolved by** filter.
+* GitHub channels set up as a Collaborator can open docs change requests automatically when a pull request is ready for review or merges, instead of waiting for a mention. It’s opt-in under **Settings → Channels → GitHub**, and it turns on once your GitHub App installation accepts pull request events.
+* [Jira channels](../documentation/gitbook-agent/channels.md) write a short brief for each change request, using the issue’s discussion too. Follow-ups in a Jira or Linear thread revise the original change request instead of opening a new one.
+* [Enterprise audit logs](../documentation/account-and-billing/audit-logs/actions.md) now record when change requests are created, updated, merged, or deleted, and when auto-merge is turned on or off. They also cover integration installations and connections, import cancellations, OpenAPI and manual site previews, style guide check requests, ads partner review outcomes, and more staff actions involving moderation, branding, integration routing, and custom domains.
+* Change requests opened from site findings show in the Change Requests list by default. Merged change requests say they show pages as they were merged, and link to the current version of each page.
+* The [Docs Embed](../documentation/publish/embedding/configuration/customizing-docs-embed.md#removing-the-background-gradient) keeps the language variant a reader picked across its tabs, and you can turn off its radial gradient background.
+* On sites with a style guide, GitBook Agent’s change request review also checks the changes against the style guide and leaves its suggestions as comments. A new merge rule can require this check.
+* Site admins with content gaps access can turn on [**Draft for review**](../documentation/analytics/content-gaps.md#drafting-change-requests-automatically) in Content gaps settings, so GitBook Agent opens draft change requests for content gaps automatically.
+* Pull requests synced with Git Sync now get [one preview](../documentation/docs-as-code/git-sync/github-pull-request-preview.md) and one in-app diff for the whole site, instead of one per space, so you can review larger changes in a single tab. The site revision diff also shows page property, move, and link changes.
+* You can turn the published docs MCP server on or off separately from the **Connect with MCP** page action, so you can use the MCP server without offering it to readers.
+* Cards can show their cover image as a small icon above their content, for logos and other small images, with the new [**Cover style**](../documentation/create-content/blocks/cards.md#showing-covers-as-icons) option.
+* New tables use the [vertical alignment](../documentation/create-content/blocks/table.md#column-options) you last picked for a table column.
+
+### Fixes
+
+* The editor no longer crashes when you paste content it has to clean up, after selected blocks are removed, or when you press Backspace near the start of a page or table cell.
+* Math formulas no longer disappear after an undo, and pages with missing or invalid formulas export to Markdown and HTML without an error.
+* The editor loads reliably in Chrome when you have several GitBook tabs open, and pages that crashed with “Something went wrong” because of a repeated internal block key open again.
+* Saves no longer occasionally fail with a server error. Git Sync, new organizations, and new spaces no longer fail with “Revision already exists” or time out, and spaces open when many are opened at once.
+* Change request diffs no longer show pages moved in the table of contents as new pages, or untouched text, images, and tabs as changed after a GitBook Agent edit. Comparing versions of a page with a very large paragraph no longer freezes.
+* The comments panel has a comment box again and lets you comment on a whole change request from **All pages**. Review comment and revert buttons stay clickable on replacement paragraphs in split diff view, and change request lists with long descriptions load again.
+* GitBook Agent can read and act on the comments of the change request you’re viewing, and changing its edit scope or generating change request details works on the first click.
+* AI Assistant answers no longer show broken page links, and the AI Assistant dashboard no longer times out on sites with many questions.
+* Pages reverted to recent content no longer drop out of search, and searching all sections from a versioned page no longer mixes in other versions.
+* OpenAPI specifications linked to a URL refresh every 6 hours again. Organizations with more than 100 specifications see all of them, with search, and relative `$ref`s resolve against the specification’s folder.
+* In pull request previews, **Download OpenAPI spec** downloads the specification from the pull request, and Git Sync previews no longer list a specification as changed when the pull request didn’t change it.
+* Git Sync imports no longer fail when a site config moves a section’s default variant into another section.
+* Team creators become team owners when your plan supports team ownership. Site access stays correct when a site’s default role changes during another update, or when someone joins a team while its site role changes.
+* The members list no longer freezes or crashes after you remove a member and change pages.
+* In tables, the Delete key works while you edit text in a cell. Tab blocks switch with the arrow keys, Home, and End, and headings from reusable content show in the editor’s “On this page”.
+* Creating a tag from the name you typed in a tag picker no longer needs a label or color change first.
+* Redirects whose source contains a `+` now redirect visitors instead of returning a 404 error, and non-default variants in a site’s home section no longer return a 404 error when the section slug matches a root page slug.
+* Broken links now finds outbound links to missing pages on sites behind visitor authentication.
+* Importing a large website keeps pages under their sections instead of moving most of them to the top level.
+* Duplicated spaces keep each page’s last updated date, so published pages and the sitemap still show it.
+* MCP clients no longer reject valid GitBook IDs, and GitBook MCP tools that publish a site, invite people, or call other services now say so in their hints.
+* Links from GitBook to its documentation no longer open a “page not found” error.
+* API reference pages no longer stutter or open a gap under the title when you scroll in Firefox, and hover cards explain links to unavailable or restricted pages.
+* The Site Insights API can filter results by event, session, or visitor count, Site Ask requests with an invalid tool name return a validation error before streaming, and site redirect lists return a bad-request error for invalid page cursors.
+* Expressions show free string visitor claims when you preview a site with a visitor segment.
+{% endupdate %}
+
 {% update date="2026-12-09" tags="new-releases,improvements,fixes" %}
 ## GitBook Agent asks before sensitive actions
 

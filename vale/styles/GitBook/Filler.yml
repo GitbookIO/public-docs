@@ -1,0 +1,14 @@
+# G-5
+extends: existence
+action:
+  name: remove
+message: "G-5: Remove '%s'. It presumes ease or pads the sentence."
+level: error
+ignorecase: true
+tokens:
+  - simply
+  - easily
+  - obviously
+  - of course
+  - feel free to
+  - don['’]t hesitate to

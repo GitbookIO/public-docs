@@ -26,7 +26,7 @@ If you open this URL in a browser, you’ll see an error. Use it in a tool that 
 {% endhint %}
 
 {% hint style="info" %}
-**Connect with MCP server** must be in the **Enabled actions** list of **Customize → Configure → Page actions** for the MCP server to work. If you move it to **Available actions**, or turn off **Page actions**, `~gitbook/mcp` returns `404`.
+**Connect with MCP server** must be in the **Enabled actions** list of **Customize → Page features → Page actions** for the MCP server to work. If you move it to **Available actions**, or turn off **Page actions**, `~gitbook/mcp` returns `404`.
 {% endhint %}
 
 ### Connect an AI tool
@@ -161,7 +161,7 @@ To use an MCP server:
 
 * Your site must be published. The MCP server exposes published content only.
 * Your site’s MCP endpoint is listed in **Extend → MCP access**.
-* **Connect with MCP server** must be in the **Enabled actions** list in **Customize → Configure → Page actions**.
+* **Connect with MCP server** must be in the **Enabled actions** list in **Customize → Page features → Page actions**.
 * Your tool must support MCP over HTTP.
 * If your site uses [authenticated access](../publish/site-audience/authenticated-access/), your tool must support the [MCP authorization spec](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization).
 * If your site uses share links, use the share-link site URL, then add the endpoint from [Choose the right endpoint](mcp-servers-for-published-docs.md#choose-the-right-endpoint).
@@ -171,7 +171,7 @@ To use an MCP server:
 
 Open your site’s **Extend → MCP access**. This screen shows your site’s **MCP endpoint** and **Authenticated MCP endpoint**, plus setup instructions for Claude, ChatGPT, and VS Code.
 
-Then, in [Site customization](../manage-your-site/customization/), open [Page actions](../manage-your-site/customization/extra-configuration.md#page-actions). Make sure **Page actions** is turned on. If **Connect with MCP server** is under **Available actions**, drag it to **Enabled actions**.
+Then, in [Site customization](../manage-your-site/customization/), open **Page features** and find [Page actions](../manage-your-site/customization/extra-configuration.md#page-actions). Make sure **Page actions** is turned on. If **Connect with MCP server** is under **Available actions**, drag it to **Enabled actions**.
 
 This turns on your site’s MCP server and adds a copyable MCP link to the page actions menu. The server and the link go together: if you move **Connect with MCP server** back to **Available actions** to hide the link, GitBook also turns off the MCP server.
 

@@ -12,27 +12,27 @@ To set up a style guide, you need admin permissions on the site.
 
 ## Choose a starting point
 
-To start, click **Style guide** in your site's sidebar, then click **Set up**. Then choose a starting point:
+To start, click **Style guide** in your site’s sidebar, then click **Set up**. Then choose a starting point:
 
 | Starting point              | Choose it when                                                                                                                                                     |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **A template**              | You don't have a style guide yet.                                                                                                                                  |
+| **A template**              | You don’t have a style guide yet.                                                                                                                                  |
 | **An existing style guide** | Another site in your organization already uses the style guide you want. See [Use an existing style guide](build-your-style-guide.md#use-an-existing-style-guide). |
 | **An import**               | You keep a style guide in another tool or publish it online. See [Import a style guide](build-your-style-guide.md#import-a-style-guide).                           |
 
 GitBook offers three templates:
 
-<table><thead><tr><th width="204.75390625">Template</th><th>Best for</th></tr></thead><tbody><tr><td><strong>Starter template</strong></td><td>Defining your own voice and rules from scratch. Each section explains what belongs there, and you write the rules yourself.</td></tr><tr><td><strong>Google style guide</strong></td><td>Clear, precise, and professional writing for a developer audience. Generated from the Google developer documentation style guide.</td></tr><tr><td><strong>Microsoft style guide</strong></td><td>Warm, simple, and human writing for a broad audience, including readers who aren't technology experts. Generated from the Microsoft Writing Style Guide.</td></tr></tbody></table>
+<table><thead><tr><th width="204.75390625">Template</th><th>Best for</th></tr></thead><tbody><tr><td><strong>Starter template</strong></td><td>Defining your own voice and rules from scratch. Each section explains what belongs there, and you write the rules yourself.</td></tr><tr><td><strong>Google style guide</strong></td><td>Clear, precise, and professional writing for a developer audience. Generated from the Google developer documentation style guide.</td></tr><tr><td><strong>Microsoft style guide</strong></td><td>Warm, simple, and human writing for a broad audience, including readers who aren’t technology experts. Generated from the Microsoft Writing Style Guide.</td></tr></tbody></table>
 
 The Google and Microsoft templates come with enforceable rules from their source guides, covering voice, word lists, grammar, formatting, procedures, accessible writing, and inclusive language. Everything in a template is yours to edit.
 
 {% hint style="info" %}
-GitBook updates its templates when the source guides change. Updates apply to new style guides only. A style guide you've already created doesn't change.
+GitBook updates its templates when the source guides change. Updates apply to new style guides only. A style guide you’ve already created doesn’t change.
 {% endhint %}
 
 ## Fill in the template
 
-Each template is a single page, organized into sections such as voice and tone, word list, grammar, formatting, and procedures. Each section explains what belongs in it. Delete any section you don't need.
+Each template is a single page, organized into sections such as voice and tone, word list, grammar, formatting, and procedures. Each section explains what belongs in it. Delete any section you don’t need.
 
 Every template marks the parts you must customize with a **Needs your input** hint. Work through each one before you run your first check. They typically include:
 
@@ -47,21 +47,21 @@ Everything without a hint is ready to use as-is. Rules that still contain placeh
 
 ## Write rules the Agent can enforce
 
-GitBook Agent enforces rules that have a numbered ID, and definite rules like "Never use semicolons". It treats everything else, such as a description of your voice, as guidance and offers it only as suggestions. For details, see [How GitBook Agent enforces your style guide](how-gitbook-agent-enforces-your-style-guide.md#which-rules-the-agent-enforces).
+GitBook Agent enforces rules that have a numbered ID, and definite rules like “Never use semicolons”. It treats everything else, such as a description of your voice, as guidance and offers it only as suggestions. For details, see [How GitBook Agent enforces your style guide](how-gitbook-agent-enforces-your-style-guide.md#which-rules-the-agent-enforces).
 
 The templates write rules as a table, with an ID, the rule, an example of each side, and any exceptions:
 
-| ID    | Rule              | Do                              | Don't                               | Exception                                                                                |
+| ID    | Rule              | Do                              | Don’t                               | Exception                                                                                |
 | ----- | ----------------- | ------------------------------- | ----------------------------------- | ---------------------------------------------------------------------------------------- |
-| SG-12 | Use present tense | ✅ "The command creates a file." | ❌ "The command will create a file." | Future tense for events that are actually in the future ("Support for v2 ends in March") |
+| SG-12 | Use present tense | ✅ “The command creates a file.” | ❌ “The command will create a file.” | Future tense for events that are actually in the future (“Support for v2 ends in March”) |
 
 When you write or edit rules:
 
 * **Give every rule you want enforced an ID.** Use the next number after the current highest, wherever the rule lives. Never renumber or reuse an ID, because past flags and your decision log refer to it.
 * **Keep one rule per ID.** A rule that checks one thing produces flags that are easy to act on.
-* **List exceptions.** The Agent doesn't flag text that falls under a rule's exception.
-* **Turn checkable guidance into rules.** Keep your voice description as guidance, and write anything you can check, such as "No exclamation points in body text", as a numbered rule.
-* **Replace every placeholder.** A rule that still contains bracketed text, like `[Product name]`, isn't enforced.
+* **List exceptions.** The Agent doesn’t flag text that falls under a rule’s exception.
+* **Turn checkable guidance into rules.** Keep your voice description as guidance, and write anything you can check, such as “No exclamation points in body text”, as a numbered rule.
+* **Replace every placeholder.** A rule that still contains bracketed text, like `[Product name]`, isn’t enforced.
 
 {% hint style="info" %}
 The Starter template uses the `SG-` prefix for IDs. You can change it, but keep it the same once you start using the guide.
@@ -77,7 +77,7 @@ If your style guide grows long, move the detailed rules for one topic, such as a
 
 If your organization already uses style guides on other sites, they appear at the top of the setup screen, along with the sites that use them. When you choose one, you can:
 
-* **Use it as-is:** share it with the other sites that use it. Edits apply everywhere it's used.
+* **Use it as-is:** share it with the other sites that use it. Edits apply everywhere it’s used.
 * **Fork it:** create a copy for this site, named `Style guide - {site name}`, that you can change independently.
 
 ## Import a style guide
@@ -89,7 +89,7 @@ To import a style guide you keep in another tool:
 3. Optionally, enable **Enhance import with AI** to clean up the imported content.
 4. Click **Start import**.
 
-To import a style guide that's published online:
+To import a style guide that’s published online:
 
 1. On the setup screen, click **Import from a URL**.
 2. Enter the link to the style guide.
@@ -101,7 +101,7 @@ An imported style guide often spans many pages and has rules without IDs. Before
 
 1. Move your core rules to the first page.
 2. Give each rule you want enforced an ID, using one prefix for the whole guide.
-3. Write down any rule you rely on from another guide. The Agent enforces only what's written in your style guide.
+3. Write down any rule you rely on from another guide. The Agent enforces only what’s written in your style guide.
 
 ## Before your first check
 

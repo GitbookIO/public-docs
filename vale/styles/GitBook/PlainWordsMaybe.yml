@@ -1,0 +1,10 @@
+# G-30, the words that are often the right technical term ("required parameter", "identity provider").
+extends: existence
+message: "G-30: Check '%s'. Prefer the plain word where it reads naturally."
+level: suggestion
+ignorecase: true
+tokens:
+  - requires?
+  - provides?
+  - terminates?
+  - assists?

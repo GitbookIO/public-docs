@@ -124,7 +124,7 @@ You can see which links in your docs have conditions set if the link has a page 
 
 You can show enabled page actions only to visitors matching a condition. For example, show **Edit on GitHub/GitLab** only when `visitor.claims.isInternal === true`.
 
-In **Site customization → Page actions**, select an action and set **Site audience** to **Conditional**. GitBook marks conditioned actions with an icon. Test the result in the customization preview with a visitor segment.
+In **Customize → Page features → Page actions**, select an action and set **Site audience** to **Conditional**. GitBook marks conditioned actions with an icon. Test the result in the customization preview with a visitor segment.
 
 **Open assistant** does not support conditional audiences. See [Page actions](../../manage-your-site/customization/extra-configuration.md#control-page-actions-with-adaptive-content).
 

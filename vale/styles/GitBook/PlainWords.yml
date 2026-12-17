@@ -1,0 +1,20 @@
+# G-30
+extends: substitution
+action:
+  name: replace
+message: "G-30: Use '%s', not '%s'."
+level: error
+ignorecase: true
+swap:
+  utilize: use
+  utilizes: uses
+  utilized: used
+  utilizing: using
+  in order to: to
+  prior to: before
+  commence: start
+  commences: starts
+  subsequent: next
+  assistance: help
+  ensure: make sure
+  ensures: makes sure

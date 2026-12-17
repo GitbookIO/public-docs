@@ -66,9 +66,40 @@ Once the change request is approved, open the **Overview** tab and click **Merge
 
 GitBook applies the changes to your live docs immediately. If your section uses merge rules, GitBook checks them before merging.
 
-Merging can't be undone. To revert or adjust content, open a new change request.
+If something still blocks the merge, you can [turn on auto-merge](./#turn-on-auto-merge).
+
+To undo a merge, [revert the change request](./#revert-a-merged-change-request).
 {% endstep %}
 {% endstepper %}
+
+### Turn on auto-merge
+
+When a review, a [merge rule](../merge-rules.md), or an open comment still blocks a change request, click **Enable auto-merge** in the merge status panel. GitBook merges the change request once its merge rules pass and its discussions are resolved.
+
+Auto-merge is stricter than merging by hand. It never bypasses a merge rule, and it waits for open discussions, requested changes, and any Git Sync that’s running. The merge status panel and the header tooltip show what auto-merge is still waiting on.
+
+GitBook turns auto-merge off, and notifies the person who turned it on, when:
+
+* Someone else edits the change request.
+* The change request has conflicts or is closed.
+* The section’s merge rules change.
+* A Git Sync import starts.
+
+To turn it off yourself, click **Turn off** in the merge status panel.
+
+### Revert a merged change request
+
+Open the merged change request and click **Revert** in its header. GitBook opens a new draft change request that puts the changed pages back as they were before the merge. Review the draft, then merge it to apply the revert.
+
+You can revert a merged change request once. After that, **Revert** becomes a link to the revert.
+
+You can’t revert a change request when:
+
+* It changed anything other than the content of existing pages, such as adding, moving, or deleting a page.
+* It changed more than 100 pages.
+* One of its pages has since been edited, moved, or deleted, or had its visibility changed.
+
+In these cases, **Revert** is disabled and its tooltip gives the reason. To return the whole space to an earlier version instead, use [version history](../../create-content/version-control.md).
 
 ### Working with change requests
 

@@ -41,19 +41,11 @@ const client = new GitBookAPI({
 
 The client groups methods by GitBook resource.
 
-### Search
-
-Methods on `client.search`:
-
-* `searchContent()`
-* `askQuery()`
-
 ### User and users
 
 Methods on `client.user`:
 
 * `getAuthenticatedUser()`
-* `listSpacesForAuthenticatedUser()`
 
 Methods on `client.users`:
 
@@ -65,27 +57,18 @@ Methods on `client.spaces`:
 
 * `getSpaceById()`
 * `searchSpaceContent()`
-* `askQueryInSpace()`
 * `importGitRepository()`
 * `exportToGitRepository()`
-* `getContentAnalyticsForSpaceById()`
-* `getSearchAnalyticsForSpaceById()`
-* `getTrafficAnalyticsForSpaceById()`
-* `trackViewInSpaceById()`
 * `getCurrentRevision()`
-* `importContent()`
 * `listFiles()`
 * `getPageById()`
-* `importContentInPageById()`
 * `getPageByPath()`
 * `createChangeRequest()`
 * `mergeChangeRequest()`
 * `updateChangeRequest()`
 * `getRevisionOfChangeRequestById()`
-* `importContentInChangeRequest()`
 * `listFilesInChangeRequestById()`
 * `getPageInChangeRequestById()`
-* `importContentInChangeRequestPageById()`
 * `getPageInChangeRequestByPath()`
 * `getRevisionById()`
 * `listFilesInRevisionById()`
@@ -139,16 +122,13 @@ Methods on `client.orgs`:
 * `deleteMemberFromOrganizationTeamById()`
 * `inviteUsersToOrganization()`
 * `joinOrganizationWithInvite()`
-* `upgradeOrganizationPlan()`
-* `getOrganizationBillingPortal()`
-* `requestOrganizationUpgrade()`
-* `transferOrganization()`
 * `searchOrganizationContent()`
+* `askInOrganization()`
+* `streamAskInOrganization()`
+* `searchSiteContent()`
+* `streamAskInSite()`
 * `listSpacesInOrganizationById()`
 * `listCollectionsInOrganizationById()`
-* `setupDirectorySync()`
-* `listDirectorySyncGroups()`
-* `syncDirectorySyncGroupsToTeams()`
 
 ### URLs
 

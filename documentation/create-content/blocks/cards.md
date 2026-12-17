@@ -44,6 +44,14 @@ To keep things consistent across desktop and mobile, we recommend uploading all 
 
 If you want your cards to adapt their layout depending on the screen size, we’d recommend uploading images with a 1:1 ratio, and the content of your image centered.
 
+### Showing covers as icons
+
+By default, a cover image fills the top of its card. For logos and other small images, you can show each cover as a small icon above the card’s content instead. Icons are never cropped.
+
+Open the **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> to the left of your card block, then go to **Cards display** → **Cover style** and choose **Icon**.
+
+In Markdown, add `data-card-cover-appearance="icon"` to the `<table>` element.
+
 ### Changing the size of cards
 
 You can select the card size by opening the **Options menu** <picture><source srcset="../../.gitbook/assets/25_01_10_options_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_01_10_options_light.svg" alt="The Options menu icon in GitBook"></picture> to the left of your card block. The **Medium** option creates three cards in one horizontal line, while the **Large** option shows two larger cards on each line.

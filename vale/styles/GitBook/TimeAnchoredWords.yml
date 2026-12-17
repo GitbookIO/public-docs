@@ -1,0 +1,12 @@
+# G-6, the words that are removed, not replaced.
+extends: existence
+action:
+  name: remove
+message: "G-6: Remove '%s'. State the fact without the time anchor."
+level: error
+ignorecase: true
+tokens:
+  - currently
+  - at present
+  - at this time
+  - as of this writing

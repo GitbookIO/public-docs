@@ -4,17 +4,30 @@ description: Create branded documentation with a custom logo, fonts, colors, lin
 
 # Site customization
 
-You can customize the appearance of your published documentation, match the user interface to the language of your content, and more.
+You can customize how your published documentation looks, how visitors navigate it, and the features on its pages.
 
 You can apply customizations to your entire docs site as a site-wide theme, or to individual variants and site sections.
 
 <figure><img src="../../.gitbook/assets/25_07_16_customization_demo.png" alt="A GitBook screenshot showing a customized docs site"><figcaption><p>You can create all kinds of site designs using GitBook’s built-in customization options.</p></figcaption></figure>
 
+### Customize pages
+
+Open **Customize** in the site sidebar. Its settings are split into six pages:
+
+* **General** – Your site’s [title, description, icon, and logo](icons-colors-and-themes.md#title-icon-and-logo), where the logo links to, and its [privacy policy](extra-configuration.md#privacy-policy).
+* **Style** – The [theme, colors, light and dark mode, fonts, details, code blocks, and sidebar](icons-colors-and-themes.md) of your site.
+* **Navigation** – The [header, search, announcement banner, and footer](layout-and-structure.md).
+* **Page features** – [Page actions, page ratings, pagination, and external links](extra-configuration.md).
+* **Social** – The [image shown when your pages are shared, and your social accounts](sharing-and-social.md). Its preview shows how a link to a page looks when it’s shared.
+* **AI Assistant** – [AI Assistant](../../ai-for-your-readers/gitbook-ai-assistant.md) settings, which always apply to the whole site.
+
+Each page shows its settings in a panel next to a live preview of your site. Use the toolbar above the preview to show drafts, switch between light and dark mode, and switch between desktop and mobile. Click **Save** at the bottom of the panel to apply your changes, or **Discard** to undo them.
+
 ### Customizing sites with multiple sections or variants
 
 If you have a docs site with multiple sections or variants, you can control the customization of each one individually.
 
-Select the whole site or a specific site section using the drop-down menu at the top of the **Customization** panel.
+Select the whole site or a specific section or variant with the picker at the top of the settings panel, next to the page title.
 
 * **Site-wide settings** – These automatically apply to all sections.
 * **Section- or variant-specific settings** – If you’re using site sections or variants, you can set specific customization that will override the default site-wide setting.
@@ -24,7 +37,7 @@ Select the whole site or a specific site section using the drop-down menu at the
 {% hint style="warning" %}
 Changes you make to specific site sections will override the site-wide customization settings, even if you change the site-wide setting again later.
 
-You can reset customization overrides back to the site-wide default by clicking the **Reset** button <picture><source srcset="../../.gitbook/assets/25_02_19_reset_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_02_19_reset_icon_light.svg" alt="The Reset icon in GitBook"></picture> next to the section selector.
+You can reset customization overrides back to the site-wide default by clicking the **Reset** button <picture><source srcset="../../.gitbook/assets/25_02_19_reset_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_02_19_reset_icon_light.svg" alt="The Reset icon in GitBook"></picture> next to the picker.
 {% endhint %}
 
 ### What counts as ‘Advanced customization’?

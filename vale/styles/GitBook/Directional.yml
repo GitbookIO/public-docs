@@ -1,0 +1,9 @@
+# G-23
+extends: existence
+message: "G-23: Don't point at content with '%s'. Name the element or link to the section."
+level: warning
+ignorecase: true
+tokens:
+  - '(?:see|shown|described|mentioned|listed|noted) (?:above|below)'
+  - '(?:above|below) (?:image|table|screenshot|example|section)'
+  - 'the (?:green|red|blue|grey|gray|yellow|orange|purple) (?:button|icon|label|banner)'

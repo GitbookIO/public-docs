@@ -1,0 +1,9 @@
+# G-48
+extends: existence
+message: "G-48: Don't apply bold and inline code to the same element."
+level: error
+scope: raw
+nonword: true
+tokens:
+  - '\*\*`[^`\n]+`\*\*'
+  - '`\*\*[^`\n]+\*\*`'

@@ -22,6 +22,8 @@ When adding a translation or multiple languages as a variant, it’s best practi
 
 Adding multiple variants with languages set will move the language picker to the upper right, giving a cleaner, more direct experience than the default variant picker.
 
+Search on your published site keeps to the variant a reader is viewing. For example, a reader on v2 who searches another section gets results from that section’s v2. If that section has no matching variant, search covers all of its variants.
+
 ### Adding a variant to your docs site
 
 Open **Site structure**. The structure tree shows all the content of your site.
@@ -46,6 +48,12 @@ Your site displays variants in the order that they appear in the structure tree.
 
 You can also use the keyboard to select and move content: select a section or variant with the space bar, then use the arrow keys to move it up or down. Hit the space bar again to confirm the new position.
 
+### Moving a variant to another section
+
+To move a variant, drag it onto another section in the structure tree, or between that section’s variants. The variant keeps its path unless the new section already uses that path, and it takes the conditions of its new section. Moving it into a hidden section hides it.
+
+You can’t move a section’s only variant, or its last visible one. If the variant was its section’s default, the first remaining variant becomes the default.
+
 ### Setting a default variant
 
 If you have multiple variants within a section, one variant will be marked as the default. This variant is shown when visitors arrive on your site (or when they visit a section). Other variants each have a slug that is appended to the site's URL.
@@ -59,7 +67,6 @@ Setting a variant as default removes its slug field, as it will be served from t
 ### Remove a variant from a site
 
 To remove a variant from a site, open **Site structure**, select the variant, and click **Remove**. You can also open the variant’s row menu and choose **Remove**.
-
 
 {% hint style="success" %}
 Removing a variant from your site will remove it from the published site, but **will not delete the content itself** — you can still find it in [All content](../../create-content/content-structure/all-content.md).

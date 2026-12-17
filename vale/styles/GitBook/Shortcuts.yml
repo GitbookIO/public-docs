@@ -1,0 +1,7 @@
+# G-44
+extends: existence
+message: "G-44: Spell out modifier keys instead of using '%s'."
+level: error
+nonword: true
+tokens:
+  - '[⌘⌥⇧⌃⏎]'

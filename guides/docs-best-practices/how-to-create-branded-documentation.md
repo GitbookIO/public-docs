@@ -46,13 +46,13 @@ Set up your documentation to match your brand by [customizing](how-to-create-bra
 
 You can add your company logo to your site — it will sit in the top-left of your site, replacing the site title and icon.
 
-To do this, head to your site dashboard and open **Customize → Theme**. There you’ll see the option to add a custom logo — click the image preview to upload an image for light mode and dark mode.
+To do this, head to your site dashboard and open **Customize → General**. There you’ll see the option to add a custom logo — click the image preview to upload an image for light mode and dark mode.
 
 <figure><img src="../.gitbook/assets/site-logo.jpg" alt=""><figcaption><p>You can add custom logos for both light and dark mode, so your docs look great however they’re viewed.</p></figcaption></figure>
 
 #### Set a theme and choose colors
 
-Under the same customization panel, scroll down to the **Themes** section. Here, you’ll find settings for changing your site’s colors to match your brand:
+Then open **Customize → Style** and find the **Theme** and **Colors** sections. Here, you’ll find settings for changing your site’s colors to match your brand:
 
 <figure><img src="../.gitbook/assets/customize-colors.jpg" alt=""><figcaption><p>You can set a theme and choose color options from the <strong>Themes</strong> section — including the Custom theme, which offers more control.</p></figcaption></figure>
 

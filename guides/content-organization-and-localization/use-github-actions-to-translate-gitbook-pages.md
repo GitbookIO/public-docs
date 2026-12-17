@@ -104,7 +104,7 @@ Once undrafted and published, your users can then select the language from the p
 
 You can’t edit translated content directly. Use custom AI instructions and the glossary to improve translated output.
 
-Translations don’t localize variant UI elements automatically. In the site sidebar, open **Customize** under **Tools** to localize the interface for each variant.
+Translations don’t localize variant UI elements automatically. Set each variant’s language in **Site structure** to localize its interface.
 
 Translations are billed monthly or annually:
 

@@ -1,0 +1,10 @@
+# Repository rule: link to pages by path, not to the app or the published site.
+extends: existence
+message: "Links: use a relative link to the page, not '%s'."
+level: warning
+scope: raw
+nonword: true
+tokens:
+  - '\]\(https?://app\.gitbook\.com/(?:o|s)/[^)]*\)'
+  - '\]\(https?://(?:www\.)?gitbook\.com/docs[^)]*\)'
+  - '\]\(https?://docs\.gitbook\.com[^)]*\)'

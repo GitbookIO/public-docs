@@ -89,6 +89,7 @@
   * [Enabling GitHub Sync](docs-as-code/git-sync/enabling-github-sync.md)
   * [Enabling GitLab Sync](docs-as-code/git-sync/enabling-gitlab-sync.md)
   * [Content configuration](docs-as-code/git-sync/content-configuration.md)
+  * [Frontmatter reference](docs-as-code/git-sync/frontmatter.md)
   * [GitHub pull request preview](docs-as-code/git-sync/github-pull-request-preview.md)
   * [Commit messages & Autolink](docs-as-code/git-sync/commits.md)
   * [Monorepos](docs-as-code/git-sync/monorepos.md)
@@ -112,6 +113,7 @@
   * [Permissions and inheritance](collaborate/member-management/permissions-and-inheritance.md)
   * [Roles](collaborate/member-management/roles.md)
   * [Teams](collaborate/member-management/teams.md)
+  * [API access and service accounts](collaborate/member-management/api-access-and-service-accounts.md)
 * [Inviting your team](collaborate/share.md)
 * [Guides](collaborate/guides.md)
 

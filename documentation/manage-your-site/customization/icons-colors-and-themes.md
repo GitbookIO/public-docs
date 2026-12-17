@@ -8,15 +8,23 @@ description: >-
 
 ## Title, icon and logo
 
+Find these settings in **Customize → General**, under **Identity**. Everything else on this page is in **Customize → Style**.
+
 <figure><img src="https://1050631731-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNkEGS7hzeqa35sMXQZ4X%2Fuploads%2FBYTJub4AuG2iJDCS31vp%2Ftitle_icon_logo%402x.png?alt=media&#x26;token=2e3fd867-a480-40da-919b-d5c1e6225317" alt="A GitBook screenshot showing title, icon and logo customization"><figcaption></figcaption></figure>
 
 ### Title
 
-You can set any title you choose for your site. Note: this setting will only affect the title that displays _in the published documentation_. If you want to edit the title in the GitBook app, close the customize menu and edit it at the top of the section.
+You can set any title you choose for your site. Note: this setting will only affect the title that displays _in the published documentation_. If you want to edit the title in the GitBook app, edit it at the top of the section.
+
+### Description
+
+Add a short description of what your site covers, up to 256 characters. Like the title, you can set it for each language.
+
+GitBook uses the description as the meta description of pages that don’t have their own, and as the summary at the top of your site’s [llms.txt](../../getting-started/llm-ready-docs.md).
 
 ### Icon
 
-You can set an emoji, or upload an icon of your own. The icon you set in the **Customize** menu will be used as the favicon for your docs site. Changes can take a few minutes to appear on your published docs. If you don't see the new favicon, your browser may have cached the old one, so try a different browser.
+You can set an emoji, or upload an icon of your own. The icon you set in **Customize → General** will be used as the favicon for your docs site. Changes can take a few minutes to appear on your published docs. If you don't see the new favicon, your browser may have cached the old one, so try a different browser.
 
 {% hint style="info" %}
 This setting will only affect the icon that displays _in the published documentation_. If you want to edit the icon used within the GitBook app, you can do so when editing content in the section itself.
@@ -66,6 +74,8 @@ _Gradient is only available for Essential or Ultimate sites._
 
 <figure><img src="https://1050631731-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNkEGS7hzeqa35sMXQZ4X%2Fuploads%2FkfBttkCRhIqoNFZGXkX4%2Fcolors%402x.png?alt=media&#x26;token=2ddbf1b0-7893-4fc2-a849-f92656b3151f" alt="A GitBook screenshot showing color customization"><figcaption></figcaption></figure>
 
+Each color has a value for light mode and one for dark mode, shown side by side in one control: the light half on the left, the dark half on the right. Click a half to pick its color, and the preview switches to that mode.
+
 ### Primary color
 
 Your site’s primary color will affect the styling of highlighted interface items and navigational elements like links, the current page and section, breadcrumbs, and primary header buttons.
@@ -78,7 +88,7 @@ Your site’s tint color will subtly change the color of all text and icons acro
 
 The tint color will _not_ affect navigational elements like links and buttons, which always use the primary color.
 
-In the **Tint color** section you’ll see suggested colors based on your primary color selection. You can select one to preview it, choose your primary color as your tint, or pick a completely custom color with the color picker.
+In the **Tint** menu you’ll see suggested colors based on your primary color selection. You can select one to preview it, choose your primary color as your tint, or pick a completely custom color with the color picker.
 
 <details>
 
@@ -98,7 +108,7 @@ A couple of things to keep in mind:
 
 ### Semantic colors <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
 
-Semantic colors are applied to hint blocks within your published content, and can also be applied to code blocks.
+Semantic colors are applied to hint blocks within your published content, and can also be applied to code blocks. Find them under **More colors**, below the main colors.
 
 You can change the background color of each hint style; these changes will be reflected on the published site you’re customizing.
 
@@ -108,7 +118,7 @@ You can change the background color of each hint style; these changes will be re
 
 ### Code theme <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
 
-Code themes change the appearance of code and API blocks in your published documentation.
+Code themes change the appearance of code and API blocks in your published documentation. Find them under **Code blocks**.
 
 The themes list includes:
 
@@ -120,6 +130,8 @@ You can choose individual code themes for your docs’ light and dark mode. And 
 By default, your chosen theme will apply to both code blocks and OpenAPI blocks. If you want to set a different theme for OpenAPI blocks, click the **Customize per block type** <picture><source srcset="https://1050631731-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNkEGS7hzeqa35sMXQZ4X%2Fuploads%2F6uYUpJto7WTkJf9BUPHv%2Fsettings%20-%20dark.svg?alt=media&#x26;token=bf52415f-e999-43a2-9a1a-c85176a014cd" media="(prefers-color-scheme: dark)"><img src="https://1050631731-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNkEGS7hzeqa35sMXQZ4X%2Fuploads%2FwkBqgOPry9HAcW4cxJk0%2Fsettings.svg?alt=media&#x26;token=67bdbb00-ebf3-4a2d-9df8-0c822406f71c" alt=""></picture> button.
 
 ## Modes
+
+Find these settings under **Light & dark**.
 
 ### Show mode toggle
 
@@ -134,6 +146,8 @@ _Note: to change the theme within the GitBook app, go to your Settings menu at t
 ## Site styles
 
 <figure><img src="https://1050631731-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNkEGS7hzeqa35sMXQZ4X%2Fuploads%2FB8hReiw1xjsXedx7kM2J%2FSite%20styles%402x.png?alt=media&#x26;token=99b1f18b-d1f3-42e4-b11f-4b7bee1c4ceb" alt="A GitBook screenshot showing site style settings"><figcaption></figcaption></figure>
+
+Fonts are under **Fonts**, and icons, corners, depth, and links are under **Details**.
 
 ### Font family <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
 
@@ -184,6 +198,8 @@ Choose between two link designs:
 ## Sidebar styles
 
 <figure><img src="https://1050631731-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FNkEGS7hzeqa35sMXQZ4X%2Fuploads%2FjAXB2lbCWFVFhHTDmY3s%2Fsidebar_styles%402x.png?alt=media&#x26;token=c922b2e7-04de-4140-97e0-802375f9c92f" alt="A GitBook screenshot showing sidebar style options"><figcaption><p>This menu gives you a visual idea of how the different styles will change the look of your sidebar.</p></figcaption></figure>
+
+Find these settings under **Sidebar**.
 
 ### Background style
 
