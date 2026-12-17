@@ -27,6 +27,9 @@ jobs:
     name: Lint
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
@@ -79,8 +82,8 @@ jobs:
           while IFS= read -r file; do files+=("$file"); done < changed-files.txt
           vale --version
           # Vale exits 1 when it finds error-level alerts. The last step decides the result.
-          vale --config vale/.vale.ini --output=JSON "${files[@]}" > alerts.json
-          status=$?
+          status=0
+          vale --config vale/.vale.ini --output=JSON "${files[@]}" > alerts.json || status=$?
           if [ "$status" -gt 1 ]; then
             echo "Vale failed to run (exit code $status)."
             exit "$status"
@@ -89,6 +92,21 @@ jobs:
       - name: Summarize alerts
         if: steps.changed.outputs.count != '0'
         run: python3 vale/summarize.py alerts.json >> "$GITHUB_STEP_SUMMARY"
+
+      # Posts one review with a one-click suggestion for each fixable error on a line in the
+      # pull request diff. It never commits. Fork pull requests get a read-only token, so skip them.
+      - name: Post fix suggestions
+        if: >-
+          steps.changed.outputs.count != '0'
+          && github.event_name == 'pull_request'
+          && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 vale/suggest.py alerts.json --base "$BASE_SHA" --head "$HEAD_SHA" --post
 
       - name: No pages to check
         if: steps.changed.outputs.count == '0'
@@ -109,7 +127,7 @@ jobs:
           fi
           echo "No error-level alerts."
 
-  # Agent review asks GitBook Agent to review the pull request against the style guide.
+  # Agent review asks GitBook Agent to review the pull request.
   # It posts one "@gitbook review" comment per pull request and does not block merging.
   agent-review:
     name: Agent review
@@ -127,10 +145,10 @@ jobs:
     steps:
       - name: Request a GitBook Agent review
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.AGENT_REVIEW_GH_TOKEN }}
           REPO: ${{ github.repository }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
-          REVIEW_COMMENT: "@gitbook review this PR against our styleguide"
+          REVIEW_COMMENT: "@gitbook review this PR"
         run: |
           set -euo pipefail
           # Only review pull requests that change docs pages, with the same exclusions as Lint.
