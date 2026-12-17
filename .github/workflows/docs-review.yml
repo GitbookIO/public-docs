@@ -7,9 +7,7 @@ name: GitBook docs review
 
 on:
   pull_request:
-    # [test] docs/vale-checks is listed so the stacked test PR runs this workflow.
-    # Remove it before merging.
-    branches: [main, docs/vale-checks]
+    branches: [main]
     types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
 
