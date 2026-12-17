@@ -1,3 +1,7 @@
+---
+description: GitBook account names are first-come, first-served and can't be held inactively for future use
+---
+
 # Name Squatting Policy
 
 GitBook account names are provided on a first-come, first-served basis, and are intended for immediate and active use. Account names may not be inactively held for future use. GitBook account name squatting is prohibited. Inactive accounts may be renamed or removed by GitBook staff at their discretion. Keep in mind that not all activity on GitBook is publicly visible. Staff will not remove or rename any active account.

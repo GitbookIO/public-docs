@@ -1,3 +1,7 @@
+---
+description: The information GitBook needs to process a DMCA takedown request
+---
+
 # Guide to Submitting a DMCA Takedown Notice
 
 This guide describes the information that GitBook needs in order to process a DMCA takedown request. If you have more general questions about what the DMCA is or how GitBook processes DMCA takedown requests, please review our [DMCA Takedown Policy](./).

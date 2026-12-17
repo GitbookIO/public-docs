@@ -1,3 +1,7 @@
+---
+description: How to reach GitBook's support team, what to include in your request, and when to expect a response
+---
+
 # Contact support
 
 There are two ways to get in touch with GitBook's support team:

@@ -1,3 +1,7 @@
+---
+description: Create, publish, duplicate, move, and delete the sections that hold related pages in your site
+---
+
 # Sections
 
 A section is a part of your site where you work on a set of related pages. Sections let you write content, organize pages, add integrations, and more. Every section belongs to a site, and you can organize related sections into groups.

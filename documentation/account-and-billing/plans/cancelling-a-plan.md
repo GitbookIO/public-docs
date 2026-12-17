@@ -1,3 +1,7 @@
+---
+description: Cancel a GitBook subscription, renew a cancelled plan, and learn what happens when a subscription lapses
+---
+
 # Subscription cancellations
 
 {% hint style="warning" %}

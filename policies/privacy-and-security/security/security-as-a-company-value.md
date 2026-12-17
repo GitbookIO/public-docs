@@ -1,3 +1,7 @@
+---
+description: The security and compliance principles GitBook follows across personnel, development, testing, and cloud
+---
+
 # Security as a company value
 
 GitBook Inc.’s security & compliance principles guide how we deliver our products and services, enabling our users to simply and securely access, edit, and share their documentation and knowledge with their teams or the entire world with peace of mind.

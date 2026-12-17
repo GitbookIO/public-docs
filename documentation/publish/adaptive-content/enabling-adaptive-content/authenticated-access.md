@@ -1,3 +1,7 @@
+---
+description: Send visitor data to adaptive content through an authenticated access provider such as Auth0 or Okta
+---
+
 # Authenticated access
 
 GitBook offers out-of-the-box solutions to protect your docs. Integrations for Auth0, Okta, Azure AD, and AWS Cognito allow you to install an integration to enforce a log-in screen before being able to access your published site.

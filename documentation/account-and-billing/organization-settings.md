@@ -1,3 +1,7 @@
+---
+description: View and manage your organization's settings, transfer ownership, and learn what happens to deleted content
+---
+
 # Organization settings
 
 {% hint style="info" %}
