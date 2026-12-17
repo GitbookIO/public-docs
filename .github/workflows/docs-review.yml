@@ -1,4 +1,4 @@
-name: GitBook docs review
+name: GitBook
 
 # Runs Vale with Sarah Dugan's GitBook rules and the Google package.
 # Lints the Markdown pages changed in a pull request with Vale.
