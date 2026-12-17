@@ -81,7 +81,7 @@ Turn on **Page ratings** to let visitors rate each page with a sad, neutral, or 
 
 ### Social preview
 
-Upload an image in **Customize → General** to customize how your site appears when shared on social media. For best results, use an image of 1280×630 pixels.
+Choose how your pages appear when they’re shared on social media in **Customize → Social**: pick a style for the image GitBook generates for each page, or upload your own. See [Sharing and social](sharing-and-social.md#social-preview).
 
 ### Privacy policy
 

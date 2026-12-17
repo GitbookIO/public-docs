@@ -144,7 +144,7 @@ Site tools open from the top of the site sidebar in the main view. The site head
 * **Settings**\
   [Site settings](../manage-your-site/site-settings.md) include **General**, **Members**, **Agents**, **Audience**, **Domain and URL**, **Redirects**, and **Plan**.
 * **Customize**\
-  [Customize your site](../manage-your-site/customization/) on the **General**, **Style**, **Navigation**, **Page features**, and **AI Assistant** pages. Each shows its settings next to a live preview of your site.
+  [Customize your site](../manage-your-site/customization/) on the **General**, **Style**, **Navigation**, **Page features**, **Social**, and **AI Assistant** pages. Each shows its settings next to a live preview of your site.
 * **Extend**\
   **Connections**, **Channels**, **Docs Embed**, **MCP access**, and [**Integrations**](../manage-your-site/install-an-integration.md).
 

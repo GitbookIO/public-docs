@@ -19,6 +19,7 @@ Published content adapts to any screen size — phones, tablets, and desktops.
 * Canonical URLs prevent duplicate content issues.
 * HTML and Open Graph titles pull from the page and site title.
 * Meta and Open Graph descriptions pull from the page description.
+* Open Graph images are generated for each page in the style you pick, unless you upload your own. See [Sharing and social](../manage-your-site/customization/sharing-and-social.md).
 * Images support alt text, which helps both search engines and accessibility.
 * HTML is pre-rendered server-side, so crawlers don't need JavaScript to index your content.
 
