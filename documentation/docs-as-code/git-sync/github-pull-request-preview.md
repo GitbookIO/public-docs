@@ -27,6 +27,8 @@ The checks have different destinations:
 * `GitBook / Changes` links to the diff of the proposed changes in GitBook.
 * `GitBook / Preview` links to the published-site preview with the proposed changes applied.
 
+When a pull request changes an OpenAPI spec listed in `gitbook-docs.yaml`, both checks include it: the preview uses the new version of the spec, and the changes list the operations and schemas it adds, removes, or edits. See [Sync OpenAPI specs with Git](../../create-content/openapi/sync-openapi-specs-with-git.md#preview-spec-changes-in-pull-requests).
+
 If your synced site uses a subdirectory, its path stays in the check name. For example, the Changes check for `./docs` is `GitBook / Changes (./docs)`.
 
 If branch protection, merge rules, or other tooling references a legacy check name, update it to the new name. Legacy checks no longer report, so a required legacy check might block merges. Open pull requests and merge requests get the new checks when they’re next updated. If nothing references the legacy names, you don’t need to do anything.
