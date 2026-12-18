@@ -1,0 +1,10 @@
+# G-7
+extends: substitution
+action:
+  name: replace
+message: "G-7: Use '%s', not '%s'."
+level: error
+ignorecase: true
+swap:
+  click on: click
+  clicking on: clicking

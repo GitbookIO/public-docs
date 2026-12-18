@@ -1,0 +1,10 @@
+# Review practice, not yet in the style guide: hints stay short, with no bold title and no numbered list.
+extends: existence
+message: "Hint: keep a hint to one or two sentences, with no bold title and no numbered list."
+level: warning
+scope: raw
+nonword: true
+tokens:
+  - '\{% hint[^%]*%\}\s*\n\*\*[^*\n]+\*\*\s*\n'
+  - '(?s)\{% hint[^%]*%\}(?:(?!\{% endhint).)*?\n1\. (?:(?!\{% endhint).)*?\{% endhint %\}'
+  - '(?s)\{% hint[^%]*%\}(?:(?!\{% endhint).)*?\n\n(?:(?!\{% endhint).)*?\n\n(?:(?!\{% endhint).)*?\{% endhint %\}'

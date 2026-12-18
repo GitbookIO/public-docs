@@ -1,0 +1,8 @@
+# G-16
+extends: existence
+message: "G-16: Don't show a bare URL. Use descriptive link text."
+level: warning
+scope: raw
+nonword: true
+tokens:
+  - '(?<![(<"=])https?://www\.[^\s)>]+'

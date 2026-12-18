@@ -1,0 +1,8 @@
+# G-26
+extends: existence
+message: "G-26: Don't mix 'we' and 'you' as subjects in one sentence."
+level: suggestion
+scope: sentence
+nonword: true
+tokens:
+  - '\bWe\b[^.?!]*\byou (?:can|must|need|have|enable|do|use|add|set)\b'

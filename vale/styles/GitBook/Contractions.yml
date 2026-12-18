@@ -1,0 +1,9 @@
+# G-2
+extends: existence
+message: "G-2: Avoid stacked or non-standard contractions ('%s')."
+level: warning
+ignorecase: true
+tokens:
+  - "\\w+n['’]t['’]ve"
+  - "mightn['’]t"
+  - "\\w+['’]d['’]ve"

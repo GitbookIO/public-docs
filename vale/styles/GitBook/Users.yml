@@ -1,0 +1,7 @@
+# G-27
+extends: existence
+message: "G-27: Don't call readers '%s'. Use 'you' or a role, unless you mean the reader's own end users."
+level: suggestion
+ignorecase: true
+tokens:
+  - users?

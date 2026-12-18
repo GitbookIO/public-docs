@@ -1,0 +1,30 @@
+# G-31. Case-sensitive product names and terms.
+# Not enforced here, because the style guide table is out of date on both:
+#   "GitBook MCP" is a product name in the docs, and "pull request" is correct on Git Sync pages.
+#   "Ask AI" and "GitBook AI" wait on confirming that neither is still a UI label.
+extends: substitution
+action:
+  name: replace
+message: "G-31: Use '%s', not '%s'."
+level: error
+ignorecase: false
+swap:
+  Gitbook: GitBook
+  Git Book: GitBook
+  GitSync: Git Sync
+  git sync: Git Sync
+  Git sync: Git Sync
+  Change Request: change request
+  Change Requests: change requests
+  Style Guide: style guide
+  Page Group: page group
+  Live Edits: live edits
+  Custom Domain: custom domain
+  Audience Settings: audience settings
+  Table of Contents: table of contents
+  markdown pages: Markdown pages
+  LLMs\.txt: llms.txt
+  documentation sites?: docs site
+  doc sites?: docs site
+  slash menu: inline palette
+  command palette: inline palette

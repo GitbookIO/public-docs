@@ -1,0 +1,170 @@
+name: GitBook
+
+# Runs Vale with Sarah Dugan's GitBook rules and the Google package.
+# Lints the Markdown pages changed in a pull request with Vale.
+# Error-level alerts in the changed files fail the check. Warnings and suggestions are
+# reported in the job summary and do not fail it. See vale/README.md.
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-review-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  VALE_VERSION: "3.32.0"
+
+jobs:
+  # Lint runs Vale. More checks will be added to this workflow as separate jobs.
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Find changed pages
+        id: changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          if [ -z "$BASE_SHA" ]; then
+            # Manual runs compare the selected ref with main.
+            BASE_SHA=$(git merge-base origin/main HEAD)
+            HEAD_SHA=$(git rev-parse HEAD)
+          fi
+          git diff --name-only -z --diff-filter=ACMR "$BASE_SHA...$HEAD_SHA" -- '*.md' \
+            | while IFS= read -r -d '' file; do
+                case "$file" in
+                  SUMMARY.md|*/SUMMARY.md|.*|vale/*|AGENTS.md) continue ;;
+                esac
+                printf '%s\n' "$file"
+              done > changed-files.txt
+          count=$(wc -l < changed-files.txt | tr -d ' ')
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          echo "Found $count changed page(s)."
+          cat changed-files.txt
+
+      - name: Install Vale
+        if: steps.changed.outputs.count != '0'
+        run: |
+          set -euo pipefail
+          base="https://github.com/errata-ai/vale/releases/download/v$VALE_VERSION"
+          archive="vale_${VALE_VERSION}_Linux_64-bit.tar.gz"
+          curl -fsSL -o "$RUNNER_TEMP/$archive" "$base/$archive"
+          curl -fsSL -o "$RUNNER_TEMP/checksums.txt" "$base/vale_${VALE_VERSION}_checksums.txt"
+          (cd "$RUNNER_TEMP" && grep " $archive\$" checksums.txt | sha256sum -c -)
+          mkdir -p "$RUNNER_TEMP/vale-bin"
+          tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP/vale-bin" vale
+          echo "$RUNNER_TEMP/vale-bin" >> "$GITHUB_PATH"
+
+      - name: Run Vale
+        id: vale
+        if: steps.changed.outputs.count != '0'
+        run: |
+          set -uo pipefail
+          files=()
+          while IFS= read -r file; do files+=("$file"); done < changed-files.txt
+          vale --version
+          # Vale exits 1 when it finds error-level alerts. The last step decides the result.
+          status=0
+          vale --config vale/.vale.ini --output=JSON "${files[@]}" > alerts.json || status=$?
+          if [ "$status" -gt 1 ]; then
+            echo "Vale failed to run (exit code $status)."
+            exit "$status"
+          fi
+
+      - name: Summarize alerts
+        if: steps.changed.outputs.count != '0'
+        run: python3 vale/summarize.py alerts.json >> "$GITHUB_STEP_SUMMARY"
+
+      # Posts one review with a one-click suggestion for each fixable error on a line in the
+      # pull request diff. It never commits. Fork pull requests get a read-only token, so skip them.
+      - name: Post fix suggestions
+        if: >-
+          steps.changed.outputs.count != '0'
+          && github.event_name == 'pull_request'
+          && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 vale/suggest.py alerts.json --base "$BASE_SHA" --head "$HEAD_SHA" --post
+
+      - name: No pages to check
+        if: steps.changed.outputs.count == '0'
+        run: |
+          {
+            echo "## Lint"
+            echo
+            echo "No changed Markdown pages to check."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fail on errors
+        if: steps.changed.outputs.count != '0'
+        run: |
+          errors=$(python3 vale/summarize.py alerts.json --count-errors)
+          if [ "$errors" -gt 0 ]; then
+            echo "::error::Vale found $errors error-level alert(s) in the changed pages. See the job summary."
+            exit 1
+          fi
+          echo "No error-level alerts."
+
+  # Agent review asks GitBook Agent to review the pull request.
+  # It posts one "@gitbook review" comment per pull request and does not block merging.
+  agent-review:
+    name: Agent review
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Runs when a non-draft pull request is opened, reopened, or marked ready for review.
+    # Skips pull requests from forks, which get a read-only token.
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      contains(fromJSON('["opened", "reopened", "ready_for_review"]'), github.event.action)
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Request a GitBook Agent review
+        env:
+          GH_TOKEN: ${{ secrets.AGENT_REVIEW_GH_TOKEN }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REVIEW_COMMENT: "@gitbook review this PR"
+        run: |
+          set -euo pipefail
+          # Only review pull requests that change docs pages, with the same exclusions as Lint.
+          pages=$(gh api --paginate "repos/$REPO/pulls/$PR_NUMBER/files"             --jq '.[] | select(.status != "removed") | .filename'             | grep -E '\.md$'             | grep -vE '(^|/)SUMMARY\.md$|^\.|^vale/|^AGENTS\.md$' || true)
+          if [ -z "$pages" ]; then
+            echo "No changed Markdown pages. Skipping the agent review."
+            echo "No changed Markdown pages, so no agent review was requested." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          # Post the request once per pull request.
+          existing=$(gh api --paginate "repos/$REPO/issues/$PR_NUMBER/comments"             --jq '.[] | select(.body | test("^@gitbook review"; "i")) | .html_url' | head -n 1)
+          if [ -n "$existing" ]; then
+            echo "A review was already requested: $existing"
+            echo "A GitBook Agent review was already requested: $existing" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          url=$(gh api "repos/$REPO/issues/$PR_NUMBER/comments" -f body="$REVIEW_COMMENT" --jq '.html_url')
+          echo "Requested a review: $url"
+          echo "Requested a GitBook Agent review: $url" >> "$GITHUB_STEP_SUMMARY"
