@@ -90,6 +90,16 @@ gitbook openapi publish --spec <spec-name> --organization <organization-id> <pat
 
 For pipeline automation see "Automate with CI/CD". CLI details: https://gitbook.com/docs/docs-as-code/gitbook-cli
 
+To check a new version on a site without making it live, add `--preview --site <site-id>` (file paths only). It prints a link to the changes and a link to a preview of the site with the new version.
+
+**Git Sync** — if the site uses site-wide Git Sync and the spec file lives in that repository, prefer this over the other transports: list the spec in the top-level `openapi` map of `gitbook-docs.yaml` as `<slug>: ./path/to/spec.yaml` (relative to `gitbook-docs.yaml`, inside the Project directory) or `<slug>: https://…`, and commit. Git Sync imports the spec on every commit and previews changes in pull requests. Keep these rules in mind:
+
+- The spec belongs to the site. A slug the organization or another site already uses fails the whole sync; pick an unused slug.
+- Removing an entry deletes the spec in GitBook, and deleting the spec in GitBook removes its entry and file from the repository. Never remove an entry to "unlink" a spec.
+- Relative `$ref`s to other files in the repository aren't resolved. Bundle a multi-file spec into the listed file.
+
+Details: https://gitbook.com/docs/create-content/openapi/sync-openapi-specs-with-git
+
 **GitBook app UI** — open the **OpenAPI** section in the sidebar, click **Add specification**, name it, then choose to upload a file or enter a hosted URL. Updating depends on the source: URL sources check every 6 hours automatically (click **Check for updates** to pull immediately; switch File to URL via **Edit** in the breadcrumb actions menu); file sources need **Update** to upload a new version.
 
 ## Insert an API reference

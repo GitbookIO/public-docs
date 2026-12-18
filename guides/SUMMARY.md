@@ -49,6 +49,7 @@
 
 * [How to write incredible API documentation](api-documentation/how-to-write-incredible-api-documentation.md "How to write API documentation")
 * [Document your API in GitBook in 5 simple steps](api-documentation/document-your-api-in-gitbook-in-5-simple-steps.md "How to document your API")
+* [Review API changes in pull requests](api-documentation/review-api-changes-in-pull-requests.md)
 * [API docs: The seven principles of great API docs and how to apply them](api-documentation/api-documentation-principles.md "How to apply API documentation principles")
 
 ## Docs analytics

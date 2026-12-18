@@ -89,6 +89,20 @@ GitBook creates or updates `gitbook-docs.yaml` when it saves the site content ma
 
 </details>
 
+#### Sync OpenAPI specs
+
+Use the top-level `openapi` map to sync OpenAPI specs with your site. Each entry is a spec slug and either a path to a YAML or JSON file, relative to `gitbook-docs.yaml`, or a URL GitBook fetches the spec from:
+
+{% code title="gitbook-docs.yaml" %}
+```yaml
+openapi:
+  petstore: ./openapi/petstore.yaml
+  orders: https://api.example.com/openapi.json
+```
+{% endcode %}
+
+Removing an entry deletes the spec in GitBook. See [Sync OpenAPI specs with Git](../../create-content/openapi/sync-openapi-specs-with-git.md) for how each change syncs.
+
 ### Configure a space with .gitbook.yaml
 
 `.gitbook.yaml` configures one space. It lives in that space’s mapped directory. Use it to set the content root, first page, navigation file, and redirects.

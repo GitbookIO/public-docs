@@ -53,6 +53,7 @@
 * [Variables and expressions](create-content/variables-and-expressions.md)
 * [OpenAPI documentation](create-content/openapi/README.md)
   * [Add an OpenAPI specification](create-content/openapi/add-an-openapi-specification.md)
+  * [Sync OpenAPI specs with Git](create-content/openapi/sync-openapi-specs-with-git.md)
   * [Insert API reference in your docs](create-content/openapi/insert-api-reference-in-your-docs.md)
   * [Extensions reference](create-content/openapi/extensions-reference.md)
   * [Guides](create-content/openapi/guides/README.md)
