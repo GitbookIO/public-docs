@@ -6,7 +6,7 @@ description: >-
 
 # OpenAPI documentation
 
-The OpenAPI Specification (OAS) describes a REST API: its endpoints, parameters, schemas, and authentication schemes, in a JSON or YAML file. GitBook turns that file into an interactive API reference, and keeps the reference up to date as your API changes.
+An OpenAPI Specification (OAS) is a JSON or YAML file that describes a REST API: its endpoints, parameters, schemas, and authentication schemes. GitBook turns that file into an interactive API reference, and keeps the reference up to date as your API changes.
 
 ### How it works
 

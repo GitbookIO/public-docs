@@ -94,7 +94,7 @@ To check a new version on a site without making it live, add `--preview --site <
 
 **Git Sync** — if the site uses site-wide Git Sync and the spec file lives in that repository, prefer this over the other transports: list the spec in the top-level `openapi` map of `gitbook-docs.yaml` as `<slug>: ./path/to/spec.yaml` (relative to `gitbook-docs.yaml`, inside the Project directory) or `<slug>: https://…`, and commit. Git Sync imports the spec on every commit and previews changes in pull requests. Keep these rules in mind:
 
-- The spec belongs to the site. A slug the organization or another site already uses fails the whole sync; pick an unused slug.
+- The spec belongs to the site. A slug the organization or another site already uses fails the whole sync, so pick an unused slug.
 - Removing an entry deletes the spec in GitBook, and deleting the spec in GitBook removes its entry and file from the repository. Never remove an entry to "unlink" a spec.
 - Relative `$ref`s to other files in the repository aren't resolved. Bundle a multi-file spec into the listed file.
 

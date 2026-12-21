@@ -175,7 +175,7 @@ You can also manage site-level redirects in the GitBook app. See [Site redirects
 
 If GitBook doesn't find `SUMMARY.md`, it infers navigation from your folders and Markdown files. GitBook creates or updates `SUMMARY.md` when you change navigation in GitBook.
 
-Use level-two headings for page groups and nested links for child pages. Every top-level link after a page-group heading belongs to that group until the next page-group heading. A horizontal rule does not close a group, so place ungrouped top-level pages before the first group:
+Use level-two headings for page groups and nested links for child pages. Every top-level link after a page-group heading belongs to that group until the next page-group heading. A horizontal rule does not close a group, so place top-level pages that belong to no group before the first group:
 
 {% code title="SUMMARY.md" %}
 ```markdown

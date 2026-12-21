@@ -17,7 +17,7 @@ GitBook accepts [Swagger 2.0](https://github.com/OAI/OpenAPI-Specification/blob/
 ### How to add a specification
 
 1. Open the **OpenAPI** section in the sidebar
-2. Click on **Add specification**
+2. Click **Add specification**
 3. Give your specification a name. This helps identify it, especially if you manage multiple specs
 4. Choose one of the following:
    * Upload a file (e.g. _openapi.yaml_)
@@ -38,7 +38,7 @@ If the specification is publicly available, the API reference includes a link to
 
 You can update your OpenAPI specification at any time using the GitBook UI or the CLI, regardless of how it was initially added. For a spec synced from Git, GitBook writes the new version back to your repository.
 
-#### In GitBook Application
+#### In the GitBook app
 
 In the OpenAPI panel:
 
@@ -47,7 +47,7 @@ In the OpenAPI panel:
   * To fetch updates immediately, click **Check for updates**.
 * If your spec was uploaded as a file:
   * Click **Update** to upload a new version.
-* You can switch from a File to a URL source by clicking on **Edit** in the breadcrumb actions menu.
+* You can switch from a File to a URL source by clicking **Edit** in the breadcrumb actions menu.
 
 #### Using the CLI
 

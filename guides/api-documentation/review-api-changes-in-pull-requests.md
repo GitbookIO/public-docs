@@ -56,7 +56,7 @@ Commit and push to your synced branch. Once the commit syncs, the spec appears w
 
 In the section where your API reference belongs, [insert an OpenAPI Reference](https://app.gitbook.com/s/NkEGS7hzeqa35sMXQZ4X/create-content/openapi/insert-api-reference-in-your-docs) and choose the spec. GitBook generates a page per tag or per operation.
 
-From now on, these pages follow the spec. Write your guides and descriptions around them; don't edit the endpoint details by hand.
+From now on, these pages follow the spec. Write your guides and descriptions around them, and don't edit the endpoint details by hand.
 {% endstep %}
 
 {% step %}

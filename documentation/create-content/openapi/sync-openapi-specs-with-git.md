@@ -94,7 +94,7 @@ A spec file that a pull request lists but doesn't contain fails the preview, lik
 
 <summary>The sync fails with "already belongs to the organization"</summary>
 
-Your organization already has a spec with that slug, added in GitBook or from the CLI. Use another slug in `gitbook-docs.yaml`. To move the existing spec to Git, delete it in GitBook first, then list it under the same slug.
+Another spec in your organization already uses that slug. Use another slug in `gitbook-docs.yaml`. To move the existing spec to Git, delete it in GitBook first, then list it under the same slug.
 
 </details>
 

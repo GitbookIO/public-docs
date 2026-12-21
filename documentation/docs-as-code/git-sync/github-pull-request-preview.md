@@ -35,7 +35,7 @@ If branch protection, merge rules, or other tooling references a legacy check na
 
 ### Security considerations
 
-For security reasons, by default GitBook doesn’t currently generate previews for PRs opened from forks of your repository. Because the content of the PR preview is accessible under your own domain, whether on `.gitbook.io` or your custom domain, a user could generate malicious content in a fork of your public repository and have it served under your name.
+For security reasons, by default GitBook doesn’t generate previews for PRs opened from forks of your repository. Because the content of the PR preview is accessible under your own domain, whether on `.gitbook.io` or your custom domain, a user could generate malicious content in a fork of your public repository and have it served under your name.
 
 We allow users to explicitly configure this through an option in the Git Sync settings.
 
