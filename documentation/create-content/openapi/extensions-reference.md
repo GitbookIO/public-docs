@@ -206,6 +206,8 @@ Read more in [Using OpenAPI proxy](guides/using-openapi-proxy.md).
 
 Show, hide, or include custom code samples for an OpenAPI block.
 
+`x-codeSamples` is the recommended spelling. GitBook also accepts `x-code-samples` and `x-custom-examples` for Redocly compatibility. If you set more than one, `x-codeSamples` takes priority. Only `x-codeSamples` supports `false` to hide code samples.
+
 **Fields**
 
 <table><thead><tr><th width="103.625">Field Name</th><th width="88.07421875" align="center">Type</th><th>Description</th></tr></thead><tbody><tr><td><code>lang</code></td><td align="center">string</td><td>Code sample language. Value should be one of the following <a href="https://github.com/github/linguist/blob/master/lib/linguist/popular.yml">list</a></td></tr><tr><td><code>label</code></td><td align="center">string</td><td>Code sample label, for example <code>Node</code> or <code>Python2.7</code>, <em>optional</em>, <code>lang</code> is used by default</td></tr><tr><td><code>source</code></td><td align="center">string</td><td>Code sample source code</td></tr></tbody></table>
@@ -230,6 +232,21 @@ paths:
             curl -L \
             -H 'Authorization: Bearer <token>' \
             'https://api.gitbook.com/v1/user'
+```
+{% endcode %}
+
+To hide code samples, set `x-codeSamples` to `false`. On an operation, this hides all code samples for that operation. At the root level, it hides the generated code samples for every operation, but operations that define their own `x-codeSamples` still show them.
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+x-codeSamples: false # hide generated code samples for every operation
+paths:
+  /example:
+    get:
+      summary: Example summary
+      x-codeSamples: false # hide all code samples for this operation
 ```
 {% endcode %}
 

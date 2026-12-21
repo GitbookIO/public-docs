@@ -35,11 +35,12 @@ paths:
 
 **Key Points**
 
-* `x-codeSamples` is an array of code sample objects.
+* `x-codeSamples` is an array of code sample objects. This is the recommended spelling. GitBook also accepts `x-code-samples` and `x-custom-examples` for Redocly compatibility. If you set more than one, `x-codeSamples` takes priority.
 * Each object defines:
   * `lang`: The language of the code (e.g., JavaScript, Java).
   * `label`: A short label for the code block.
   * `source`: The actual code snippet.
+* To hide code samples, set `x-codeSamples: false` on an operation. Only `x-codeSamples` supports `false`. Read the [extensions reference](../extensions-reference.md) for examples.
 
 ### Quick guide
 

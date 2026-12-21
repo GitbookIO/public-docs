@@ -230,7 +230,7 @@ Every GitBook-supported extension at a glance. For the full YAML example of any 
 | `x-expandAllResponses` | Expand all response sections by default | root or operation |
 | `x-expandAllModelSections` | Expand all model/schema sections by default | root or operation |
 | `x-enable-proxy` | Route "Test it" requests through GitBook's proxy | root or operation (operation wins) |
-| `x-codeSamples` | Provide custom code samples (`lang`, `label`, `source`) | operation |
+| `x-codeSamples` | Provide custom code samples (`lang`, `label`, `source`), or set to `false` to hide them | root or operation |
 | `x-enumDescriptions` | Per-value descriptions for an `enum`, rendered as a table | schema |
 | `x-internal` / `x-gitbook-ignore` | Hide an endpoint from the reference | operation |
 | `x-stability` | Mark `experimental`, `alpha`, or `beta` | operation |
