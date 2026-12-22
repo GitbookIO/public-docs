@@ -37,7 +37,7 @@ A change to your spec is a change to your docs, so you can review it the same wa
 * **In pull requests.** When a pull request changes a spec synced from Git, its [preview](../../docs-as-code/git-sync/github-pull-request-preview.md) shows your site with the new version, and the `GitBook / Changes` check lists the operations and schemas it adds, removes, or edits.
 * **From CI or the command line.** `gitbook openapi publish --preview` processes a version without making it live, and prints a link to a preview of your site with it and a link to what changed. See [Integrating with CI/CD](guides/support-for-ci-cd-with-api-blocks.md#preview-a-spec-before-you-publish-it).
 
-For a walkthrough, see [Review API changes in pull requests](guides/api-documentation/review-api-changes-in-pull-requests.md).
+For a walkthrough, see [Review API changes in pull requests](../../../guides/api-documentation/review-api-changes-in-pull-requests.md).
 
 ### OpenAPI compatibility
 
