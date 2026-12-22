@@ -8,7 +8,7 @@ keywords:
 
 # Add an OpenAPI specification
 
-If you have an OpenAPI spec, you can add it to your organization by uploading the file directly, linking to a hosted URL, or using the [GitBook CLI](https://gitbook.com/docs/developers/integrations/reference).
+If you have an OpenAPI spec, you can add it to your organization by uploading the file directly, linking to a hosted URL, using the [GitBook CLI](https://gitbook.com/docs/developers/integrations/reference), or syncing it from your repository with [Git Sync](sync-openapi-specs-with-git.md).
 
 GitBook accepts [Swagger 2.0](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/2.0.md), [OpenAPI 3.0](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.0.3.md), and [OpenAPI 3.1](https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.1.1.md) specifications for file uploads, hosted URLs, and CLI publishing. For the current compatibility summary, see [OpenAPI compatibility](./#openapi-compatibility).
 
@@ -17,12 +17,14 @@ GitBook accepts [Swagger 2.0](https://github.com/OAI/OpenAPI-Specification/blob/
 ### How to add a specification
 
 1. Open the **OpenAPI** section in the sidebar
-2. Click on **Add specification**
+2. Click **Add specification**
 3. Give your specification a name. This helps identify it, especially if you manage multiple specs
 4. Choose one of the following:
    * Upload a file (e.g. _openapi.yaml_)
    * Enter a URL to a hosted spec
    * Use the CLI to publish the spec
+
+To keep the spec in your repository instead, list it in your site's `gitbook-docs.yaml`. See [Sync OpenAPI specs with Git](sync-openapi-specs-with-git.md).
 
 <figure><img src="../../.gitbook/assets/25_12_10_api_spec_modal@2x.png" alt="A GitBook screenshot showing the Add an OpenAPI specification modal"><figcaption><p>Add an OpenAPI specification modal.</p></figcaption></figure>
 
@@ -34,9 +36,9 @@ If the specification is publicly available, the API reference includes a link to
 
 ### Update your specification
 
-You can update your OpenAPI specification at any time using the GitBook UI or the CLI, regardless of how it was initially added.
+You can update your OpenAPI specification at any time using the GitBook UI or the CLI, regardless of how it was initially added. For a spec synced from Git, GitBook writes the new version back to your repository.
 
-#### In GitBook Application
+#### In the GitBook app
 
 In the OpenAPI panel:
 
@@ -45,7 +47,7 @@ In the OpenAPI panel:
   * To fetch updates immediately, click **Check for updates**.
 * If your spec was uploaded as a file:
   * Click **Update** to upload a new version.
-* You can switch from a File to a URL source by clicking on **Edit** in the breadcrumb actions menu.
+* You can switch from a File to a URL source by clicking **Edit** in the breadcrumb actions menu.
 
 #### Using the CLI
 
@@ -56,5 +58,7 @@ gitbook openapi publish --spec api-spec-name --organization organization_id <pat
 ```
 
 You can also use the CLI to **Check for updates** by running the publish command on the same URL.
+
+To check a new version on your site before it goes live, add `--preview --site <site-id>`. GitBook processes the file without publishing it and prints links to a preview of your site and to what changed. See [Preview a spec before you publish it](guides/support-for-ci-cd-with-api-blocks.md#preview-a-spec-before-you-publish-it).
 
 Read our [support-for-ci-cd-with-api-blocks.md](guides/support-for-ci-cd-with-api-blocks.md "mention") guide to learn how to automate the update of your specification.

@@ -89,6 +89,20 @@ GitBook creates or updates `gitbook-docs.yaml` when it saves the site content ma
 
 </details>
 
+#### Sync OpenAPI specs
+
+Use the top-level `openapi` map to sync OpenAPI specs with your site. Each entry is a spec slug and either a path to a YAML or JSON file, relative to `gitbook-docs.yaml`, or a URL GitBook fetches the spec from:
+
+{% code title="gitbook-docs.yaml" %}
+```yaml
+openapi:
+  petstore: ./openapi/petstore.yaml
+  orders: https://api.example.com/openapi.json
+```
+{% endcode %}
+
+Removing an entry deletes the spec in GitBook. See [Sync OpenAPI specs with Git](../../create-content/openapi/sync-openapi-specs-with-git.md) for how each change syncs.
+
 ### Configure a space with .gitbook.yaml
 
 `.gitbook.yaml` configures one space. It lives in that space’s mapped directory. Use it to set the content root, first page, navigation file, and redirects.
@@ -161,7 +175,7 @@ You can also manage site-level redirects in the GitBook app. See [Site redirects
 
 If GitBook doesn't find `SUMMARY.md`, it infers navigation from your folders and Markdown files. GitBook creates or updates `SUMMARY.md` when you change navigation in GitBook.
 
-Use level-two headings for page groups and nested links for child pages. Every top-level link after a page-group heading belongs to that group until the next page-group heading. A horizontal rule does not close a group, so place ungrouped top-level pages before the first group:
+Use level-two headings for page groups and nested links for child pages. Every top-level link after a page-group heading belongs to that group until the next page-group heading. A horizontal rule does not close a group, so place top-level pages that belong to no group before the first group:
 
 {% code title="SUMMARY.md" %}
 ```markdown
