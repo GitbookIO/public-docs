@@ -29,6 +29,77 @@ tags:
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-23" tags="new-releases,improvements,fixes" %}
+## Site customization, reorganized
+
+[Site customization](../documentation/manage-your-site/customization/) is organized into **General**, **Style**, **Navigation**, **Page features**, and **AI Assistant**. The settings sit in a panel beside a full-height preview, and you set each color for light and dark mode in one control.
+
+The preview’s address bar shows who can visit the site, links to its audience settings, and opens the live site, including the latest share link for sites shared by link.
+
+<!-- Image placeholder: the reorganized customization screen with the settings panel beside the preview -->
+
+### Improvements
+
+* In the Library, you can sort tags by name or by last update, see how many pages use each tag, and list those pages by pressing the count or by filtering pages by tag. Tags and categories can also have a note that tells your team when to use them. Notes are never published.
+* Pages show each tag’s parent, so you can tell apart tags with the same name, and searching in the tag picker matches parent tag and category names.
+* You can color the background of [table](../documentation/create-content/blocks/table.md) cells from the cell options menu.
+* Page groups can start collapsed in the published table of contents (TOC), set from the group’s menu or with Git Sync. Git Sync also syncs a group’s collapsed, hidden, audience condition, and search indexing settings in `SUMMARY.md`.
+* Press **Cmd + K** and type the name of a page, such as “Redirects”, “Audience”, or “Fonts”, to jump to it from anywhere in the app. The palette also has a lighter design.
+* Switching pages, opening page menus, and filtering pages is faster in spaces with hundreds of pages.
+* From **Account settings**, you can sign out of every device and revoke your API tokens and authorized apps.
+* The sign-in screen marks the sign-in method you last used in this browser.
+* When GitBook is down, published docs and the app show a clear “temporarily unavailable” message with a link to GitBook’s status page. When the app can’t reach GitBook, it shows troubleshooting links.
+* Personal API tokens with IP restrictions work with GitBook MCP, checked against the address your MCP client connects from. The token dialog explains how this works, and a blocked request returns a clear 403 error instead of a sign-in prompt.
+* The **MCP access** page explains what [MCP for your docs](../documentation/ai-for-your-readers/mcp-servers-for-published-docs.md) does for your readers’ AI tools, shows where readers find it, and adds one-click setup for Cursor and a command for Codex. A new **Show a connect button** setting adds a button to your published docs that helps readers connect their AI tools.
+* Searching your docs through MCP matches both keywords and meaning, and its results show parent pages, section headings, and excerpts.
+* When you open a page from site search on a published site, your search terms are highlighted in the page.
+* Switching sections on a published site keeps the variant you selected whenever the other section has a variant with the same name.
+* Updates blocks show their dates in the site’s language, and OpenAPI operation pages use the operation’s description as their meta description.
+* In [Insights](../documentation/analytics/insights/), the Engagement report shows which entry point each AI Assistant question came from.
+* The change requests list shows which change requests have no changes, and you can filter the list, and the API, by any attached link, such as a pull request or a GitHub, Linear, Jira, Slack, Notion, or Figma link.
+* Reverting a change request to a version from before it was updated warns you that newer content will be removed, and explains how to keep it.
+* The page edit dialog warns you when another page at the same level already uses the same slug.
+* Site customization has a **Social** page where you choose the style of your site’s social images.
+* The site **Audience** settings have a new design, with an editor for the visitor claims your site uses.
+* The Insights cookie toggle is available on all plans.
+* The organization switcher in the sidebar has a search field, so you can find any organization.
+* Members you pick in the **Add team members** dialog stay selected when you search again or change page, so you can add several people to a [team](../documentation/collaborate/member-management/teams.md) at once.
+* You can change the icon of a space linked to a docs site from the **Rename** dialog in the sidebar.
+* [Broken links](../documentation/analytics/broken-links.md) autopilot is split into separate **Inbound redirects** and **Outbound link fixes** settings, so you can set each one on its own.
+* Before it drafts a change request for a content gap, GitBook Agent checks what your site already documents, and it puts the explanation on one main page instead of repeating it across pages, adding a short link from another page when needed.
+* GitHub channels can skip automatic change requests for pull requests with labels you choose, and they read pull requests with up to 1,000 changed files.
+* When GitBook Agent fails or runs out of time, the chat says what happened and offers a **Retry** button. Stopping a response no longer shows an error, and GitBook Agent runs independent actions at the same time, so it needs fewer rounds.
+* Website imports warn you when the website blocked GitBook or served its pages as Markdown, or when an import reaches the 200-page limit. An import that stops making progress ends as failed, so you can review the pages it saved and continue.
+* When you sign up with a work email, GitBook suggests your company’s logo and name from your website while you name your organization.
+* The site **Connections** page explains what connecting a source does and groups sources by what they bring. The **Channels** page explains what GitBook Agent does in each tool and walks you through connecting it, ending with example mentions to try.
+* The Docs Embed settings page explains the embed and walks you through adding it with a script tag, the NPM package, or React.
+* **Developer tools** shows how to install GitBook skills for AI agents.
+* Git Sync signs the commits it makes with a new GNU Privacy Guard (GPG) key, `AEBC687EC8F7C35E`. If you verify GitBook’s commits, add the new key from [gitbook-bot’s public keys](https://github.com/gitbook-bot.gpg).
+* [Enterprise audit logs](../documentation/account-and-billing/audit-logs/actions.md) record more events, including billing and plan changes, Git Sync setup, imports, and exports, and completed style guide checks.
+
+### Fixes
+
+* The editor no longer crashes with an image toolbar open, when a math formula changes as its block leaves the page, or when you press Backspace in a table with a stale row selection.
+* Duplicating a page or clicking a collaborator’s avatar no longer shows an error, and **Cmd + Z** undoes adding a page cover and other cover changes.
+* Links to other spaces and sections of the same site no longer show the external-link arrow in the editor or in the published TOC.
+* Git Sync imports no longer fail with “Git object reader is closed” on very large reusable content or with “Out of date timestamp”, and spaces added to a Git Sync site as a new section, or duplicated, export to the repository.
+* `.gitbook.yaml` redirects apply when the same commit removes the pages at those paths, and extensionless relative Markdown links resolve to a `.md` file when there’s no folder `README.md`. Git Sync asks you to reconnect GitHub when the GitBook app was uninstalled or suspended, instead of showing as active while syncs fail.
+* The site revision diff shows what changed about a page group, and **Collapse all** and **Expand all** cover groups and link pages. Opening a page in diff mode without a change request no longer shows its title as added.
+* Publicly shared change request previews work again on sites that turned them on, and on sites with authenticated access the GitHub “GitBook / Preview” check opens the preview in GitBook again.
+* Clicking an “Auto-merge turned off” notification opens the change request instead of crashing, requesting a review from yourself no longer sends you an email, and the change request header no longer overlaps the view tabs on smaller screens.
+* AI Assistant works again on published sites where it failed with “This content token can only read the live content of a space”, and files attached on share-link and visitor-authenticated sites open again instead of failing with a 502 error.
+* Site search and indexing no longer fail on pages with certain special characters, pages with very large tables load again, and llms.txt and llms-full.txt no longer show outdated content from other spaces.
+* On the Changes screen of a Git Sync pull request, OpenAPI blocks show the specification version from the pull request instead of “Operation not found”, and unresolved `$ref`s are reported where they’re written.
+* Translated spaces no longer show “Not found” after a translation update, and a site’s **Overview** no longer shows “Not found” after an imported space is deleted.
+* The customization preview no longer crashes after you edit header or footer links, color swatches in the site style stay visible against their background, and pressing Enter in the color picker applies the color.
+* Creating a tag whose name already exists shows a clear error, and copying a table from a GitBook Agent reply no longer shows an error.
+* A page with an invalid color style in its Markdown imports without failing, and Git Sync limits page titles from `SUMMARY.md` to 100 characters every time.
+* Broken link checks no longer time out on sites with many open findings, and cleaning up old inbound drafts no longer deletes redirects someone edited or published.
+* Published sites refresh an integration’s cached content when its development mode is turned on or off.
+* The API returns a 409 error instead of 500 when you update a change request with merge conflicts, returns a 400 error with format guidance for malformed `claims` in site previews, and names the organization and the role needed when a custom font request is denied.
+* The app loader no longer appears in the top-left corner of the screen while the app opens.
+{% endupdate %}
+
 {% update date="2026-12-16" tags="new-releases,improvements,fixes" %}
 ## Auto-merge and revert change requests
 
