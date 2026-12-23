@@ -1,3 +1,7 @@
+---
+description: The third-party subprocessors that process user information on GitBook's behalf
+---
+
 # Subprocessors
 
 When we share your information with third-party subprocessors, such as our vendors and service providers, we remain responsible for it. We require all vendors to sign data protection agreements that restrict their processing of Users' Personal Information (as defined in the [Privacy Statement](../statement/)).

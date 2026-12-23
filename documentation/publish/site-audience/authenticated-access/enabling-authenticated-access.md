@@ -1,3 +1,7 @@
+---
+description: Turn on authenticated access for your site and choose an authentication method
+---
+
 # Enabling authenticated access
 
 To protect your docs behind a sign-in screen, you’ll need to first enable authenticated access for your site.

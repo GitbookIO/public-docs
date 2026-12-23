@@ -1,3 +1,7 @@
+---
+description: The subprocessors GitBook uses, how GitBook uses cookies, and where tracking is performed
+---
+
 # Cookies
 
 GitBook provides a great deal of transparency regarding how we use your data, how we collect your data, and with whom we share your data. To that end, we provide this page, which details our subprocessors, how we use cookies, and where and how we perform any tracking on GitBook.

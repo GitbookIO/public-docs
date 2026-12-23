@@ -1,3 +1,7 @@
+---
+description: Show or hide a block of content based on visitor data such as cookies, feature flags, or authenticated access
+---
+
 # Conditional content
 
 Conditional content blocks let you control who can see a given block of content on your page based on user data and variables. These variables can be passed in via cookies, feature flags, authenticated access, or URL parameters.

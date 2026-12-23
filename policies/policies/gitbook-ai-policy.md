@@ -1,4 +1,5 @@
 ---
+description: How GitBook AI features handle your data, which providers process it, and the controls available to admins
 layout:
   width: default
   title:

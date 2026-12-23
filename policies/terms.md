@@ -1,3 +1,7 @@
+---
+description: The agreement between GitBook and its users that governs access to and use of the GitBook service
+---
+
 # Terms of Service
 
 _Thank you for using GitBook! We're happy you're here. Please read this Terms of Service agreement carefully before accessing or using GitBook. Because it is such an important contract between us and our users, we have tried to make it as clear as possible._
