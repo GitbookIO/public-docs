@@ -69,6 +69,7 @@
   * [Build your style guide](create-content/styleguide/build-your-style-guide.md)
   * [Check content against your style guide](create-content/styleguide/check-content-against-your-style-guide.md)
   * [How GitBook Agent enforces your style guide](create-content/styleguide/how-gitbook-agent-enforces-your-style-guide.md)
+  * [Apply your style guide everywhere](create-content/styleguide/apply-your-style-guide-everywhere.md)
 * [Version control](create-content/version-control.md)
 * [Searching internal content](create-content/searching-your-content/README.md)
   * [Search & Quick find](create-content/searching-your-content/quick-find.md)
