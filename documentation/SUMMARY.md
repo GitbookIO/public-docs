@@ -6,6 +6,7 @@
 ## Get started <a href="#getting-started" id="getting-started"></a>
 
 * [Quickstart](getting-started/quickstart.md)
+* [AI and agents in GitBook](getting-started/ai-and-agents-in-gitbook.md)
 * [LLM-ready docs](getting-started/llm-ready-docs.md)
 * [Import and migrate to GitBook](getting-started/import.md)
 
@@ -97,7 +98,7 @@
   * [Troubleshooting](docs-as-code/git-sync/troubleshooting.md)
 * [GitBook MCP](docs-as-code/gitbook-mcp.md)
 * [GitBook CLI](docs-as-code/gitbook-cli.md)
-* [Agent skills](docs-as-code/ai-coding-assistants-and-skillmd.md "Agent skills")
+* [GitBook skills](docs-as-code/ai-coding-assistants-and-skillmd.md "GitBook skills")
 * [Guides](docs-as-code/guides.md)
 
 ## Collaborate and review <a href="#collaborate" id="collaborate"></a>
