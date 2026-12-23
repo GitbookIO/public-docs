@@ -35,7 +35,7 @@ Tools like Claude Code, Codex, Grok Build (formerly Cursor), and other MCP clien
 
 <p align="center">Install our official plugins:</p>
 
-<p align="center"><a href="https://claude.ai/directory/connectors/gitbook-mcp" class="button secondary" data-icon="claude">Install Claude plugin</a> <a href="https://chatgpt.com/apps/gitbook/asdk_app_6a576f075ec4819196c203b7049542be" class="button secondary" data-icon="openai">Install ChatGPT plugin</a> <a href="https://cursor.com/marketplace/gitbook" class="button secondary" data-icon="cursor">Install Grok Build plugin</a></p>
+<p align="center"><a href="https://claude.ai/plugins/id/5a178149-86bb-471e-b087-b9292fa3c553%40anthropic-plugin-directory?via=directory" class="button secondary" data-icon="claude">Install Claude plugin</a> <a href="https://chatgpt.com/apps/gitbook/asdk_app_6a576f075ec4819196c203b7049542be" class="button secondary" data-icon="openai">Install ChatGPT plugin</a> <a href="https://cursor.com/marketplace/gitbook" class="button secondary" data-icon="cursor">Install Grok Build plugin</a></p>
 
 {% hint style="info" %}
 Need a read-only MCP server for a published docs site? GitBook creates one for you automatically — see [MCP servers for published docs](../ai-for-your-readers/mcp-servers-for-published-docs.md) to find out more.
@@ -61,7 +61,7 @@ Add GitBook MCP in your client of choice:
 {% tab title="Claude" icon="claude" %}
 Install the official GitBook plugin for Claude:
 
-<a href="https://claude.ai/directory/connectors/gitbook-mcp" class="button secondary" data-icon="claude">Install Claude plugin</a>
+<a href="https://claude.ai/plugins/id/5a178149-86bb-471e-b087-b9292fa3c553%40anthropic-plugin-directory?via=directory" class="button secondary" data-icon="claude">Install Claude plugin</a>
 
 Or add the server from your terminal:
 

@@ -17,15 +17,15 @@ Start with the [Quickstart](https://gitbook.com/docs/getting-started/quickstart)
 
 ## Check whether you already have GitBook tools
 
-If GitBook MCP tools are already in this session, for example from the Claude, ChatGPT, or Grok Build (formerly Cursor) plugin, confirm they work with a read-only call: `get_usage_guide` with the topic `onboarding`. If it answers, ask the question in [Step 1](#step-1-ask-what-theyre-doing), then go to [Step 4](#step-4-resume-and-publish). You don't need to connect anything, hand off, or save a plan file.
+If GitBook MCP tools are already in this session, for example from the Claude, ChatGPT, or Grok Build (formerly Cursor) plugin, confirm they work with a read-only call: `get_usage_guide` with the topic `onboarding`. If it answers, ask the question in [Step 1](setup.md#step-1-ask-what-theyre-doing), then go to [Step 4](setup.md#step-4-resume-and-publish). You don't need to connect anything, hand off, or save a plan file.
 
 If there are no GitBook tools, find your row:
 
-| Who's reading                                                        | What you can do                                     | Where to go next                                             |
-| -------------------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------ |
-| A coding agent that can run commands and edit files                  | Connect GitBook, bring the person in once, publish  | [How GitBook setup works](#how-gitbook-setup-works)          |
-| A hosted chat assistant, such as Claude.ai or ChatGPT                | Only the person can add the GitBook plugin          | [Relay the plugin setup](#relay-the-plugin-setup)            |
-| A person                                                             | Set up in the app, or hand the setup to your agent  | [Quickstart](https://gitbook.com/docs/getting-started/quickstart) |
+| Who's reading                                         | What you can do                                    | Where to go next                                                  |
+| ----------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------- |
+| A coding agent that can run commands and edit files   | Connect GitBook, bring the person in once, publish | [How GitBook setup works](setup.md#how-gitbook-setup-works)       |
+| A hosted chat assistant, such as Claude.ai or ChatGPT | Only the person can add the GitBook plugin         | [Relay the plugin setup](setup.md#relay-the-plugin-setup)         |
+| A person                                              | Set up in the app, or hand the setup to your agent | [Quickstart](https://gitbook.com/docs/getting-started/quickstart) |
 
 ### Relay the plugin setup
 
@@ -34,13 +34,13 @@ Send the person these steps as a numbered list:
 > GitBook connects to me as a plugin. I can't add it myself, but you can in a few clicks:
 >
 > 1. If you don't have a GitBook account, [create one](https://app.gitbook.com/join) and finish signup until you see your organization.
-> 2. Install the GitBook plugin: [Claude](https://claude.ai/directory/connectors/gitbook-mcp) or [ChatGPT](https://chatgpt.com/apps/gitbook/asdk_app_6a576f075ec4819196c203b7049542be).
+> 2. Install the GitBook plugin: [Claude](https://claude.ai/plugins/id/5a178149-86bb-471e-b087-b9292fa3c553%40anthropic-plugin-directory?via=directory) or [ChatGPT](https://chatgpt.com/apps/gitbook/asdk_app_6a576f075ec4819196c203b7049542be).
 > 3. Approve the GitBook sign-in that opens.
 > 4. Start a new conversation so the GitBook tools load.
 >
 > Tell me when it's done, and I'll help you plan and publish your docs.
 
-Then stop. The rest of this page is for agents that can run commands and edit files. In the new conversation, start again from [Check whether you already have GitBook tools](#check-whether-you-already-have-gitbook-tools).
+Then stop. The rest of this page is for agents that can run commands and edit files. In the new conversation, start again from [Check whether you already have GitBook tools](setup.md#check-whether-you-already-have-gitbook-tools).
 
 ## How GitBook setup works
 
@@ -48,11 +48,11 @@ GitBook needs an account. There's no way to publish a site and hand it over late
 
 You have three tools. Pick by situation, not by preference:
 
-| Tool                                                | Use it when                                                                                        | Sign-in                                   |
-| --------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ----------------------------------------- |
-| [GitBook MCP](docs-as-code/gitbook-mcp.md)          | Default. The client can reload its config, and the person can approve a browser sign-in.           | OAuth in the browser                      |
-| [GitBook CLI](docs-as-code/gitbook-cli.md)          | The MCP tools can't load in this session, for example because the client can't restart.             | `gitbook login` in the browser            |
-| [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference) | A step neither the MCP nor the CLI covers.                                  | A personal access token                   |
+| Tool                                                                         | Use it when                                                                              | Sign-in                        |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------ |
+| [GitBook MCP](docs-as-code/gitbook-mcp.md)                                   | Default. The client can reload its config, and the person can approve a browser sign-in. | OAuth in the browser           |
+| [GitBook CLI](docs-as-code/gitbook-cli.md)                                   | The MCP tools can't load in this session, for example because the client can't restart.  | `gitbook login` in the browser |
+| [GitBook API](https://gitbook.com/docs/developers/gitbook-api/api-reference) | A step neither the MCP nor the CLI covers.                                               | A personal access token        |
 
 The MCP server is `https://mcp.gitbook.com/mcp`. It supports streamable HTTP only, not `stdio` or `SSE`.
 
@@ -69,7 +69,7 @@ Before you configure anything, ask:
 * **Starting new.** Ask what the docs are for and who reads them. If there's a codebase here, read it so you can propose real pages.
 * **Moving docs.** Ask where they live now: a folder or Git repository, a published website, or another tool such as Confluence or Notion. If they're on this machine, read them and say back what you found so they can confirm.
 
-Draft a short plan: site title, page structure, and how the content gets in (see [Moving existing docs](#moving-existing-docs)). Save it to `gitbook-setup-plan.md` in the working directory, and don't commit it. The restart in Step 3 ends your session, and the plan file is how you pick up again.
+Draft a short plan: site title, page structure, and how the content gets in (see [Moving existing docs](setup.md#moving-existing-docs)). Save it to `gitbook-setup-plan.md` in the working directory, and don't commit it. The restart in Step 3 ends your session, and the plan file is how you pick up again.
 
 ## Step 2: connect GitBook MCP
 
@@ -156,15 +156,15 @@ The [GitBook skills repository](https://github.com/GitbookIO/gitbook-skills) inc
 
 Send one message that covers everything the person needs to do:
 
-> I've added GitBook to [client] and saved our plan. Your turn:
+> I've added GitBook to \[client] and saved our plan. Your turn:
 >
 > 1. If you don't have a GitBook account, [create one](https://app.gitbook.com/join) and finish signup until you see your organization.
-> 2. Restart [client], then sign in to GitBook when it asks. In Claude Code, type `/mcp` and pick GitBook.
+> 2. Restart \[client], then sign in to GitBook when it asks. In Claude Code, type `/mcp` and pick GitBook.
 > 3. Tell me "done" and I'll pick up from the plan.
 >
-> To undo this, [how to undo for this client].
+> To undo this, \[how to undo for this client].
 
-If the session can't restart, don't wait. Use [the CLI](#fallback-the-gitbook-cli) instead.
+If the session can't restart, don't wait. Use [the CLI](setup.md#fallback-the-gitbook-cli) instead.
 
 ## Step 4: resume and publish
 
@@ -174,21 +174,21 @@ If the session can't restart, don't wait. Use [the CLI](#fallback-the-gitbook-cl
 4. Call `get_subscription_information`. If the organization isn't on a paid plan, create the site with `type` set to `basic`. Other types can return a checkout instead of a published site.
 5. Create the site and add the content, following the plan.
 6. Show the person what you're about to publish and wait for a yes. Merging a change request and publishing a site are public and can't be undone.
-7. Publish, then go to [Step 5](#step-5-verify-and-report).
+7. Publish, then go to [Step 5](setup.md#step-5-verify-and-report).
 
 ### Moving existing docs
 
-Only route content through paths that exist. For Markdown already in a GitHub or GitLab repository, including exports from another docs tool, use [Git Sync](docs-as-code/git-sync/README.md). It's the recommended path for large migrations and supports up to 5,000 pages. Create the site with no spaces and don't apply the template. Git Sync setup isn't available through the MCP, so the person connects it in the GitBook app and picks the direction **GitHub → GitBook**. Warn them that the other direction can overwrite the repository. The [Git Sync migration guide](https://gitbook.com/docs/guides/editing-and-publishing-documentation/import-or-migrate-your-content-to-gitbook-with-git-sync) has the steps. Resume when they confirm the sync finished.
+Only route content through paths that exist. For Markdown already in a GitHub or GitLab repository, including exports from another docs tool, use [Git Sync](docs-as-code/git-sync/). It's the recommended path for large migrations and supports up to 5,000 pages. Create the site with no spaces and don't apply the template. Git Sync setup isn't available through the MCP, so the person connects it in the GitBook app and picks the direction **GitHub → GitBook**. Warn them that the other direction can overwrite the repository. The [Git Sync migration guide](https://gitbook.com/docs/guides/editing-and-publishing-documentation/import-or-migrate-your-content-to-gitbook-with-git-sync) has the steps. Resume when they confirm the sync finished.
 
 When the person names a source, use this table:
 
-| Source | Route | Who does what |
-| --- | --- | --- |
-| Mintlify | Docs are Markdown or MDX in a Git repo, so use Git Sync. Mintlify-specific MDX components may need converting to GitBook blocks. The agent can do that in the repo before the person connects Git Sync. | Agent prepares the repo. Person connects Git Sync in the GitBook app. |
-| Docusaurus | Docs are Markdown or MDX in a Git repo, so use Git Sync. | Agent prepares the repo. Person connects Git Sync in the GitBook app. |
-| ReadMe | If the project already uses [Git Connection](https://docs.readme.com/main/docs/bi-directional-sync), the docs are Markdown or MDX in a Git repo. Use Git Sync. If not, the person can connect Git Connection to an empty repo (ReadMe writes the files), or export Guides as Markdown with [`rdme docs export`](https://github.com/readmeio/rdme/blob/main/documentation/commands/docs.md). Then use Git Sync. If neither export is available, the person uses the Import panel on the published site (20-page cap). | Agent prepares the repo once the Markdown is available. Person enables Git Connection or exports, then connects Git Sync, or uses the Import panel. |
-| Confluence, Notion, Google Docs, Word, or other published sites | The person uses the [Import panel](getting-started/import.md) in the GitBook app. It takes up to 20 pages per import. | The person runs the import. |
-| A few Markdown files on this machine | Add them as pages in a change request, the same way you'd add new content. | The agent adds the pages. |
+| Source                                                          | Route                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | Who does what                                                                                                                                       |
+| --------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Mintlify                                                        | Docs are Markdown or MDX in a Git repo, so use Git Sync. Mintlify-specific MDX components may need converting to GitBook blocks. The agent can do that in the repo before the person connects Git Sync.                                                                                                                                                                                                                                                                                                              | Agent prepares the repo. Person connects Git Sync in the GitBook app.                                                                               |
+| Docusaurus                                                      | Docs are Markdown or MDX in a Git repo, so use Git Sync.                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Agent prepares the repo. Person connects Git Sync in the GitBook app.                                                                               |
+| ReadMe                                                          | If the project already uses [Git Connection](https://docs.readme.com/main/docs/bi-directional-sync), the docs are Markdown or MDX in a Git repo. Use Git Sync. If not, the person can connect Git Connection to an empty repo (ReadMe writes the files), or export Guides as Markdown with [`rdme docs export`](https://github.com/readmeio/rdme/blob/main/documentation/commands/docs.md). Then use Git Sync. If neither export is available, the person uses the Import panel on the published site (20-page cap). | Agent prepares the repo once the Markdown is available. Person enables Git Connection or exports, then connects Git Sync, or uses the Import panel. |
+| Confluence, Notion, Google Docs, Word, or other published sites | The person uses the [Import panel](getting-started/import.md) in the GitBook app. It takes up to 20 pages per import.                                                                                                                                                                                                                                                                                                                                                                                                | The person runs the import.                                                                                                                         |
+| A few Markdown files on this machine                            | Add them as pages in a change request, the same way you'd add new content.                                                                                                                                                                                                                                                                                                                                                                                                                                           | The agent adds the pages.                                                                                                                           |
 
 Name the human step plainly in your plan, and put it in the Step 3 message so it happens in the same hand-off.
 
