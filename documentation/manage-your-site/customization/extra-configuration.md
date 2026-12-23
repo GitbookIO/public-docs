@@ -77,7 +77,7 @@ Enable this option to allow visitors to [export a PDF](../../publish/pdf-export.
 
 ### Page ratings
 
-Turn on **Page ratings** to let visitors rate each page with a sad, neutral, or happy face. Review the results in **Analyze → Engagement** under **Page feedback**. Page ratings are available on Essential and Ultimate site plans.
+Turn on **Page ratings** to let visitors rate each page with a sad, neutral, or happy face. Review the results in **Analyze → Engagement** under **Page feedback**. Page ratings are available on Premium and Ultimate site plans.
 
 ### Social preview
 

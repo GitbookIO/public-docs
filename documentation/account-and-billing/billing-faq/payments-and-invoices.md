@@ -28,7 +28,7 @@ Update billing details before making a payment. GitBook cannot change company in
 
 Plan upgrades always require confirmation through a modal that shows the plan details and pricing before processing payment. Certain actions can trigger these upgrade prompts:
 
-* Publishing a site with Essential or Ultimate features enabled
+* Publishing a site with Premium or Ultimate features enabled
 * Adding custom domains or advanced customizations
 
 If you believe you were charged in error, [contact support](mailto:support@gitbook.com) with your receipt number. To avoid unexpected charges, review any upgrade prompts before confirming.

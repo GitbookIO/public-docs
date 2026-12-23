@@ -7,8 +7,8 @@ Our billing model combines site pricing and member pricing. Prices depend on whe
 | Plan       | Annual billing                             | Monthly billing                            |
 | ---------- | ------------------------------------------ | ------------------------------------------ |
 | Free       | $0 per site/month, one member              | $0 per site/month, one member              |
-| Essential  | $65 per site/month + $12 per member/month  | $79 per site/month + $15 per member/month  |
-| Ultimate   | $249 per site/month + $12 per member/month | $299 per site/month + $15 per member/month |
+| Premium    | $125 per site/month + $12 per member/month | $150 per site/month + $15 per member/month |
+| Ultimate   | $250 per site/month + $12 per member/month | $300 per site/month + $15 per member/month |
 | Enterprise | Custom pricing and billing terms           | Custom pricing and billing terms           |
 
 For the latest prices, see our [pricing page](https://www.gitbook.com/pricing).
@@ -31,9 +31,9 @@ Review our [terms of service](https://gitbook.com/docs/policies/terms), especial
 
 ## Pro rata pricing example
 
-Let’s say you start **Essential** on **April 7** with **six members** and monthly billing.
+Let’s say you start **Premium** on **April 7** with **six members** and monthly billing.
 
-Your monthly price is **$79** for the site plus **6 × $15** for members. That totals **$169 per month**.
+Your monthly price is **$150** for the site plus **6 × $15** for members. That totals **$240 per month**.
 
 On **April 17**, you add two members, bringing the total to eight. With **20 days** left in a **30-day** billing period, the prorated member charge is **2 × $15 × 20 / 30 = $20**. We add that **$20** adjustment to your next invoice.
 
@@ -41,11 +41,11 @@ On **April 27**, you remove one member, bringing the total to seven. With **10 d
 
 On **May 7**, your next invoice includes:
 
-1. **$184** for the new billing period. This is **$79** for Essential and **7 × $15** for members.
+1. **$255** for the new billing period. This is **$150** for Premium and **7 × $15** for members.
 2. A **$20** prorated charge for the two members you added on April 17.
 3. A **-$5** prorated credit for the member you removed on April 27.
 
-Your total on **May 7** is **$199**.
+Your total on **May 7** is **$270**.
 
 {% hint style="info" %}
 This example shows member proration on a paid self-serve plan. If you change your site plan mid-cycle, we calculate the adjustment using the same prorated approach.

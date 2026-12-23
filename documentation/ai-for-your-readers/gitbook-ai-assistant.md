@@ -62,7 +62,7 @@ If you’re embedding the Assistant in your product, you can also dynamically se
 Under **Appearance**, set **Placement** to choose where readers reach the Assistant:
 
 * **Chat** (default): AI Assistant Chat, the full chat experience in its own sidebar. Available on Ultimate site plans.
-* **Ask**: AI Assistant Ask, one question answered in your search bar. Available on Essential and Ultimate site plans.
+* **Ask**: AI Assistant Ask, one question answered in your search bar. Available on Premium and Ultimate site plans.
 
 {% hint style="info" %}
 The Assistant greeting applies to the **Chat** placement only, so it's hidden while **Placement** is set to **Ask**.

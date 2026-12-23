@@ -4,7 +4,7 @@ description: How AI credits work, what uses them, and how credit packs are bille
 
 # AI credits
 
-GitBook's AI features run on AI credits. Each paid site includes a monthly allowance, and you can add a credit pack if you need more.
+GitBook's AI features run on AI credits. Each paid site includes AI credit, and you can add a credit pack if you need more.
 
 AI pricing is outcome-based. You're only charged for results you get from an AI feature, not for every request.
 
@@ -12,16 +12,16 @@ AI pricing is outcome-based. You're only charged for results you get from an AI 
 
 | Site plan | Credits included per site, per month |
 | --------- | ------------------------------------ |
-| Essential | 2,000                                |
+| Premium   | 5,000                                |
 | Ultimate  | 10,000                               |
 
 ## What uses credits
 
-| Feature                    | Credits used                          | Available on           |
-| -------------------------- | ------------------------------------- | ---------------------- |
-| AI Assistant Ask           | 20 credits per relevant question      | Essential and Ultimate |
-| AI Assistant Chat          | 20 credits per relevant question      | Ultimate               |
-| Auto-updating translations | 30 credits per 1,000 words translated | Essential and Ultimate |
+| Feature                    | Credits used                          | Available on         |
+| -------------------------- | ------------------------------------- | -------------------- |
+| AI Assistant Ask           | 20 credits per relevant question      | Premium and Ultimate |
+| AI Assistant Chat          | 20 credits per relevant question      | Premium and Ultimate |
+| Auto-updating translations | 30 credits per 1,000 words translated | Premium and Ultimate |
 
 ## Credit packs
 

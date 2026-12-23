@@ -12,11 +12,11 @@ AI credits are how GitBook charges for AI features like AI Assistant and auto-up
 
 Every plan includes AI-ready publishing. Each published site automatically gets Markdown versions of its pages, `llms.txt` and `llms-full.txt` files, and its own MCP server, so LLMs and AI tools can read your docs.
 
-Essential adds AI Assistant Ask, so your readers can get AI answers from your docs. Ultimate includes everything in Essential, plus AI Assistant Chat, AI Assistant report, and Slack, GitHub, and Linear channels.
+Premium adds AI Assistant, so your readers can get AI answers from your docs. Ultimate includes everything in Premium, plus authenticated access, adaptive content, content gaps, style guide support for GitBook Agent, and proactive broken-links fixes.
 
 ## How many credits are included in my plan?
 
-Every paid site includes free credits each month: 2,000 credits per Essential site and 10,000 credits per Ultimate site.
+Every paid site includes AI credit: $50 per Premium site and $100 per Ultimate site.
 
 ## How many credits does an action use?
 
@@ -42,9 +42,9 @@ Credit packs and usage are charged monthly, even on an annual plan. In your rene
 
 Usage of AI features can either auto-pause when you run out of credits, or continue based on your settings in the billing page. To keep using credits, add a credit pack.
 
-## What happened to the Premium plan?
+## What does the Premium plan include?
 
-The Premium plan is now called Essential. If your site was on Premium, it's now on Essential with the same features. See [Plans](../plans/) for what each plan includes.
+Premium includes all Free features, site sections, advanced insights, advanced permissions, AI Assistant, AI insights, channels, Docs Embed, connections, and $50 AI credit. See [Plans](../plans/) for details.
 
 ## Can I still buy the Translations add-on?
 

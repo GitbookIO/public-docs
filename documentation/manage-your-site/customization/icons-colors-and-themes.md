@@ -30,7 +30,7 @@ You can set an emoji, or upload an icon of your own. The icon you set in **Custo
 This setting will only affect the icon that displays _in the published documentation_. If you want to edit the icon used within the GitBook app, you can do so when editing content in the section itself.
 {% endhint %}
 
-### Custom logo <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
+### Custom logo&#x20;
 
 You can replace _both_ the published site’s title and icon with a custom logo so that your documentation better reflects your own branding. You can upload two versions: one for light mode and one for dark mode.
 
@@ -50,25 +50,17 @@ Themes let you customize the color scheme of your published content for both lig
 
 A modern theme featuring translucency and minimally styled elements. Your primary color (or tint) affects links and other highlighted interface elements.
 
-_Clean is available for all sites and is the default theme._
-
 ### Muted
 
 A sophisticated theme with decreased contrast between elements. The site background is more pronounced and blends in with the foreground, and some elements feature an inverted look, all based on your primary color (or tint).
 
-_Muted is available for all sites._
-
-### Bold <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
+### Bold&#x20;
 
 A high‑impact theme with prominent colors and strong contrasts. Your primary color (or tint) will be used for the header of the site, and other highlighted elements like icons are colored along with it.
 
-_Bold is only available for Essential or Ultimate sites._
-
-### Gradient <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
+### Gradient&#x20;
 
 A trendsetting theme featuring a gradient background and splashes of color. The gradient and highlighted elements will be colored by your primary color (or tint).
-
-_Gradient is only available for Essential or Ultimate sites._
 
 ## Colors
 
@@ -106,7 +98,7 @@ A couple of things to keep in mind:
 
 </details>
 
-### Semantic colors <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
+### Semantic colors&#x20;
 
 Semantic colors are applied to hint blocks within your published content, and can also be applied to code blocks. Find them under **More colors**, below the main colors.
 
@@ -116,7 +108,7 @@ You can change the background color of each hint style; these changes will be re
 **Note:** Hint blocks in the GitBook editor will always remain in their standard colors and will not match your site’s semantic colors.
 {% endhint %}
 
-### Code theme <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
+### Code theme&#x20;
 
 Code themes change the appearance of code and API blocks in your published documentation. Find them under **Code blocks**.
 
@@ -149,7 +141,7 @@ _Note: to change the theme within the GitBook app, go to your Settings menu at t
 
 Fonts are under **Fonts**, and icons, corners, depth, and links are under **Details**.
 
-### Font family <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
+### Font family&#x20;
 
 Choose a standard and monospace font family for your published content from a curated list of popular options.
 
@@ -165,13 +157,13 @@ The headings font is optional and will only apply to Page, H1, H2, and H3 headin
 
 Monospace fonts are used in code blocks and OpenAPI blocks on your docs site.
 
-### Custom fonts <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
+### Custom fonts&#x20;
 
 Upload your own standard and monospace fonts to align your published content with your brand’s style guide. To upload a font, click **Add custom font** and follow the instructions. You must upload a font file for both regular and bold weights.
 
 GitBook currently supports `.woff` and `.woff2`. For other formats, please contact [support@gitbook.com](mailto:support@gitbook.com).
 
-### Icons <picture><source srcset="../../.gitbook/assets/Essential Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Essential Badge Light.png" alt=""></picture> <picture><source srcset="../../.gitbook/assets/Ultimate Badge Dark.png" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/Ultimate Badge Light.png" alt=""></picture>
+### Icons&#x20;
 
 When using page icons, set the weight and style of the displayed icons here.
 
