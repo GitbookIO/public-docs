@@ -114,7 +114,7 @@ The scopes your integration has permissions for.
 {% hint style="danger" %}
 You may see the scope `site:script:inject` throughout GitBook owned integrations — This scope is only available for internal GitBook use.
 
-Building integrations that inject JavaScript into a site or space is not possible at this time.
+Building integrations that inject JavaScript into a site or space is not possible.
 {% endhint %}
 
 ### Script
@@ -215,7 +215,7 @@ All configurations accept `properties`, which are named keys used to describe th
 
 You can create as many properties as you would like, and can be of the following:
 
-**`string`**
+`string`
 
 String configurations can be used to collect user input. You can use optional keys `enum` or `completion_url` to provide a list of items from a dropdown list instead than an input.
 
@@ -239,7 +239,7 @@ string_property:
     completion_url: /completion-endpoint
 ```
 
-**`number`**
+`number`
 
 ```yaml
 number_property:
@@ -249,7 +249,7 @@ number_property:
     default: 1
 ```
 
-**`boolean`**
+`boolean`
 
 ```yaml
 boolean_property:
@@ -259,9 +259,9 @@ boolean_property:
     default: true
 ```
 
-**`button`**
+`button`
 
-Button configurations can be used if you need to set up an OAuth connection with a provider in order to use your integration. See [`createOAuthHandler()`](development/runtime.md#createoauthhandler) for more information.
+Button configurations can be used if you need to set up an OAuth connection with a provider to use your integration. See [`createOAuthHandler()`](development/runtime.md#createoauthhandler) for more information.
 
 ```yaml
 button_property:
@@ -313,7 +313,7 @@ configurations:
 
 ### Secrets
 
-A list of secrets or environment variables that your integration might need in order to function. By default, environment variables are not loaded into GitBook's Manifest file.
+A list of secrets or environment variables that your integration might need to function. By default, environment variables are not loaded into GitBook's Manifest file.
 
 We recommend using a package like [`dotenv-cli`](https://www.npmjs.com/package/dotenv-cli) to include environment variables in your integrations configuration through an `.env` file when using the `cli`.
 
