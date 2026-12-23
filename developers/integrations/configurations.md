@@ -114,7 +114,7 @@ The scopes your integration has permissions for.
 {% hint style="danger" %}
 You may see the scope `site:script:inject` throughout GitBook owned integrations — This scope is only available for internal GitBook use.
 
-Building integrations that inject JavaScript into a site or space is not possible at this time.
+Building integrations that inject JavaScript into a site or space is not possible.
 {% endhint %}
 
 ### Script
@@ -129,16 +129,30 @@ script: ./src/index.ts
 
 ### Blocks
 
-Component block(s) referenced by `name` to render in the ( ⌘ + / ) menu. See [`createComponent()`](development/runtime.md#createcomponent) to learn more.
+The components that readers can open, such as custom blocks and the modals they open. Each `id` must match the `componentId` of a component. See [`createComponent()`](development/runtime.md#createcomponent) to learn more.
 
 **Example:**
 
 ```yaml
 blocks:
   - id: example-block
-    title: Exmple Block
-    description: An example block for a GitBook Integration
+    title: Example block
+    description: An example block for a GitBook integration
+  - id: example-modal
+    title: Example modal
 ```
+
+Every block in this list also appears in the inline palette for editors.
+
+#### Components that aren't in the list
+
+If your integration has [`configurations`](#configurations) or [`secrets`](#secrets), only people who can edit the space can open a component that isn't in `blocks`. For everyone else, the component doesn't open and the response contains an error.
+
+To let readers open a modal, add it to `blocks` without `urlUnfurl`, then publish your integration again. Blocks with `urlUnfurl` only open for readers as an editor added them to the page, so a button can't open them as a modal.
+
+{% hint style="warning" %}
+Anyone who can view the page can open a component listed without `urlUnfurl`, with any `props`. Don't list components that show private data, such as a settings modal that loads data from a connected account.
+{% endhint %}
 
 ### Categories
 
@@ -201,7 +215,7 @@ All configurations accept `properties`, which are named keys used to describe th
 
 You can create as many properties as you would like, and can be of the following:
 
-**`string`**
+`string`
 
 String configurations can be used to collect user input. You can use optional keys `enum` or `completion_url` to provide a list of items from a dropdown list instead than an input.
 
@@ -225,7 +239,7 @@ string_property:
     completion_url: /completion-endpoint
 ```
 
-**`number`**
+`number`
 
 ```yaml
 number_property:
@@ -235,7 +249,7 @@ number_property:
     default: 1
 ```
 
-**`boolean`**
+`boolean`
 
 ```yaml
 boolean_property:
@@ -245,9 +259,9 @@ boolean_property:
     default: true
 ```
 
-**`button`**
+`button`
 
-Button configurations can be used if you need to set up an OAuth connection with a provider in order to use your integration. See [`createOAuthHandler()`](development/runtime.md#createoauthhandler) for more information.
+Button configurations can be used if you need to set up an OAuth connection with a provider to use your integration. See [`createOAuthHandler()`](development/runtime.md#createoauthhandler) for more information.
 
 ```yaml
 button_property:
@@ -299,7 +313,7 @@ configurations:
 
 ### Secrets
 
-A list of secrets or environment variables that your integration might need in order to function. By default, environment variables are not loaded into GitBook's Manifest file.
+A list of secrets or environment variables that your integration might need to function. By default, environment variables are not loaded into GitBook's Manifest file.
 
 We recommend using a package like [`dotenv-cli`](https://www.npmjs.com/package/dotenv-cli) to include environment variables in your integrations configuration through an `.env` file when using the `cli`.
 
