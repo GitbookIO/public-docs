@@ -28,6 +28,8 @@ Update your organization’s logo and name.
 
 [GitBook AI](../create-content/searching-your-content/gitbook-ai.md)-powered search lets members ask questions about your content in natural language. You can also enable GitBook AI for published content in your site’s [customization settings](../manage-your-site/customization/).
 
+Admins can disable all AI features for your organization by going to **Organization Settings → General** and turning off **Enable GitBook AI** under **GitBook AI features**.
+
 **Publishing**
 
 See your organization’s GitBook domain and edit its subdomain, and choose the default docs site that visitors to that domain open.
