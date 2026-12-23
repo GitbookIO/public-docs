@@ -18,3 +18,5 @@ description: ContentKit modal component
 | `submit`      | `Button`                               | Submit button.          |
 
 Open it with `@ui.modal.open`, then dispatch `@ui.modal.close` from the modal. See [actions.md](../actions.md "mention").
+
+To let readers open the modal, add its `componentId` to [`blocks`](../../../configurations.md#blocks) in your integration manifest.

@@ -58,18 +58,26 @@ export default createIntegration({
 
 `@ui.modal.open` renders the component identified by `componentId`. `@ui.modal.close` closes the modal. The close action can return data through `returnValue`.
 
-### Add the block to your manifest
+### Add the block and modal to your manifest
 
-In `gitbook-manifest.yaml`, add the block to the `blocks` list:
+In `gitbook-manifest.yaml`, add both components to the `blocks` list:
 
 ```yaml
 title: My integration
 blocks:
   - id: modal-example
     title: Modal example
+  - id: modal-content
+    title: Modal content
 ```
 
-The manifest block ID must match `componentId`.
+Each `id` must match the `componentId` of its component.
+
+If your integration has configurations or secrets, readers can't open a modal that isn't in this list. Don't add `urlUnfurl` to the modal, because that also stops readers from opening it. See [Blocks](../configurations.md#blocks) for the full rules.
+
+{% hint style="warning" %}
+Anyone who can view the page can open a modal in this list, with any `props`. Don't list modals that show private data, such as block settings: people who can edit the space can open them anyway.
+{% endhint %}
 
 ### Test the block
 

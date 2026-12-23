@@ -42,6 +42,8 @@ Opens `componentId` as an overlay modal with `props`:
 }
 ```
 
+To let readers open the modal, add its `componentId` to [`blocks`](../../configurations.md#blocks) in your integration manifest.
+
 #### `@ui.modal.close`
 
 Closes the current modal. Call this action from a modal component. It can include return data from the modal:

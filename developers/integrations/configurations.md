@@ -129,16 +129,30 @@ script: ./src/index.ts
 
 ### Blocks
 
-Component block(s) referenced by `name` to render in the ( ⌘ + / ) menu. See [`createComponent()`](development/runtime.md#createcomponent) to learn more.
+The components that readers can open, such as custom blocks and the modals they open. Each `id` must match the `componentId` of a component. See [`createComponent()`](development/runtime.md#createcomponent) to learn more.
 
 **Example:**
 
 ```yaml
 blocks:
   - id: example-block
-    title: Exmple Block
-    description: An example block for a GitBook Integration
+    title: Example block
+    description: An example block for a GitBook integration
+  - id: example-modal
+    title: Example modal
 ```
+
+Every block in this list also appears in the inline palette for editors.
+
+#### Components that aren't in the list
+
+If your integration has [`configurations`](#configurations) or [`secrets`](#secrets), only people who can edit the space can open a component that isn't in `blocks`. For everyone else, the component doesn't open and the response contains an error.
+
+To let readers open a modal, add it to `blocks` without `urlUnfurl`, then publish your integration again. Blocks with `urlUnfurl` only open for readers as an editor added them to the page, so a button can't open them as a modal.
+
+{% hint style="warning" %}
+Anyone who can view the page can open a component listed without `urlUnfurl`, with any `props`. Don't list components that show private data, such as a settings modal that loads data from a connected account.
+{% endhint %}
 
 ### Categories
 
