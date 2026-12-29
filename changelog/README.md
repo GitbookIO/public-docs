@@ -29,6 +29,47 @@ tags:
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-30" tags="new-releases,improvements,fixes" %}
+## Internal tags and categories
+
+You can now mark a [tag](../documentation/create-content/content-structure/page/tags.md) or a tag category as internal. Your team still sees it in the app, but the tag, and everything nested below it, stays hidden from readers, site search, and AI Assistant on your published docs. The setting also syncs through Git Sync and the change request content API.
+
+<!-- Image placeholder: the tag menu with the internal option turned on -->
+
+## Visibility conditions that catch mistakes
+
+On sites with [adaptive content](../documentation/publish/adaptive-content/adapting-your-content.md), GitBook now checks visibility conditions as you write them. It points out mistakes once you stop typing and offers a one-click fix. It also warns you when a condition compares a claim with a value that claim never has, shows content to visitors without claims, or reads a claim your site doesn’t have.
+
+GitBook no longer saves conditions that use text as a condition, such as `|| 'enterprise'`, or that use comma-separated lists or misspelled names, because these showed content to the wrong visitors. The API rejects them too. The visitor claims editor shows where each claim is used, and asks you to confirm before you delete or change a claim in a way that changes who sees content. Adaptive content is available on Ultimate and Sponsored sites.
+
+<!-- Image placeholder: a visibility condition with an inline warning and its suggested fix -->
+
+### Improvements
+
+* The GitHub Files integration connects through a dedicated GitHub App. GitBook reads only the repositories you select, with read-only access and tokens that expire within an hour. If you already use GitHub Files, reconnect the integration to move to the new app.
+* You can set a space’s language to German (informal), so your published docs’ interface and AI Assistant address readers with “du” instead of “Sie”.
+* In [Insights](../documentation/analytics/insights/), the Traffic report’s top pages list groups every “Page not found” view in one row that opens the broken URLs report, so you can see which URLs are broken. Pages deleted since they were read show the URL they were read at.
+* A verified email domain in your organization’s SSO settings can include its subdomains, so one domain also covers addresses such as name@team.example.com.
+* Installing GitBook in Claude from onboarding or **Developer tools** opens the verified GitBook plugin, which includes the GitBook skills.
+* The [OpenAPI](../documentation/create-content/openapi/) specification screen lists problems in a spec under its source, each linked to its line, shows your other specs beside the one you have open, and lets you choose where the generated API reference goes.
+
+### Fixes
+
+* Pasting content or pages that contain images no longer fails with a “File with same ID already exists” error, and the editor no longer crashes when you keep one side of a merge conflict while text in it is selected.
+* Changing the slug of a nested page creates an automatic redirect from its old URL again, and opening a comment on a deleted page from the Comments panel no longer shows an error.
+* In [change request](../documentation/collaborate/change-requests/) diffs, a changed Tabs block opens on the first tab with changes, and change highlights show only on the tab you’re viewing.
+* Conditional steps inside stepper blocks are kept when content is converted to and from Markdown.
+* AI Assistant on large sites with many spaces no longer rejects valid search results, so it finds answers that are in your docs.
+* Signing in with an email link finishes after two-step authentication, and email and password changes complete after you sign in again. When GitBook asks you to sign in again, it tells you which account to use instead of creating a second account.
+* [OpenAPI](../documentation/create-content/openapi/) webhook payloads appear in the Markdown version of pages and in llms-full.txt. For a specification linked to a URL, the header shows when GitBook last checked the URL, and the spec viewer keeps syntax colors on long lines.
+* When GitLab rejects a Git Sync push because of file size, Git Sync names the files over the repository’s limit and explains how to fix them, instead of showing a generic error. Language variants in the Git Sync content mapping show a single icon.
+* Site structure shows the correct URL for non-default variants of the default section, and site settings pages no longer show an empty header bar.
+* Change request previews that are missing or that you can’t access show a “not found” page instead of a server error.
+* Visitors who sign in or out with Auth0 on a share-link site with adaptive content stay on the shared link.
+* When you upgrade a site’s plan through checkout to use adaptive content, adaptive content turns on when the upgrade completes.
+* The billing API returns a 400 error instead of 500 when asked for a plan that isn’t self-serve.
+{% endupdate %}
+
 {% update date="2026-12-16" tags="new-releases,improvements,fixes" %}
 ## Auto-merge and revert change requests
 
