@@ -249,6 +249,9 @@ Every GitBook-supported extension at a glance. For the full YAML example of any 
 | `x-hideSample` | Hide a single response sample | response object |
 | `x-gitbook-prefix` | Custom auth prefix (e.g. `Token`); not allowed on `http` schemes | security scheme |
 | `x-gitbook-token-placeholder` | Default token placeholder shown in the runner | security scheme |
+| `x-gitbook-prefill` | Fill in credentials or a server from a visitor claim, for example `{{ visitor.claims.apiToken }}` (needs adaptive content) | security scheme, server, or server variable |
+| `x-gitbook-mcp` | Show a badge on operations that your MCP server exposes | operation |
+| `x-gitbook-mcp-url` | MCP server URL that readers copy from the badge | root, path, or operation (most specific wins) |
 
 Two display extensions worth highlighting because they take a root default that operations can opt out of:
 

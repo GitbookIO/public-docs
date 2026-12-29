@@ -376,3 +376,120 @@ paths:
 {% endcode %}
 
 </details>
+
+<details>
+
+<summary><code>x-hideSample</code></summary>
+
+Hide a response from the response samples.
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+paths:
+  /example:
+    get:
+      summary: Example summary
+      operationId: examplePath
+      responses:
+        '200':
+          description: OK
+          x-hideSample: true
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-mcp | x-gitbook-mcp-url</code></summary>
+
+Show an **Available in MCP** badge on an operation that your Model Context Protocol (MCP) server exposes as a tool.
+
+If you add the URL of your server with `x-gitbook-mcp-url`, readers can copy it from the badge. You can set the URL at the root, on a path, or on an operation. GitBook uses the most specific value.
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+x-gitbook-mcp-url: https://mcp.example.com/mcp
+paths:
+  /example:
+    get:
+      summary: Example summary
+      operationId: examplePath
+      x-gitbook-mcp: true
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-prefix</code></summary>
+
+Set the prefix that code samples add before the token of a security scheme, such as `Token` instead of `Bearer`.
+
+`http` security schemes don’t support this extension.
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: Authorization
+      x-gitbook-prefix: Token
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-token-placeholder</code></summary>
+
+Set the token that code samples and the testing window show by default.
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: Authorization
+      x-gitbook-token-placeholder: YOUR_API_TOKEN
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-prefill</code></summary>
+
+Fill in a visitor’s own credentials or server in the testing window and in code samples. Add it to a security scheme, a server, or a server variable. It needs [adaptive content](../../publish/adaptive-content/).
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      x-gitbook-prefill: '{{ visitor.claims.apiToken }}'
+```
+{% endcode %}
+
+Read more in [Configuring the “Test it” button](guides/configuring-the-test-it-button.md#prefill-credentials-for-signed-in-visitors).
+
+</details>
