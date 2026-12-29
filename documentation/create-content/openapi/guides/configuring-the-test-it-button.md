@@ -131,7 +131,7 @@ components:
 * `http` with the `bearer` scheme, with the token as the value.
 * `http` with the `basic` scheme, with `username:password` as the value.
 
-You can also add it to a server or to a server variable, for example to fill in the visitor’s own instance:
+You can also add `x-gitbook-prefill` to a server or to a server variable, for example to fill in the visitor’s own instance:
 
 {% code title="openapi.yaml" %}
 ```yaml

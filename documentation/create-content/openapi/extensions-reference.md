@@ -381,7 +381,7 @@ paths:
 
 <summary><code>x-hideSample</code></summary>
 
-Hide a response from the response samples.
+Add `x-hideSample: true` to a response to hide it from the response samples:
 
 {% code title="openapi.yaml" %}
 ```yaml
@@ -405,9 +405,7 @@ paths:
 
 <summary><code>x-gitbook-mcp | x-gitbook-mcp-url</code></summary>
 
-Show an **Available in MCP** badge on an operation that your Model Context Protocol (MCP) server exposes as a tool.
-
-If you add the URL of your server with `x-gitbook-mcp-url`, readers can copy it from the badge. You can set the URL at the root, on a path, or on an operation. GitBook uses the most specific value.
+Show an **Available in MCP** badge on an operation that your Model Context Protocol (MCP) server exposes as a tool. If you add the URL of your server with `x-gitbook-mcp-url`, readers can copy it from the badge:
 
 {% code title="openapi.yaml" %}
 ```yaml
@@ -423,15 +421,15 @@ paths:
 ```
 {% endcode %}
 
+You can set `x-gitbook-mcp-url` at the root, on a path, or on an operation. GitBook uses the most specific value.
+
 </details>
 
 <details>
 
 <summary><code>x-gitbook-prefix</code></summary>
 
-Set the prefix that code samples add before the token of a security scheme, such as `Token` instead of `Bearer`.
-
-`http` security schemes don’t support this extension.
+Set the prefix that code samples add before the token of a security scheme, such as `Token` instead of `Bearer`:
 
 {% code title="openapi.yaml" %}
 ```yaml
@@ -447,13 +445,15 @@ components:
 ```
 {% endcode %}
 
+`http` security schemes don’t support `x-gitbook-prefix`.
+
 </details>
 
 <details>
 
 <summary><code>x-gitbook-token-placeholder</code></summary>
 
-Set the token that code samples and the testing window show by default.
+Set the token that code samples and the testing window show by default:
 
 {% code title="openapi.yaml" %}
 ```yaml
@@ -475,7 +475,7 @@ components:
 
 <summary><code>x-gitbook-prefill</code></summary>
 
-Fill in a visitor’s own credentials or server in the testing window and in code samples. Add it to a security scheme, a server, or a server variable. It needs [adaptive content](../../publish/adaptive-content/).
+Fill in a visitor’s own credentials or server in the testing window and in code samples. Your site must use [adaptive content](../../publish/adaptive-content/). Add `x-gitbook-prefill` to a security scheme, a server, or a server variable:
 
 {% code title="openapi.yaml" %}
 ```yaml
