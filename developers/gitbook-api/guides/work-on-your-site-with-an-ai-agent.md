@@ -16,13 +16,21 @@ You need:
 
 ### Install the GitBook skills
 
-From the repository where you work with your agent, run:
+In Claude Code 2.1.275 or later, enter the following command to install the GitBook plugin:
+
+```text
+/plugin install gitbook --marketplace GitbookIO/gitbook-skills
+```
+
+The plugin installs the GitBook skills and the GitBook MCP server.
+
+If you use Claude Code earlier than 2.1.275 or another assistant, run the following command from the repository where you work with your agent:
 
 ```bash
 npx skills add GitbookIO/gitbook-skills
 ```
 
-The installed skills give your agent GitBook-specific instructions.
+The installed skills give your agent GitBook-specific instructions. If you installed the skills under their previous names, see [how to replace skills with previous names](../../../documentation/docs-as-code/ai-coding-assistants-and-skillmd.md#replace-skills-with-previous-names).
 
 See the [GitBook skills repository](https://github.com/GitbookIO/gitbook-skills) for available skills.
 

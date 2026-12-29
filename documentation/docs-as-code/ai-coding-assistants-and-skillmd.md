@@ -18,19 +18,35 @@ This fits well with [Git Sync](git-sync/) workflows — make changes in your rep
 Prefer writing in the GitBook editor? Use [GitBook Agent](../gitbook-agent/overview.md) to draft, rewrite, review, and translate content without leaving GitBook.
 {% endhint %}
 
-## Add GitBook skills to your AI agent
+## Install the GitBook plugin
 
-Use this option when your AI coding assistant supports package-based skills.
+We recommend the GitBook plugin because it adds both the skills and the GitBook MCP server.
 
 {% stepper %}
 {% step %}
-### Connect GitBook MCP
+### Add the plugin to Claude Code
 
-Skills that only edit files, such as `write-docs`, don’t need GitBook authentication. Skills that talk to GitBook — including `configure-site`, `write-openapi`, `cr-create`, and `cr-review` — should use the [GitBook MCP](gitbook-mcp.md) connection, which signs in with OAuth in the browser.
+In Claude Code 2.1.275 or later, enter the following command:
 
-A personal access token from your [developer settings](https://app.gitbook.com/account/developer) is only needed if you’re calling the REST API directly. `cr-create` and `cr-review` use the REST API, so they need a token. `configure-site` and `write-openapi` prefer MCP first, and fall back to a token when MCP isn’t connected.
+```text
+/plugin install gitbook --marketplace GitbookIO/gitbook-skills
+```
+
+The plugin installs all GitBook skills, which appear in Claude Code with names such as `gitbook:gitbook-write-docs`.
 {% endstep %}
 
+{% step %}
+### Sign in to GitBook
+
+The plugin connects to GitBook through [GitBook MCP](gitbook-mcp.md), so you don’t need to add the MCP server separately. If a skill needs access to GitBook, sign in when Claude Code prompts you, or enter `/mcp` in Claude Code and select GitBook.
+{% endstep %}
+{% endstepper %}
+
+## Install skills in other assistants
+
+If you use Grok Build, Codex, or another assistant that supports package-based skills, install the skills with the `skills` CLI.
+
+{% stepper %}
 {% step %}
 ### Install GitBook skills
 
@@ -44,7 +60,19 @@ npx -y skills add GitbookIO/gitbook-skills -y
 
 Without both `-y` flags, the installer waits for input.
 {% endstep %}
+
+{% step %}
+### Connect GitBook MCP
+
+Skills that only edit files, such as `gitbook-write-docs`, don’t need GitBook authentication. Skills that talk to GitBook — including `gitbook-configure-site`, `gitbook-write-openapi`, `gitbook-cr-create`, and `gitbook-cr-review` — should use the [GitBook MCP](gitbook-mcp.md) connection, which signs in with OAuth in the browser.
+
+A personal access token from your [developer settings](https://app.gitbook.com/account/developer) is only needed if you’re calling the REST API directly. `gitbook-cr-create` and `gitbook-cr-review` use the REST API, so they need a token. `gitbook-configure-site` and `gitbook-write-openapi` prefer MCP first, and fall back to a token when MCP isn’t connected.
+{% endstep %}
 {% endstepper %}
+
+## Replace skills with previous names
+
+All GitBook skills have the `gitbook-` prefix, for example `gitbook-write-docs`. If you installed the previous names with `npx skills add`, remove those old copies with `npx skills remove`, followed by the names of the skills you installed. Then install the [GitBook plugin](ai-coding-assistants-and-skillmd.md#install-the-gitbook-plugin) or [reinstall the skills](ai-coding-assistants-and-skillmd.md#install-skills-in-other-assistants). If you installed the skills globally, add `--global` to the removal and reinstallation commands.
 
 ## Add GitBook skills locally
 
@@ -54,11 +82,11 @@ Download GitBook’s skills if your assistant doesn’t support package-based sk
 {% step %}
 ### Download GitBook skills
 
-Install GitBook skills with `npx -y skills add GitbookIO/gitbook-skills -y` when your assistant supports it.
+If your assistant supports plugins or package-based skills, [install the GitBook plugin](ai-coding-assistants-and-skillmd.md#install-the-gitbook-plugin) or [install the skills with the `skills` CLI](ai-coding-assistants-and-skillmd.md#install-skills-in-other-assistants) instead.
 
 To copy the files to your project manually, get them from the [`gitbook-skills`](https://github.com/GitbookIO/gitbook-skills) repository.
 
-<table><thead><tr><th width="156.67578125" valign="top">Skill</th><th width="455.33203125" valign="top">Description</th><th valign="top">Download</th></tr></thead><tbody><tr><td valign="top"><code>write-docs</code></td><td valign="top">Author and edit GitBook-flavored Markdown pages.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/write-docs">GitHub</a><br></td></tr><tr><td valign="top"><code>configure-site</code></td><td valign="top">Create and configure GitBook sites end-to-end via the REST API.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/configure-site">GitHub</a><br></td></tr><tr><td valign="top"><code>write-openapi</code></td><td valign="top">Author and publish OpenAPI reference docs in GitBook.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/write-openapi">GitHub</a></td></tr><tr><td valign="top"><code>cr-create</code></td><td valign="top">Drive a GitBook docs review flow via the REST API — create a change request, push content, request review, and fix comments.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/cr-create">GitHub</a></td></tr><tr><td valign="top"><code>cr-review</code></td><td valign="top">Review GitBook change requests via the REST API — discover CRs, summarize changes, comment, approve, or request changes.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/cr-review">GitHub</a></td></tr><tr><td valign="top"><code>build-integration</code></td><td valign="top">Build, develop, and publish GitBook integrations — custom blocks, ContentKit UI, events, and OAuth.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/build-integration">GitHub</a></td></tr></tbody></table>
+<table><thead><tr><th width="156.67578125" valign="top">Skill</th><th width="455.33203125" valign="top">Description</th><th valign="top">Download</th></tr></thead><tbody><tr><td valign="top"><code>gitbook-write-docs</code></td><td valign="top">Author and edit GitBook-flavored Markdown pages.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-write-docs">GitHub</a><br></td></tr><tr><td valign="top"><code>gitbook-configure-site</code></td><td valign="top">Create and configure GitBook sites end-to-end via the REST API.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-configure-site">GitHub</a><br></td></tr><tr><td valign="top"><code>gitbook-write-openapi</code></td><td valign="top">Author and publish OpenAPI reference docs in GitBook.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-write-openapi">GitHub</a></td></tr><tr><td valign="top"><code>gitbook-cr-create</code></td><td valign="top">Drive a GitBook docs review flow via the REST API — create a change request, push content, request review, and fix comments.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-cr-create">GitHub</a></td></tr><tr><td valign="top"><code>gitbook-cr-review</code></td><td valign="top">Review GitBook change requests via the REST API — discover CRs, summarize changes, comment, approve, or request changes.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-cr-review">GitHub</a></td></tr><tr><td valign="top"><code>gitbook-build-integration</code></td><td valign="top">Build, develop, and publish GitBook integrations — custom blocks, ContentKit UI, events, and OAuth.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-build-integration">GitHub</a></td></tr><tr><td valign="top"><code>gitbook-document-code-change</code></td><td valign="top">Find and update every docs page affected by a change in your product’s code.</td><td valign="top"><a href="https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-document-code-change">gitbook-document-code-change on GitHub</a></td></tr></tbody></table>
 
 {% hint style="warning" %}
 Remember to update your local skills as GitBook adds new features.
@@ -109,7 +137,7 @@ Using the GitBook skills, set up an API reference section in my docs from my Ope
 
 The skills in the [gitbook-skills](https://github.com/GitbookIO/gitbook-skills) repository give your AI coding assistant the context it needs to create, edit, and format GitBook content correctly.
 
-`write-docs` includes:
+`gitbook-write-docs` includes:
 
 * A complete syntax reference for custom blocks.
 * Configuration file formats, including `.gitbook.yaml`, `SUMMARY.md`, and `.gitbook/vars.yaml`.
@@ -175,11 +203,11 @@ Always review the output in GitBook before you commit it.
 
 <summary>Do I still need an access token?</summary>
 
-Connect [GitBook MCP](gitbook-mcp.md) and sign in with OAuth when a skill needs to talk to GitBook. That covers most of `configure-site` and `write-openapi`.
+Connect [GitBook MCP](gitbook-mcp.md) and sign in with OAuth when a skill needs to talk to GitBook. That covers most of `gitbook-configure-site` and `gitbook-write-openapi`.
 
-You need a personal access token when a skill calls the REST API directly, including `cr-create` and `cr-review`, or when MCP isn’t connected. You can create one in your [developer settings](https://app.gitbook.com/account/developer).
+You need a personal access token when a skill calls the REST API directly, including `gitbook-cr-create` and `gitbook-cr-review`, or when MCP isn’t connected. You can create one in your [developer settings](https://app.gitbook.com/account/developer).
 
-If you’re only editing files locally with `write-docs`, you don’t need a token or an MCP connection.
+If you’re only editing files locally with `gitbook-write-docs`, you don’t need a token or an MCP connection.
 
 </details>
 
@@ -187,7 +215,7 @@ If you’re only editing files locally with `write-docs`, you don’t need a tok
 
 <summary>What if the skill seems outdated?</summary>
 
-Update the installed skills, or point your assistant back to the GitHub source.
+Update the installed skills, or point your assistant back to the GitHub source. If your skills don’t have the `gitbook-` prefix, [follow the migration instructions for GitBook skills](ai-coding-assistants-and-skillmd.md#replace-skills-with-previous-names).
 
 If your team copied parts of a skill into custom rules, update those too.
 
