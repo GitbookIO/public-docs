@@ -161,7 +161,7 @@ To connect GitHub Issues, use credentials with read access to issues.
 
 GitBook indexes resolved Linear issues. To connect Linear, enter a Linear API key with permission to read issues.
 
-Linear connections are available on Ultimate and Sponsored sites and need GitBook AI to be turned on.
+Linear connections are available on Premium, Ultimate, and Sponsored sites and need GitBook AI to be turned on.
 
 #### Data stored for these connectors
 

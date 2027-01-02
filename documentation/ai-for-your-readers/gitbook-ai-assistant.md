@@ -61,7 +61,7 @@ If you’re embedding the Assistant in your product, you can also dynamically se
 
 Under **Appearance**, set **Placement** to choose where readers reach the Assistant:
 
-* **Chat** (default): AI Assistant Chat, the full chat experience in its own sidebar. Available on Ultimate site plans.
+* **Chat** (default): AI Assistant Chat, the full chat experience in its own sidebar. Available on Premium and Ultimate site plans.
 * **Ask**: AI Assistant Ask, one question answered in your search bar. Available on Premium and Ultimate site plans.
 
 {% hint style="info" %}

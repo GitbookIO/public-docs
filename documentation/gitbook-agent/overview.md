@@ -97,7 +97,7 @@ GitBook Agent does not use your data to train AI models. We share the informatio
 
 <summary>How much does GitBook Agent cost?</summary>
 
-GitBook Agent is free for all plans while in beta. If you’re not on Pro and not on a trial, free usage includes 10 messages per week.
+GitBook Agent is free for all plans while in beta. On the Free plan, outside a trial, usage includes 10 messages per week.
 
 [Translations](translations.md) are priced separately as a monthly add-on. Visit [the pricing section](translations.md#pricing) to find out more.
 

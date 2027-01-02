@@ -11,7 +11,7 @@ tags:
 # Broken links
 
 {% hint style="info" %}
-Broken links is in beta and available on the Ultimate site plan.
+Broken links is in beta and available on Premium and Ultimate site plans. Automatic fixes are available on the Ultimate site plan.
 {% endhint %}
 
 Broken links finds the URLs on your published site that visitors are reaching but that no longer exist. For each broken URL, GitBook works out which page the visitor was most likely looking for and suggests a redirect you can enable in one click, so visitors stop landing on 404 pages.
