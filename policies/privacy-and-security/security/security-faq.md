@@ -1,7 +1,3 @@
----
-description: Answers to common questions about GitBook hosting, encryption, authentication, and data processing
----
-
 # Security FAQ
 
 ## What is GitBook?

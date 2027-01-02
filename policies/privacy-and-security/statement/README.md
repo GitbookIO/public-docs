@@ -1,7 +1,3 @@
----
-description: What personal information GitBook collects, why we collect it, and how we handle it
----
-
 # Privacy Statement
 
 Effective date: **May 15, 2022**

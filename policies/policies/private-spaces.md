@@ -1,7 +1,3 @@
----
-description: How GitBook treats the content of private spaces, covering control, confidentiality, access, and exclusions
----
-
 # Private Spaces
 
 #### 1. Control of Private Spaces.
