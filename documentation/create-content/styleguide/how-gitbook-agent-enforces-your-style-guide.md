@@ -69,6 +69,16 @@ If your site has no style guide, the Agent doesn’t review for style. On change
 
 ## Style guides and custom instructions
 
-Custom instructions are short, site-specific directions for GitBook Agent. A style guide is a full, shared set of writing rules. The Agent uses both, and if they conflict, the style guide wins.
+Custom instructions are short directions for GitBook Agent. You can add them for your whole organization and for each site. A style guide is a full, shared set of writing rules. The Agent uses all of them, and if they conflict, the style guide wins.
 
-Put the writing rules you want enforced in your style guide. Use custom instructions for other directions, such as how to add links or which block types to avoid.
+| Where you add it | Applies to | Use it for |
+| --- | --- | --- |
+| Style guide | The site it’s set up on | Writing rules you want enforced and flagged in reviews. |
+| Organization instructions | Every site in your organization | Context for all your docs, such as product names and your audience. |
+| Site instructions | One site | Directions for that site, such as how to add links or which block types to avoid. |
+
+The Agent reads your organization instructions first, then the site’s, then the style guide. It follows all three when it writes or edits content for the site, including in the change requests it opens on its own.
+
+Put the writing rules you want enforced in your style guide, and keep them out of your custom instructions. The Agent reviews for style only against the style guide.
+
+To add custom instructions, see [Add a style guide and custom instructions](../../gitbook-agent/overview.md#add-a-style-guide-and-custom-instructions).

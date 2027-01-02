@@ -202,6 +202,31 @@ Click **Add configuration**. In the **Choose a role** dialog, pick the role the 
 * **Collaborator**: work with your team to maintain docs and suggest improvements. This is the default for GitHub.
 {% endstep %}
 {% endstepper %}
+
+#### Draft change requests from pull requests
+
+A GitHub channel with the **Collaborator** role can draft a change request on its own when a pull request changes what your readers see or do. Set this with **Pull request trigger** in the channel’s configuration:
+
+| Pull request trigger | What GitBook Agent does |
+| --- | --- |
+| **Mentions only (default)** | Acts only when someone mentions `@GitBook` in the pull request. |
+| **When a pull request is merged** | Reads each pull request when it merges into the default branch. |
+| **When a pull request is ready for review** | Reads each pull request when it’s opened for review, and skips drafts. |
+
+With either automatic trigger, GitBook Agent reads the changed files and compares them with your docs:
+
+* If the docs need updating, it drafts a change request and comments on the pull request with a link to it. The pull request is attached to the change request as a link.
+* If the docs already match, or the change doesn’t affect readers, it reacts to the pull request with a thumbs-up and doesn’t comment.
+
+GitBook Agent follows your [style guide and custom instructions](overview.md#add-a-style-guide-and-custom-instructions) when it writes the draft. Review each change request before you merge it. A merged pull request doesn’t always mean the feature is live for your customers.
+
+Automatic triggers skip pull requests opened by bots and pull requests that target a branch other than the default one. To skip more, add labels under **Skip labels**. GitBook Agent ignores any pull request with one of those labels. Label matching isn’t case-sensitive.
+
+GitBook Agent reads up to 1,000 changed files in a pull request.
+
+{% hint style="info" %}
+If the configuration shows **GitHub App update required**, approve the updated permissions in GitHub. Mentions keep working until you do.
+{% endhint %}
 {% endtab %}
 
 {% tab title="Linear" %}

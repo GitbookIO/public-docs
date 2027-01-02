@@ -64,12 +64,15 @@ As your docs evolve with your product, your customers get the right information 
 
 ### Add a style guide and custom instructions
 
-You can configure GitBook Agent with your team’s style guide and with site-specific instructions. GitBook Agent uses both whenever it creates or edits content for that site. If they conflict, the style guide wins.
+You can configure GitBook Agent with your team’s style guide and with custom instructions for your organization and for each site. GitBook Agent uses all of them whenever it creates or edits content for that site. If they conflict, the style guide wins.
 
 * **Style guide:** click **Style guide** in your site’s sidebar, then click **Set up**. Put the writing rules you want GitBook Agent to enforce here. For details, see [Style guide](../create-content/styleguide/).
-* **Custom instructions:** open your site’s **Settings → Agents** and add your instructions in the custom instructions field. Use them for site-specific directions, such as how to add links or which block types to avoid.
+* **Organization instructions:** open your organization settings, open **GitBook Agent**, and add your instructions under **Custom instructions**. GitBook Agent applies them to every site in the organization. Use them for context that applies to all your docs, such as your product names and audience.
+* **Site instructions:** open your site’s **Settings → Agents** and add your instructions in the custom instructions field. GitBook Agent follows them together with your organization’s. Use them for directions that only apply to that site, such as how to add links or which block types to avoid.
 
-You can also open the **Agents** settings from a change request. Open GitBook Agent, then open **Conversation options** and click **Configure GitBook Agent** <picture><source srcset="../.gitbook/assets/25_01_10_settings_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/25_01_10_settings_icon_light.svg" alt=""></picture>.
+To decide which rule goes where, see [Style guides and custom instructions](../create-content/styleguide/how-gitbook-agent-enforces-your-style-guide.md#style-guides-and-custom-instructions).
+
+You can also open the site’s **Agents** settings from a change request. Open GitBook Agent, then open **Conversation options** and click **Configure GitBook Agent** <picture><source srcset="../.gitbook/assets/25_01_10_settings_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/25_01_10_settings_icon_light.svg" alt=""></picture>.
 
 #### Custom instructions example
 
