@@ -75,7 +75,7 @@ After bootstrapping your integration, you’re ready to open your integration in
 {% step %}
 ### Develop your integration locally
 
-In order to [develop your integration](development/) on your local machine, you’ll first need to publish your integration. In the root of your integration, run:
+To [develop your integration](development/) on your local machine, you’ll first need to publish your integration. In the root of your integration, run:
 
 If you use an AI coding assistant, add GitBook’s [`gitbook-build-integration`](https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-build-integration) skill. It gives your assistant integration-specific guidance.
 
