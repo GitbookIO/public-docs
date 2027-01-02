@@ -10,7 +10,7 @@ description: Definitions of the terms used in the GitBook app and documentation
 
 **Add new:** The button/menu at the bottom of a section’s table of contents that lets you add new content to your section. Also used to refer to the **+** button next to the **Docs sites** header in the sidebar, which you can click to create a new site.
 
-**Ask or search:** The search tool for content in GitBook. You can click at the top of the sidebar to open it, or press **⌘ + K**. You can type a keyword for a standard search, or ask a question using GitBook AI, which will summarize a result based on your content.
+**Ask or search:** The search tool for content in GitBook. You can click at the top of the sidebar to open it, or press **Cmd + K**. You can type a keyword for a standard search, or ask a question using GitBook AI, which will summarize a result based on your content.
 
 **audience settings:** The settings that decide who can access a published docs site. See [publish-a-docs-site](../publish/publish-a-docs-site/ "mention") for more information about the options in the **Audience settings menu**.
 
@@ -70,7 +70,7 @@ description: Definitions of the terms used in the GitBook app and documentation
 
 **live edits:** The ability to make changes to a live version of a document, without creating a change request. This is the default option for unpublished GitBook sections.
 
-**locked live edits:** When you lock live edits, people will need to create a change request in order to make changes to a document in GitBook. This helps avoid mistakes and maintain good working practices for important documents. You can lock live edits for any section — and it is automatically enabled for published sections.
+**locked live edits:** When you lock live edits, people will need to create a change request to make changes to a document in GitBook. This helps avoid mistakes and maintain good working practices for important documents. You can lock live edits for any section — and it is automatically enabled for published sections.
 
 ### **M**
 

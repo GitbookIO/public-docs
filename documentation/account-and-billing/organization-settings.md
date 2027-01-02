@@ -138,7 +138,7 @@ Admins can require members to use two-step authentication. Members who haven’t
 
 **Identity providers**
 
-If you’re on the Enterprise plan, click **Add identity provider** to configure SAML single sign-on with your preferred identity provider. Use **Enforce SSO login** to require members to sign in through it. [Contact sales](mailto:sales@gitbook.com) to upgrade to Enterprise.
+If you’re on the Enterprise plan, click **Add identity provider** to configure SAML single sign-on with your preferred identity provider. Turn on **Enforce SSO login** so that members must sign in through it. [Contact sales](mailto:sales@gitbook.com) to upgrade to Enterprise.
 
 </details>
 
