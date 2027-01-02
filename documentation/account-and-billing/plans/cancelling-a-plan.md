@@ -1,5 +1,5 @@
 ---
-description: Cancel a GitBook subscription, renew a cancelled plan, and learn what happens when a subscription lapses
+description: Cancel a GitBook subscription, renew a canceled plan, and learn what happens when a subscription lapses
 ---
 
 # Subscription cancellations
