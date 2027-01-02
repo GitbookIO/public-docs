@@ -29,6 +29,54 @@ tags:
 # Product updates
 
 {% updates format="full" %}
+{% update date="2026-12-30" tags="new-releases,improvements,fixes" %}
+## Keep tags internal
+
+You can mark a [tag or category](../documentation/create-content/content-structure/page/tags.md) as internal to keep it out of your published docs. Your team can still see it in the app, but readers, site search, and AI Assistant can’t see it or anything nested below it.
+
+Internal settings also sync through Git Sync and the change request content API.
+
+## Catch visibility condition mistakes
+
+GitBook checks [adaptive content](../documentation/publish/adaptive-content/adapting-your-content.md) conditions as you write, helping you avoid showing content to the wrong visitors. It highlights mistakes when you stop typing and offers a one-click fix. It also warns about impossible claim values, conditions that show content to visitors without claims, and claims your site doesn’t have.
+
+GitBook and the API reject invalid conditions, including text used as a condition, such as `|| 'enterprise'`, comma-separated lists, and misspelled names. The visitor claims editor shows where each claim is used and asks for confirmation before changes or deletion affect who sees content.
+
+Adaptive content is available on Ultimate and Sponsored sites.
+
+### Improvements
+
+This release includes the following improvements:
+
+* GitHub Files connects through a dedicated GitHub App, with read-only access to selected repositories and tokens that expire within one hour. If you already use the integration, reconnect it to use the app.
+* Set a space’s language to German (informal) to address readers with “du” instead of “Sie” in the published interface and AI Assistant.
+* The [Insights](../documentation/analytics/insights/) Traffic report groups “Page not found” views into one row linking to the broken URLs report. Deleted pages show the URL visitors viewed.
+* Verified email domains in organization SSO settings can include subdomains, covering addresses such as `name@team.example.com`.
+* Installing GitBook in Claude from onboarding or Developer tools opens the verified GitBook plugin, including GitBook skills.
+* The [OpenAPI specification](../documentation/create-content/openapi/) screen lists spec problems with links to their lines, shows your other specs, and lets you choose where to add the generated API reference.
+
+### Fixes
+
+This release includes the following fixes:
+
+* Pasting content or pages with images no longer fails with a “File with same ID already exists” error.
+* The editor no longer crashes when you keep one side of a merge conflict while its text is selected.
+* Changing a nested page’s slug creates a redirect from its old URL again.
+* Opening a deleted page’s comment from the Comments panel no longer shows an error.
+* In change request diffs, changed tabs blocks open on the first changed tab. Highlights appear only on the tab you’re viewing.
+* Conditional steps in stepper blocks survive conversion to and from Markdown.
+* AI Assistant on large sites no longer rejects valid search results, so it can find answers in your docs.
+* Email-link sign-in completes after two-step authentication. Email and password changes complete after you sign in again.
+* When GitBook asks you to sign in again, it identifies the account to use instead of creating a second account.
+* OpenAPI webhook payloads appear in Markdown pages and `llms-full.txt`. URL-linked specifications show when GitBook last checked the URL, and the spec viewer keeps syntax colors on long lines.
+* When GitLab rejects a Git Sync push over the file size limit, Git Sync names the affected files and explains how to fix them. Language variants in the Git Sync content mapping show one icon.
+* Site structure shows the correct URL for non-default variants of the default section. Site settings pages no longer show an empty header bar.
+* Missing or inaccessible change request previews show a “not found” page instead of a server error.
+* Visitors signing in or out with Auth0 on a share-link site with adaptive content stay on the shared link.
+* Upgrading a site’s plan through checkout to use adaptive content turns it on when the upgrade completes.
+* The billing API returns a `400` error instead of `500` for a plan that isn’t self-serve.
+{% endupdate %}
+
 {% update date="2026-12-23" tags="new-releases,improvements,fixes" %}
 ## Site customization, reorganized
 
