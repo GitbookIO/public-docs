@@ -5,8 +5,8 @@
 
 ## Get started <a href="#getting-started" id="getting-started"></a>
 
-* [Quickstart](getting-started/quickstart.md)
 * [LLM-ready docs](getting-started/llm-ready-docs.md)
+* [Quickstart](getting-started/quickstart.md)
 * [Import and migrate to GitBook](getting-started/import.md)
 
 ## Create content
