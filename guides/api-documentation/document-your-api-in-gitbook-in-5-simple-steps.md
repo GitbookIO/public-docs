@@ -196,7 +196,7 @@ Adding this Markdown to your operation’s description will add a tab block to t
 
 #### Add custom code samples
 
-You can also add custom code samples directly in your OpenAPI specification. You can use `x-code-samples` to add language specific code samples that render in your API methods.
+You can also add custom code samples directly in your OpenAPI specification. You can use `x-codeSamples` to add language-specific code samples that render in your API methods. Read [Adding custom code samples](../../documentation/create-content/openapi/guides/adding-custom-code-samples.md) for more details.
 
 ```yaml
 paths:
@@ -204,7 +204,7 @@ paths:
     get:
       summary: List Users
       operationId: listUsers
-      x-code-samples:
+      x-codeSamples:
         - lang: JavaScript
           source: |
             fetch('https://api.example.com/users')
