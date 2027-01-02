@@ -4,7 +4,7 @@ description: The complete reference of OpenAPI extensions supported by GitBook
 
 # Extensions reference
 
-You can enhance your OpenAPI specification using extensions—custom fields that start with the `x-` prefix. These extensions let you add extra information and tailor your API documentation to suit different needs.
+You can enhance your OpenAPI specification using extensions — custom fields that start with the `x-` prefix. These extensions let you add extra information and tailor your API documentation to suit different needs.
 
 GitBook allows you to adjust how your API looks and works on your published site through a range of different extensions you can add to your OpenAPI spec.
 
@@ -74,7 +74,7 @@ tags:
 Add hierarchy to tags to organize your pages in GitBook.
 
 {% hint style="warning" %}
-`parent` is the official property name in OpenAPI 3.2+. If using OpenAPI versions prior to 3.2 (3.0.x, 3.1.x), use `x-parent` instead.
+`parent` is the official property name in OpenAPI 3.2+. If using OpenAPI versions before 3.2 (3.0.x, 3.1.x), use `x-parent` instead.
 {% endhint %}
 
 {% code title="openapi.yaml" %}
@@ -374,5 +374,122 @@ paths:
       x-deprecated-sunset: 2030-12-05
 ```
 {% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-hideSample</code></summary>
+
+Add `x-hideSample: true` to a response to hide it from the response samples:
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+paths:
+  /example:
+    get:
+      summary: Example summary
+      operationId: examplePath
+      responses:
+        '200':
+          description: OK
+          x-hideSample: true
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-mcp | x-gitbook-mcp-url</code></summary>
+
+Show an **Available in MCP** badge on an operation that your Model Context Protocol (MCP) server exposes as a tool. If you add the URL of your server with `x-gitbook-mcp-url`, readers can copy it from the badge:
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+x-gitbook-mcp-url: https://mcp.example.com/mcp
+paths:
+  /example:
+    get:
+      summary: Example summary
+      operationId: examplePath
+      x-gitbook-mcp: true
+```
+{% endcode %}
+
+You can set `x-gitbook-mcp-url` at the root, on a path, or on an operation. GitBook uses the most specific value.
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-prefix</code></summary>
+
+Set the prefix that code samples add before the token of a security scheme, such as `Token` instead of `Bearer`:
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: Authorization
+      x-gitbook-prefix: Token
+```
+{% endcode %}
+
+`http` security schemes don’t support `x-gitbook-prefix`.
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-token-placeholder</code></summary>
+
+Set the token that code samples and the testing window show by default:
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+components:
+  securitySchemes:
+    apiKey:
+      type: apiKey
+      in: header
+      name: Authorization
+      x-gitbook-token-placeholder: YOUR_API_TOKEN
+```
+{% endcode %}
+
+</details>
+
+<details>
+
+<summary><code>x-gitbook-prefill</code></summary>
+
+Fill in a visitor’s own credentials or server in the testing window and in code samples. Your site must use [adaptive content](../../publish/adaptive-content/). Add `x-gitbook-prefill` to a security scheme, a server, or a server variable:
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0'
+info: ...
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      x-gitbook-prefill: '{{ visitor.claims.apiToken }}'
+```
+{% endcode %}
+
+Read more in [Configuring the “Test it” button](guides/configuring-the-test-it-button.md#prefill-credentials-for-signed-in-visitors).
 
 </details>

@@ -40,6 +40,26 @@ Optionally specify when support ends by including `x-deprecated-sunset`:
 </strong><strong>      x-deprecated-sunset: 2030-12-05
 </strong></code></pre>
 
+### Showing that an operation is available in MCP
+
+If your Model Context Protocol (MCP) server exposes an operation as a tool, add `x-gitbook-mcp: true` to show an **Available in MCP** badge on it. To let readers copy the URL of your server from the badge, add `x-gitbook-mcp-url` too:
+
+<pre class="language-yaml" data-title="openapi.yaml"><code class="lang-yaml"># The server for every operation
+<strong>x-gitbook-mcp-url: https://mcp.example.com/mcp
+</strong>
+paths:
+  /pet:
+    put:
+      operationId: updatePet
+<strong>      x-gitbook-mcp: true
+</strong></code></pre>
+
+You can set `x-gitbook-mcp-url` at the root, on a path, or on an operation. GitBook uses the most specific value.
+
+{% hint style="info" %}
+The badge is a label. It doesn’t add the operation to an MCP server.
+{% endhint %}
+
 ### Hiding an operation from the API reference
 
 To hide an operation from your API reference, add the `x-internal: true` or `x-gitbook-ignore: true` attribute.

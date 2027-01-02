@@ -109,6 +109,47 @@ paths:
 {% endtab %}
 {% endtabs %}
 
+### Prefill credentials for signed-in visitors
+
+If your site uses [adaptive content](../../../publish/adaptive-content/), you can fill in each visitor’s own credentials in the testing window and in the code samples. Add `x-gitbook-prefill` to a security scheme, with an expression that reads a visitor claim:
+
+{% code title="openapi.yaml" %}
+```yaml
+openapi: '3.0.3'
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      x-gitbook-prefill: '{{ visitor.claims.apiToken }}'
+```
+{% endcode %}
+
+`x-gitbook-prefill` works with these security schemes:
+
+* `apiKey`, with the key as the value.
+* `http` with the `bearer` scheme, with the token as the value.
+* `http` with the `basic` scheme, with `username:password` as the value.
+
+You can also add `x-gitbook-prefill` to a server or to a server variable, for example to fill in the visitor’s own instance:
+
+{% code title="openapi.yaml" %}
+```yaml
+servers:
+  - url: https://{instance}.api.example.com
+    variables:
+      instance:
+        default: acme
+        x-gitbook-prefill: '{{ visitor.claims.instance }}'
+```
+{% endcode %}
+
+If a visitor doesn’t have the claim, GitBook shows a placeholder instead of the credentials, and uses the default value of the server variable.
+
+{% hint style="warning" %}
+Pass credentials in a [signed cookie](../../../publish/adaptive-content/enabling-adaptive-content/cookies.md#signed-cookie), and add the claim to your visitor schema. Don’t pass credentials in URL parameters or in a public cookie.
+{% endhint %}
+
 ### Control the endpoint URL with `servers`
 
 The request runner targets the URL(s) you define in the `servers` array. Declare one or more servers; you can also parameterize them with variables.
