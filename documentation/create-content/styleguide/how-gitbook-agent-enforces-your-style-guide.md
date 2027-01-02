@@ -79,6 +79,6 @@ Custom instructions are short directions for GitBook Agent. You can add them for
 
 The Agent reads your organization instructions first, then the site’s, then the style guide. It follows all three when it writes or edits content for the site, including in the change requests it opens on its own.
 
-Put the writing rules you want enforced in your style guide, and keep them out of your custom instructions. The Agent reviews for style only against the style guide.
+Put the writing rules you want enforced in your style guide, and keep them out of your custom instructions.
 
 To add custom instructions, see [Add a style guide and custom instructions](../../gitbook-agent/overview.md#add-a-style-guide-and-custom-instructions).

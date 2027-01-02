@@ -13,7 +13,7 @@ The Agent can do everything from writing short passages of text on your page, to
 
 Define your team’s writing rules in a [style guide](../create-content/styleguide/), and the Agent treats it as the source of truth whenever you ask it to help. It loads your style guide’s **first page** into context on every task, so keep your main rules there.
 
-You can also [add short custom instructions](overview.md#add-a-style-guide-and-custom-instructions) at a site level.
+You can also [add short custom instructions](overview.md#add-a-style-guide-and-custom-instructions) for your organization or for a site.
 {% endhint %}
 
 ### What can GitBook Agent do?
@@ -119,7 +119,7 @@ Alternatively, you can choose from one of the suggested prompts or prompt starte
 * **Explain…** – Choose this, then tell GitBook Agent what you want it to explain. This isn’t limited by content on your page, so you can ask it to explain anything at all.
 * **Summarize** – Summarize all the content on your page. This is great for writing a TL;DR at the bottom of a detailed document, or adding a quick summary at the top for people just checking in.
 * **Explain this** – This will explain the complex information on your page in simpler language — including explaining acronyms and other jargon. This is perfect if the page you’re reading involves a lot of complex information, or you want to add an explainer for less technical folks.
-* **Translate** – Translate your current page into one of a set number of languages. If you want to translate into a language that’s not on the list, simply type it into the prompt box.
+* **Translate** – Translate your current page into one of a set number of languages. If you want to translate into a language that’s not on the list, type it into the prompt box.
 
 ### Write effective prompts for GitBook Agent <a href="#write-effective-prompts" id="write-effective-prompts"></a>
 

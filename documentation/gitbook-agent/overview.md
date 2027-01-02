@@ -20,7 +20,7 @@ GitBook Agent can:
 * **Import content into GitBook:** attach files like PDFs and Microsoft Word documents in a GitBook Agent conversation. GitBook Agent extracts and formats the content into pages in your section.
 * **Plan and implement bigger changes:** describe what you need. GitBook Agent opens a change request, explains its edits, responds to feedback, and implements the plan you create together.
 * **Follow your style guide:** define your team’s writing rules in a [style guide](../create-content/styleguide/), and GitBook Agent treats it as the source of truth when writing or reviewing content.
-* **Follow custom, site-level instructions:** give GitBook Agent site-specific instructions, such as how to add links or which block types to avoid.
+* **Follow custom instructions:** give GitBook Agent instructions for your whole organization or for one site, such as how to add links or which block types to avoid.
 * **Translate your documentation:** choose the content you want to translate, select a language, and GitBook Agent localizes your docs.
 * **Summon from a comment:** add a comment to any block on your page, type `@gitbook`, and tell GitBook Agent what you need.
 * **Review change requests:** add GitBook Agent as a reviewer on your change request. It can act as a docs linter, flag style guide issues, and suggest or fix errors.
@@ -65,8 +65,8 @@ As your docs evolve with your product, your customers get the right information 
 You can configure GitBook Agent with your team’s style guide and with custom instructions for your organization and for each site. GitBook Agent uses all of them whenever it creates or edits content for that site. If they conflict, the style guide wins.
 
 * **Style guide:** click **Style guide** in your site’s sidebar, then click **Set up**. Put the writing rules you want GitBook Agent to enforce here. For details, see [Style guide](../create-content/styleguide/).
-* **Organization instructions:** open your organization settings, open **GitBook Agent**, and add your instructions under **Custom instructions**. GitBook Agent applies them to every site in the organization. Use them for context that applies to all your docs, such as your product names and audience.
-* **Site instructions:** open your site’s **Settings → Agents** and add your instructions in the custom instructions field. GitBook Agent follows them together with your organization’s. Use them for directions that only apply to that site, such as how to add links or which block types to avoid.
+* **Organization instructions:** open your organization settings, open **GitBook Agent**, and add your instructions under **Custom instructions**. GitBook Agent applies them to every site in the organization.
+* **Site instructions:** open your site’s **Settings → Agents** and add your instructions in the custom instructions field. GitBook Agent follows them together with your organization’s.
 
 To decide which rule goes where, see [Style guides and custom instructions](../create-content/styleguide/how-gitbook-agent-enforces-your-style-guide.md#style-guides-and-custom-instructions).
 
