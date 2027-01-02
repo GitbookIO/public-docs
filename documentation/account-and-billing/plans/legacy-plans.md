@@ -34,9 +34,7 @@ AI Assistant is available on Premium and Ultimate site plans.
 | AI Assistant            | Premium or Ultimate |
 | PDF Export              | Premium or Ultimate |
 | Search Insights         | Premium or Ultimate |
-| Custom Domains          | Premium or Ultimate |
 | Page Ratings/Feedback   | Premium or Ultimate |
-| Advanced Customizations | Premium or Ultimate |
 | Unlisted Visibility     | Premium or Ultimate |
 | Shared Links            | Premium or Ultimate |
 | Authenticated Access    | Ultimate            |

@@ -80,7 +80,7 @@ You can also select individual linked spaces if you want to control settings at 
 
 All the changes you make in **Customize** appear in the preview next to the settings, so you can see how your choices look in context.
 
-It’s worth noting that our advanced customization options are only available if you have a Premium or Ultimate site, so if you want the full suite of controls you may need to upgrade.
+It’s worth noting that our advanced customization options are available on every site plan, including Free.
 
 #### Change page options <a href="#change-page-options" id="change-page-options"></a>
 

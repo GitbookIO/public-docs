@@ -82,7 +82,7 @@ To ensure security and protect sensitive information, **we must verify your iden
 
 <summary>How do I downgrade my organization to a free single-user plan?</summary>
 
-GitBook’s free plan only allows a single user without any docs sites. If you want to downgrade to this plan, you will need to remove all other members.
+GitBook’s Free plan includes a single user. If you want to downgrade to this plan, you will need to remove all other members.
 
 The admin who will remain can remove other users completely, blocking their access to collaboration and editing features. ​﻿﻿You can also ensure that the right person receives any future bills and receipts by updating their details in [the Billing section](../../account-and-billing/organization-settings.md#billing) of your [organization settings](../../account-and-billing/organization-settings.md). ​
 

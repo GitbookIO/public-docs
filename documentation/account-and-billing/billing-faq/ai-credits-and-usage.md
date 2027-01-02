@@ -44,7 +44,7 @@ Usage of AI features can either auto-pause when you run out of credits, or conti
 
 ## What does the Premium plan include?
 
-Premium includes all Free features, site sections, advanced insights, advanced permissions, AI Assistant, AI insights, channels, Docs Embed, connections, and $50 AI credit. See [Plans](../plans/) for details.
+Premium includes all Free features, site sections, advanced insights, advanced permissions, AI Assistant, AI insights, channels, embedding the Assistant anywhere, connections, and $50 AI credit. See [Plans](../plans/) for details.
 
 ## Can I still buy the Translations add-on?
 

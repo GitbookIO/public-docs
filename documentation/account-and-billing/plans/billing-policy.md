@@ -13,7 +13,7 @@ Our billing model combines site pricing and member pricing. Prices depend on whe
 
 For the latest prices, see our [pricing page](https://www.gitbook.com/pricing).
 
-AI features use [AI credits](ai-credits.md). Essential and Ultimate sites include a monthly credit allowance, and you can add a monthly credit pack if you need more.
+AI features use [AI credits](ai-credits.md). Premium and Ultimate sites include a monthly credit allowance, and you can add a monthly credit pack if you need more.
 
 For paid self-serve plans, we bill your site plan and current member count when the plan starts and when it renews.
 

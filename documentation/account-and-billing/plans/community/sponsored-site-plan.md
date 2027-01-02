@@ -84,7 +84,7 @@ After your site is approved, you'll gain access to your ads dashboard, giving yo
 
 The sponsored site plan allows you to use ultimate site features to get your site ready before submitting it for review.
 
-Any site not submitted for review after 1 month will automatically revert to a free plan, and any ultimate site features used will be turned off, including things like custom domains, customizations, and more.
+Any site not submitted for review after 1 month will automatically revert to a free plan, and any ultimate site features used will be turned off, including things like site sections, AI Assistant, and more.
 
 </details>
 

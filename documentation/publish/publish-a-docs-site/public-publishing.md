@@ -47,8 +47,8 @@ Controls whether search engines and web crawlers (Google, ChatGPT, etc.) can ind
 * **Children cannot override**: Sub-pages cannot re-enable search indexing if their parent page has it disabled.
 * **Cascading effect**: This creates a cascading effect down the entire page hierarchy — disabling indexing on a top-level page will disable it for the entire section.
 
-This hierarchical behavior ensures consistent indexing policies across related content sections and prevents accidental exposure of content that should remain private within a section.
+This hierarchical behavior makes sure consistent indexing policies across related content sections and prevents accidental exposure of content that should remain private within a section.
 
 {% hint style="info" %}
-This feature is available on [Essential and Ultimate site plans](https://www.gitbook.com/pricing).
+This feature is available on [Premium and Ultimate site plans](https://www.gitbook.com/pricing).
 {% endhint %}
