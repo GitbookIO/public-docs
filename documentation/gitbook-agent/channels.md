@@ -73,7 +73,7 @@ GitBook receives supported events from the connected platform, gathers context f
 Channels support two roles:
 
 * **Collaborator** — can make changes.
-* **Support agent** — provides read-only information.
+* **Support agent** — gives read-only information.
 
 Choose the role based on what the channel needs to do.
 
@@ -87,7 +87,7 @@ A collaborator channel can use GitBook Agent to help create or update docs work 
 
 Use **Support agent** when the channel only needs to answer questions.
 
-A support agent channel uses existing docs and connected knowledge to reply with read-only context. It does not make content changes.
+A support agent channel uses existing docs and connected knowledge to reply with read-only context. It doesn’t make content changes.
 
 ### How it works
 
@@ -125,23 +125,17 @@ The response appears back in Slack, GitHub, Linear, or Jira, so the workflow sta
 {% endstep %}
 {% endstepper %}
 
-{% hint style="info" %}
-Exact event coverage depends on the platform and your early access rollout. If a trigger is not available in your workspace yet, it has not been documented publicly.
-{% endhint %}
-
 ### Install and authorization
 
 To install a channel, open your site dashboard and choose **Extend → Channels**.
 
 Then choose the platform you want to connect.
 
-Jira channels are available on Ultimate sites and need GitBook AI to be turned on.
+Jira channels are available on Ultimate sites and need GitBook AI turned on.
 
 Slack, GitHub, and Linear use an OAuth or app-install flow. GitBook sends you to the platform, you approve access, and then you return to GitBook to finish setup.
 
 {% hint style="warning" %}
-Platform-specific permission scopes and admin requirements are not fully documented yet.
-
 Review the authorization screen carefully before you approve access.
 {% endhint %}
 
@@ -167,9 +161,9 @@ Then choose the Slack workspace where you want to install the channel and approv
 
 After Slack redirects you back, finish the channel setup in GitBook.
 
-Click **Add configuration**. In the **Choose a role** dialog, pick the role the channel should use, then click **Create channel**:
+Click **Add configuration**. In the **Choose a role** dialog, pick the role for the channel, then click **Create channel**:
 
-* **Support agent**: answer user questions and provide support. This is the default for Slack.
+* **Support agent**: answer user questions and give support. This is the default for Slack.
 * **Collaborator**: work with your team to maintain docs and suggest improvements.
 {% endstep %}
 {% endstepper %}
@@ -196,12 +190,37 @@ Then choose the personal account or organization where you want to install the G
 
 After GitHub redirects you back, finish the channel setup in GitBook.
 
-Click **Add configuration**. In the **Choose a role** dialog, pick the role the channel should use, then click **Create channel**:
+Click **Add configuration**. In the **Choose a role** dialog, pick the role for the channel, then click **Create channel**:
 
-* **Support agent**: answer user questions and provide support.
+* **Support agent**: answer user questions and give support.
 * **Collaborator**: work with your team to maintain docs and suggest improvements. This is the default for GitHub.
 {% endstep %}
 {% endstepper %}
+
+#### Draft change requests from pull requests
+
+A GitHub channel with the **Collaborator** role can draft a change request on its own when a pull request changes what your readers see or do. Set this with **Pull request trigger** in the channel’s configuration:
+
+| Pull request trigger | Behavior |
+| --- | --- |
+| **Mentions only (default)** | Acts only when someone mentions `@GitBook` in the pull request. |
+| **When a pull request is merged** | Reads each pull request when it merges into the default branch. |
+| **When a pull request is ready for review** | Reads each pull request when it’s opened for review, and skips drafts. |
+
+With either automatic trigger, GitBook Agent reads the changed files and compares them with your docs:
+
+* If the docs need updating, it drafts a change request and comments on the pull request with a link to it. It also links the pull request to the change request.
+* If the docs already match, or the change doesn’t affect readers, it reacts to the pull request with a thumbs-up and doesn’t comment.
+
+GitBook Agent follows your [style guide and custom instructions](overview.md#add-a-style-guide-and-custom-instructions) when it writes the draft. Review each change request before you merge it. A merged pull request doesn’t always mean the feature is live for your customers.
+
+Automatic triggers skip pull requests opened by bots and pull requests that target a branch other than the default one. To skip more, add labels under **Skip labels**. GitBook Agent ignores any pull request with one of those labels. Label matching isn’t case-sensitive.
+
+GitBook Agent reads up to 1,000 changed files in a pull request.
+
+{% hint style="info" %}
+If the configuration shows **GitHub App update required**, approve the updated permissions in GitHub. Mentions keep working until you do.
+{% endhint %}
 {% endtab %}
 
 {% tab title="Linear" %}
@@ -225,7 +244,7 @@ Then choose the Linear workspace you want to connect and approve the requested a
 
 After Linear redirects you back, finish the channel setup in GitBook.
 
-Choose the role the channel should use and save the configuration.
+Choose the role for the channel and save the configuration.
 {% endstep %}
 {% endstepper %}
 
@@ -239,7 +258,7 @@ Connect Jira to your GitBook site, then add the `gitbook` label to a ticket. Git
 
 You need the following:
 
-* Admin access to your GitBook site, with Channels available and GitBook Agent enabled and unpaused.
+* Admin access to your GitBook site. Channels must be available, and GitBook Agent must be on and not paused.
 * A Jira Cloud site, an Atlassian account email, and an API token for that account. The account needs access to the projects you want to use and permission to comment on and link issues.
 
 #### Connect Jira
@@ -280,7 +299,7 @@ Set **Jira status when merged** to **Done**, or the equivalent status in your pr
 {% step %}
 ### Describe the documentation change
 
-Open or create a Jira ticket in one of the projects covered by your configuration. Give it a clear title and describe what the docs should say.
+Open or create a Jira ticket in one of the projects covered by your configuration. Give it a clear title and describe what the docs need to say.
 
 For example, use the title “Document API key rotation” and include the rotation steps, who can perform them, and what happens to the old key.
 {% endstep %}
@@ -290,7 +309,7 @@ For example, use the title “Document API key rotation” and include the rotat
 
 Add `gitbook` to the ticket’s labels and save it.
 
-GitBook Agent writes a short brief from the ticket’s title, description, and comments, and drafts a change request from it. It then adds a comment and a link to the change request in Jira. Restricted comments and Jira Service Management internal notes are left out of the brief.
+GitBook Agent writes a short brief from the ticket’s title, description, and comments, and drafts a change request from it. It then adds a comment and a link to the change request in Jira. The brief leaves out restricted comments and Jira Service Management internal notes.
 {% endstep %}
 
 {% step %}
@@ -306,18 +325,19 @@ While the change request is open, add a comment containing `@gitbook` and the ch
 
 > @gitbook Add a note explaining when the old API key stops working.
 
-GitBook Agent updates the linked draft and posts an update comment in Jira. Editing the ticket’s title or description alone does not request another edit.
+GitBook Agent updates the linked draft and posts an update comment in Jira. Editing the ticket’s title or description alone doesn’t request another edit.
 {% endtab %}
 {% endtabs %}
 
 ### Feedback and reactions
 
-Reactions let your team give quick feedback on channel replies.
+Reactions let your team give feedback on channel replies.
 
-Use reactions when you want to signal whether a response was helpful.
+On a **Support agent** channel, react to a reply to rate the answer:
+
+* A thumbs up, heart, or check mark counts as helpful.
+* A thumbs down or x counts as not helpful.
+
+Other reactions, and reactions on **Collaborator** replies, don’t rate the answer.
 
 That feedback helps GitBook understand which responses are working well in real workflows.
-
-{% hint style="info" %}
-The exact reaction mapping is not documented yet and can vary by platform during early access.
-{% endhint %}

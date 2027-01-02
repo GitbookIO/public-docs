@@ -16,23 +16,23 @@ If you edit your docs locally with an AI assistant, use [GitBook skills](../docs
 
 GitBook Agent can:
 
-* **Write docs based on a prompt:** Ask GitBook Agent to update a page, rename a product, or make any other change you need.
-* **Import content into GitBook:** Attach files like PDFs and Microsoft Word documents in a GitBook Agent conversation. GitBook Agent extracts and formats the content into pages in your section.
-* **Plan and implement bigger changes:** Describe what you need. GitBook Agent opens a change request, explains its edits, responds to feedback, and implements the plan you create together.
-* **Follow your style guide:** Define your team's writing rules in a [style guide](../create-content/styleguide/), and GitBook Agent treats it as the source of truth when writing or reviewing content.
-* **Follow custom, site-level instructions:** Give GitBook Agent site-specific instructions, such as how to add links or which block types to avoid.
-* **Translate your documentation:** Choose the content you want to translate, select a language, and GitBook Agent localizes your docs.
-* **Summon from a comment:** Add a comment to any block on your page, type `@gitbook`, and tell GitBook Agent what you need.
-* **Review change requests:** Add GitBook Agent as a reviewer on your change request. It can act as a docs linter, flag style guide issues, and suggest or fix errors.
-* **Split big tasks across background agents:** For tasks that need a lot of reading, GitBook Agent hands parts of the work to background agents that run in parallel.
+* **Write docs based on a prompt:** ask GitBook Agent to update a page, rename a product, or make any other change you need.
+* **Import content into GitBook:** attach files like PDFs and Microsoft Word documents in a GitBook Agent conversation. GitBook Agent extracts and formats the content into pages in your section.
+* **Plan and implement bigger changes:** describe what you need. GitBook Agent opens a change request, explains its edits, responds to feedback, and implements the plan you create together.
+* **Follow your style guide:** define your team’s writing rules in a [style guide](../create-content/styleguide/), and GitBook Agent treats it as the source of truth when writing or reviewing content.
+* **Follow custom instructions:** give GitBook Agent instructions for your whole organization or for one site, such as how to add links or which block types to avoid.
+* **Translate your documentation:** choose the content you want to translate, select a language, and GitBook Agent localizes your docs.
+* **Summon from a comment:** add a comment to any block on your page, type `@gitbook`, and tell GitBook Agent what you need.
+* **Review change requests:** add GitBook Agent as a reviewer on your change request. It can act as a docs linter, flag style guide issues, and suggest or fix errors.
+* **Split big tasks across background agents:** for tasks that need a lot of reading, GitBook Agent hands parts of the work to background agents that run in parallel.
 
 #### Background agents
 
 When a task has independent parts that each need a lot of reading, such as comparing how several spaces document one topic, GitBook Agent can start background agents to work on them in parallel. Each background agent reads and searches your content, then reports back. GitBook Agent combines the reports into one answer and makes any edits itself.
 
-Each background agent appears as a card in the conversation. Open a card to read that agent's conversation.
+Each background agent appears as a card in the conversation. Open a card to read that agent’s conversation.
 
-Background agents can't edit content or ask you questions. Up to 5 run at a time, and up to 30 per conversation.
+Background agents can’t edit content or ask you questions. Up to five run at a time, and up to 30 per conversation.
 
 #### Approving sensitive actions
 
@@ -47,9 +47,7 @@ GitBook Agent asks for your approval before it runs a sensitive action. An appro
 #### Content gaps
 
 {% hint style="warning" %}
-**Content gaps is in beta.**
-
-Head to [content-gaps.md](../analytics/content-gaps.md "mention") to learn more.
+Content gaps is in beta. Head to [content-gaps.md](../analytics/content-gaps.md "mention") to learn more.
 {% endhint %}
 
 GitBook Agent can also connect to the signals your team uses to understand your product and your customers’ needs: support conversations, tickets, and threads from your connected tools.
@@ -64,12 +62,15 @@ As your docs evolve with your product, your customers get the right information 
 
 ### Add a style guide and custom instructions
 
-You can configure GitBook Agent with your team’s style guide and with site-specific instructions. GitBook Agent uses both whenever it creates or edits content for that site. If they conflict, the style guide wins.
+You can configure GitBook Agent with your team’s style guide and with custom instructions for your organization and for each site. GitBook Agent uses all of them whenever it creates or edits content for that site. If they conflict, the style guide wins.
 
 * **Style guide:** click **Style guide** in your site’s sidebar, then click **Set up**. Put the writing rules you want GitBook Agent to enforce here. For details, see [Style guide](../create-content/styleguide/).
-* **Custom instructions:** open your site’s **Settings → Agents** and add your instructions in the custom instructions field. Use them for site-specific directions, such as how to add links or which block types to avoid.
+* **Organization instructions:** open your organization settings, open **GitBook Agent**, and add your instructions under **Custom instructions**. GitBook Agent applies them to every site in the organization.
+* **Site instructions:** open your site’s **Settings → Agents** and add your instructions in the custom instructions field. GitBook Agent follows them together with your organization’s.
 
-You can also open the **Agents** settings from a change request. Open GitBook Agent, then open **Conversation options** and click **Configure GitBook Agent** <picture><source srcset="../.gitbook/assets/25_01_10_settings_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/25_01_10_settings_icon_light.svg" alt=""></picture>.
+To decide which rule goes where, see [Style guides and custom instructions](../create-content/styleguide/how-gitbook-agent-enforces-your-style-guide.md#style-guides-and-custom-instructions).
+
+You can also open the site’s **Agents** settings from a change request. Open GitBook Agent, then open **Conversation options** and click **Configure GitBook Agent** <picture><source srcset="../.gitbook/assets/25_01_10_settings_icon_dark.svg" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/25_01_10_settings_icon_light.svg" alt=""></picture>.
 
 #### Custom instructions example
 
@@ -89,7 +90,7 @@ You are a technical writer at Stripe. Use clear, direct language and prioritize 
 
 We follow our data protection practices to keep your data private.
 
-GitBook Agent does not use your data to train AI models. We share the information you add to GitBook Agent with OpenAI only to provide GitBook Agent. See OpenAI’s privacy policy for more information.
+GitBook Agent doesn’t use your data to train AI models. We share the information you add to GitBook Agent with OpenAI only to provide GitBook Agent. See OpenAI’s privacy policy for more information.
 
 </details>
 
@@ -99,7 +100,7 @@ GitBook Agent does not use your data to train AI models. We share the informatio
 
 GitBook Agent is free for all plans while in beta. If you’re not on Pro and not on a trial, free usage includes 10 messages per week.
 
-[Translations](translations.md) are priced separately as a monthly add-on. Visit [the pricing section](translations.md#pricing) to find out more.
+[Translations](translations.md) is a separate monthly add-on. Visit [the pricing section](translations.md#pricing) to find out more.
 
 </details>
 
