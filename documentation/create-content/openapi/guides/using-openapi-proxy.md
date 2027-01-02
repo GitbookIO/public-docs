@@ -1,3 +1,7 @@
+---
+description: Route “Test it” requests through GitBook so they work when your API server doesn't support CORS
+---
+
 # Using OpenAPI proxy
 
 GitBook can proxy **Test it** requests so they work even when your API server doesn't support CORS.

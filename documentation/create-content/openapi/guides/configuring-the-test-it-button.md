@@ -1,3 +1,7 @@
+---
+description: Hide the “Test it” button, proxy its requests, and set authentication and server URLs with OpenAPI extensions
+---
+
 # Configuring the “Test it” button
 
 You can configure the "Test it" button and accompanying window in GitBook using several OpenAPI extensions. These extensions can help improve and configure the testing suite for users.

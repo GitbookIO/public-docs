@@ -1,3 +1,7 @@
+---
+description: Use URL parameters and adaptive content to tailor your GitBook docs to each visitor
+---
+
 # How to personalize your GitBook site using URL parameters and adaptive content
 
 {% hint style="info" %}
@@ -84,7 +88,7 @@ visitor.claims.unsigned.isAdvanced == true
 
 Click **Save**.
 
-This ensures that only users who visit your site with the claim `isAdvanced=true` in the URL will be able to see the advanced guide.
+This makes sure that only users who visit your site with the claim `isAdvanced=true` in the URL will be able to see the advanced guide.
 
 ### Preview and test using segments
 

@@ -10,6 +10,10 @@ Every published GitBook site automatically includes a Model Context Protocol (MC
 
 AI tools can use it to read your published docs directly. This works with Claude, Claude Code, Grok Build (formerly Cursor), Codex, VS Code, and other MCP clients.
 
+{% hint style="info" %}
+This server is read-only and serves your readers. To let your own AI tools create and edit content in your organization, use [GitBook MCP](../docs-as-code/gitbook-mcp.md).
+{% endhint %}
+
 ### Choose the right endpoint <a href="#choose-the-right-endpoint" id="choose-the-right-endpoint"></a>
 
 Your MCP server lives at your published site URL plus one of these endpoints:

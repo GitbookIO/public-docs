@@ -1,3 +1,7 @@
+---
+description: Build a polished GitBook docs site step by step, from information architecture to themes, colors, and fonts
+---
+
 # How to make a great-looking docs site
 
 ## How to build a great-looking GitBook docs site

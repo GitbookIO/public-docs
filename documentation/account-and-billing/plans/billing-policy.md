@@ -1,3 +1,7 @@
+---
+description: How GitBook bills for sites and members, including pro rata pricing, charges, and invoices
+---
+
 # Billing policy
 
 This policy covers GitBook’s current [plans](./).

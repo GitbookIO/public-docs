@@ -14,13 +14,19 @@ Append `.md` to any published page URL to view its Markdown. Markdown gives AI t
 
 For the root landing page, add `/.md` to the site URL. For example, `https://gitbook.com/docs` becomes `https://gitbook.com/docs/.md`. If your site is published at a domain root, use `https://docs.example.com/.md`.
 
-<a href="https://gitbook.com/docs/publishing-documentation/llm-ready-docs.md" class="button primary">Check out the .md file for this page</a>
+<a href="https://gitbook.com/docs/getting-started/llm-ready-docs.md" class="button primary">Check out the .md file for this page</a>
+
+AI tools can also request Markdown from the page URL itself. Send the request with an `Accept: text/markdown` header, and GitBook returns the Markdown version instead of HTML.
+
+Each HTML page points to its Markdown version with a `<link rel="alternate" type="text/markdown">` tag. Each page response also includes a `Link` header that points to the site's `llms.txt`.
 
 ## llms.txt
 
 [llms.txt](https://llmstxt.org/) is a proposed standard for LLM-friendly web content. Append `/llms.txt` to your docs site's root URL.
 
-It lists every published page with a Markdown version. AI tools can use this index to discover your documentation.
+It lists every published page with a Markdown version. AI tools can use this index to discover your documentation. Each entry shows the page title, its Markdown URL, and the page description.
+
+GitBook also serves a smaller index for each part of your site. Append `/llms.txt` to the URL of a site section, a variant, or any page that has subpages. For example, `https://gitbook.com/docs/developers/llms.txt` lists only the pages in the Developers section. The root `llms.txt` links to these smaller indexes.
 
 If your site has a [description](../manage-your-site/customization/icons-colors-and-themes.md#description), llms.txt opens with it as a summary, so AI tools know what the site covers before they read the index.
 
@@ -30,7 +36,9 @@ On large sites, GitBook splits the index once it passes 100,000 characters. The 
 
 ## llms-full.txt
 
-Append `/llms-full.txt` to your docs site's root URL. This file includes your full documentation content in one place.
+Append `/llms-full.txt` to your docs site's root URL. This file includes your full documentation content in one place. It is only served from the site root.
+
+GitBook splits large sites into several parts. Each part ends with a **Next Page** link to the following part, such as `/llms-full.txt/1`. AI tools need to follow these links to read the full site.
 
 Hidden pages are included in `llms-full.txt`. Hiding a page only removes it from the published table of contents.
 
@@ -57,9 +65,12 @@ GitBook handles the delivery layer. Your writing shapes the quality of AI answer
 Write content that AI tools can interpret reliably:
 
 * Give each page a clear purpose.
+* Add a [page description](../create-content/content-structure/page/README.md) to every page. AI tools read it in `llms.txt` to decide which pages to fetch.
+* Start each page with a sentence that says what the page covers.
 * Use descriptive headings and short sections.
 * State constraints, defaults, and requirements directly.
 * Include concrete examples and exact values.
+* Add alt text to images, and repeat important values in text.
 * Update content when your product changes.
 
 These practices improve retrieval, reduce ambiguity, and help people find answers.

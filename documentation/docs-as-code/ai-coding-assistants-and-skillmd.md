@@ -6,7 +6,7 @@ keywords:
   - SKILL.md
 ---
 
-# Agent skills
+# GitBook skills
 
 Setting up GitBook for the first time? Point your agent to [Set up GitBook](../setup.md) instead.
 
