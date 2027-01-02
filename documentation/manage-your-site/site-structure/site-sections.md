@@ -5,7 +5,7 @@ description: Organize separate products, audiences, or topics in one published s
 # Sections
 
 {% hint style="info" %}
-This feature is available on the Ultimate site plan.
+This feature is available on Premium and Ultimate site plans.
 {% endhint %}
 
 <figure><img src="../../.gitbook/assets/25_12_10_site_sections@2x.png" alt="A GitBook screenshot showing sections on a docs site"><figcaption><p>Example of a GitBook site with sections</p></figcaption></figure>

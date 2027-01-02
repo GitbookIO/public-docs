@@ -42,7 +42,7 @@ You can reset customization overrides back to the site-wide default by clicking 
 
 ### What counts as ‘Advanced customization’?
 
-Every GitBook user can take advantage of basic customization options on their docs site. Essential or Ultimate site plan users can also use advanced customization features to further tweak their docs to match their brand.
+Basic and advanced customization options are available on every site plan. Advanced customization features let you further tweak your docs to match your brand.
 
 Advanced customization options include:
 

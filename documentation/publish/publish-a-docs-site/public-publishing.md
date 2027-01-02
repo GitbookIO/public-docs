@@ -50,5 +50,5 @@ Controls whether search engines and web crawlers (Google, ChatGPT, etc.) can ind
 This hierarchical behavior ensures consistent indexing policies across related content sections and prevents accidental exposure of content that should remain private within a section.
 
 {% hint style="info" %}
-This feature is available on [Essential and Ultimate site plans](https://www.gitbook.com/pricing).
+This feature is available on [Premium and Ultimate site plans](https://www.gitbook.com/pricing).
 {% endhint %}
