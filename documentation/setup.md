@@ -142,7 +142,9 @@ Re-read the file you changed, or run the client's `get` command, and confirm the
 
 ### Optional: add GitBook skills
 
-You don't need skills to publish, but they help the first pages come out right. The `write-docs` skill teaches GitBook-flavored Markdown, such as hints, tabs, and steppers, so pages render correctly in GitBook. Tell the person what you're installing, then run:
+You don't need skills to publish, but they help the first pages come out right. The `gitbook-write-docs` skill teaches GitBook-flavored Markdown, such as hints, tabs, and steppers, so pages render correctly in GitBook. If the person already has the GitBook skills through the GitBook plugin, skip this step. Do not run an interactive plugin installation.
+
+Tell the person what you're installing, then run:
 
 ```bash
 npx -y skills add GitbookIO/gitbook-skills -y
@@ -150,7 +152,9 @@ npx -y skills add GitbookIO/gitbook-skills -y
 
 Without both `-y` flags, the installer waits for input. If Claude Code's auto mode blocks the command, hand it to the person instead. Don't commit the installed skill files unless they ask.
 
-The [GitBook skills repository](https://github.com/GitbookIO/gitbook-skills) includes `write-docs`, `configure-site`, `write-openapi`, `cr-create`, `cr-review`, and `build-integration`, for pages, site setup, OpenAPI references, change requests, and integrations.
+If you find GitBook skills installed without the `gitbook-` prefix, such as `write-docs`, ask the person before removing them. If they agree, remove only those old copies with `npx skills remove`.
+
+The [GitBook skills repository](https://github.com/GitbookIO/gitbook-skills) includes `gitbook-write-docs`, `gitbook-configure-site`, `gitbook-write-openapi`, `gitbook-cr-create`, `gitbook-cr-review`, and `gitbook-build-integration`, for pages, site setup, OpenAPI references, change requests, and integrations.
 
 ## Step 3: hand off once
 

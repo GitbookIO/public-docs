@@ -34,13 +34,19 @@ Use `--json` so you can parse the output, show me each command before you run it
 
 It’ll ask which organization to use before it creates anything. Keep that step if you edit the prompt — a new site is visible to everyone in the organization as soon as it exists.
 
-Building something larger, with several spaces, Git Sync or your own branding? GitBook publishes a set of [agent skills](https://github.com/GitbookIO/gitbook-skills) for that:
+Building something larger, with several spaces, Git Sync or your own branding? GitBook publishes a set of [agent skills](https://github.com/GitbookIO/gitbook-skills) for that. In Claude Code 2.1.275 or later, enter the following command to install the GitBook plugin, which adds the skills and the GitBook MCP server:
+
+```text
+/plugin install gitbook --marketplace GitbookIO/gitbook-skills
+```
+
+If you use another assistant, run the following command to install the skills:
 
 ```bash
 npx skills add GitbookIO/gitbook-skills
 ```
 
-`configure-site` covers site creation end to end, and `write-docs` handles the pages themselves.
+`gitbook-configure-site` covers site creation end to end, and `gitbook-write-docs` handles the pages themselves. If you installed the skills under their previous names, see [how to replace skills with previous names](../../documentation/docs-as-code/ai-coding-assistants-and-skillmd.md#replace-skills-with-previous-names).
 
 ### Or do it yourself
 

@@ -44,16 +44,33 @@ All integration traffic will automatically be served from your local server inst
 {% step %}
 #### Develop your integration
 
-If you use an AI coding assistant, add GitBook’s [`build-integration`](https://github.com/GitbookIO/gitbook-skills/tree/main/skills/build-integration) skill. It gives your assistant integration-specific guidance.
+If you use an AI coding assistant, add GitBook’s [`gitbook-build-integration`](https://github.com/GitbookIO/gitbook-skills/tree/main/skills/gitbook-build-integration) skill. It gives your assistant integration-specific guidance.
 
-1. In your integration repository’s root directory, run:
+{% tabs %}
+{% tab title="Claude Code plugin" icon="claude" %}
+In Claude Code 2.1.275 or later, enter the following command:
+
+```text
+/plugin install gitbook --marketplace GitbookIO/gitbook-skills
+```
+
+The plugin also adds the GitBook MCP server.
+{% endtab %}
+{% tab title="Other assistants" %}
+If you use Claude Code earlier than 2.1.275 or another assistant, run the following command in your integration repository’s root directory:
 
 ```bash
 npx skills add GitBookIO/gitbook-skills
 ```
+{% endtab %}
+{% endtabs %}
 
-2. Start a new agent session after the installation completes.
-3. Ask your assistant to read the `build-integration` skill before building your integration.
+Then complete these steps:
+
+1. Start a new agent session after the installation completes.
+2. Ask your assistant to read the `gitbook-build-integration` skill before building your integration.
+
+If you installed the skills under their previous names, follow the [migration instructions for GitBook skills](../../../documentation/docs-as-code/ai-coding-assistants-and-skillmd.md#replace-skills-with-previous-names).
 
 It's recommended that you [disable browser caching](https://stackoverflow.com/a/7000899) for the most optimal experience when developing your app.
 
