@@ -64,6 +64,17 @@ Under **Appearance**, set **Placement** to choose where readers reach the Assist
 * **Chat** (default): AI Assistant Chat, the full chat experience in its own sidebar. Available on Premium and Ultimate site plans.
 * **Ask**: AI Assistant Ask, one question answered in your search bar. Available on Premium and Ultimate site plans.
 
+A site uses one placement at a time. Both use the same Assistant and answer from the same content.
+
+| | Ask | Chat |
+| --- | --- | --- |
+| Where readers use it | In the **Ask or search…** bar, above the keyword results | In a sidebar next to the page |
+| Conversation | One question and one answer, with related questions to click | A conversation with follow-up questions |
+| Greeting | Not shown | Shown when the Assistant opens |
+| Keyboard shortcut | <kbd>Cmd</kbd> + <kbd>K</kbd> on Mac or <kbd>Ctrl</kbd> + <kbd>K</kbd> on PC | <kbd>Cmd</kbd> + <kbd>I</kbd> on Mac or <kbd>Ctrl</kbd> + <kbd>I</kbd> on PC |
+| Name on the pricing page | AI search | AI Assistant |
+| AI credits | 20 per relevant question | 20 per relevant question |
+
 {% hint style="info" %}
 The Assistant greeting applies to the **Chat** placement only, so it's hidden while **Placement** is set to **Ask**.
 {% endhint %}
