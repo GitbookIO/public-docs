@@ -35,7 +35,7 @@ An AI tool that isn't part of GitBook works with it through two things. GitBook 
 
 MCP calls these actions tools. The same tools appear in every AI tool you connect, because they come from GitBook MCP and not from the AI tool.
 
-Connecting GitBook MCP doesn't install GitBook skills. Add them as a separate step. Each works alone, but they work best together:
+GitBook's plugins for Claude, Codex, and Grok Build install both GitBook MCP and GitBook skills. If you connect GitBook MCP on its own, add GitBook skills as a separate step. Each works alone, but they work best together:
 
 * **GitBook MCP alone:** your AI tool can read and change content, with less guidance on which blocks and formatting to use.
 * **GitBook skills alone:** your AI tool can write GitBook Markdown, but can't act in GitBook.
@@ -75,6 +75,6 @@ GitBook has two MCP servers. They serve different people and expose different co
 
 * **To write in the GitBook app:** start with the [GitBook Agent overview](../gitbook-agent/overview.md).
 * **To update docs from Slack, GitHub, Linear, or Jira:** set up [Channels](../gitbook-agent/channels.md).
-* **To use your own AI tool:** connect [GitBook MCP](../docs-as-code/gitbook-mcp.md), then add [GitBook skills](../docs-as-code/ai-coding-assistants-and-skillmd.md).
+* **To use your own AI tool:** install a GitBook plugin, or connect [GitBook MCP](../docs-as-code/gitbook-mcp.md) and add [GitBook skills](../docs-as-code/ai-coding-assistants-and-skillmd.md).
 * **To give readers answers in your docs:** enable [AI Assistant](../ai-for-your-readers/gitbook-ai-assistant.md).
 * **To make your docs easier for AI tools to read:** see [LLM-ready docs](llm-ready-docs.md).
