@@ -54,37 +54,6 @@ Opening this URL in a browser returns an error. Use a tool that can make HTTP re
 
 Learn more in [MCP servers for published docs](../ai-for-your-readers/mcp-servers-for-published-docs.md).
 
-## Asking questions over HTTP
-
-AI tools can ask your docs a question with a plain HTTP request. This works on sites with [AI Assistant](../ai-for-your-readers/gitbook-ai-assistant.md) enabled, and it needs no MCP connection.
-
-Send a `GET` request to any Markdown page URL with the `ask` and `goal` query parameters:
-
-```
-GET https://gitbook.com/docs/index.md?ask=<question>&goal=<user_goal>
-```
-
-| Parameter | Description |
-| --------- | ----------- |
-| `ask` | The question to answer. Write it in natural language and make it self-contained. |
-| `goal` | What the user is ultimately trying to achieve. GitBook uses it to tailor the answer. |
-
-The response is Markdown. It contains a direct answer and links to the source pages.
-
-GitBook describes this endpoint in `llms.txt`, in `llms-full.txt`, and at the end of every Markdown page. AI tools that read any of these formats can find it without extra setup.
-
-## robots.txt and content signals
-
-GitBook generates a `robots.txt` file for every published site. The file includes a [`Content-Signal`](https://contentsignals.org/) line that tells crawlers how they can use your content.
-
-| Site | Content signal |
-| ---- | -------------- |
-| Public and indexed by search engines | `ai-train=yes, search=yes, ai-input=yes` for all crawlers |
-| Public and not indexed by search engines | `ai-train=no, search=no, ai-input=yes` for `ChatGPT-User`, `Claude-User`, and `Perplexity-User`. All other crawlers are disallowed. |
-| Not public | All crawlers are disallowed. |
-
-On a public site that isn't indexed, AI assistants can still fetch a page when a reader asks them to. Search engines and training crawlers stay blocked.
-
 ## Optimizing your docs for AI
 
 GitBook handles the delivery layer. Your writing shapes the quality of AI answers.
