@@ -37,4 +37,6 @@ You can allow or deny specific IP ranges for a token. Use this to limit a token 
 
 To add a rule when you create a token, click **Add rule**, choose **Allow** or **Deny**, and enter an IP address or CIDR range. With no rules, the token works from any IP address.
 
+When you use a token with GitBook MCP, GitBook checks the rules against the IP address your MCP client connects from. For hosted clients such as Claude or ChatGPT this is the provider’s server address, not yours, and a VPN or proxy changes it as well. Allow the address that actually connects.
+
 You can’t change a token’s access or IP rules after you create it. To change them, delete the token and create a new one. To see a token’s rules, open its **⋯** menu and choose **Details** in [Developer settings](https://app.gitbook.com/account/developer).
