@@ -125,10 +125,6 @@ The response appears back in Slack, GitHub, Linear, or Jira, so the workflow sta
 {% endstep %}
 {% endstepper %}
 
-{% hint style="info" %}
-Exact event coverage depends on the platform and your early access rollout. If a trigger isn’t available in your workspace yet, we haven’t documented it publicly.
-{% endhint %}
-
 ### Install and authorization
 
 To install a channel, open your site dashboard and choose **Extend → Channels**.
@@ -140,8 +136,6 @@ Jira channels are available on Ultimate sites and need GitBook AI turned on.
 Slack, GitHub, and Linear use an OAuth or app-install flow. GitBook sends you to the platform, you approve access, and then you return to GitBook to finish setup.
 
 {% hint style="warning" %}
-Platform-specific permission scopes and admin requirements aren’t fully documented yet.
-
 Review the authorization screen carefully before you approve access.
 {% endhint %}
 
@@ -339,10 +333,11 @@ GitBook Agent updates the linked draft and posts an update comment in Jira. Edit
 
 Reactions let your team give feedback on channel replies.
 
-Use reactions when you want to signal whether a response was helpful.
+On a **Support agent** channel, react to a reply to rate the answer:
+
+* A thumbs up, heart, or check mark counts as helpful.
+* A thumbs down or x counts as not helpful.
+
+Other reactions, and reactions on **Collaborator** replies, don’t rate the answer.
 
 That feedback helps GitBook understand which responses are working well in real workflows.
-
-{% hint style="info" %}
-The exact reaction mapping isn’t documented yet and can vary by platform during early access.
-{% endhint %}
