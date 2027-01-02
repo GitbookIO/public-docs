@@ -1,3 +1,7 @@
+---
+description: Use Auth0 claims and adaptive content to tailor your GitBook site to each signed-in visitor
+---
+
 # How to personalize your GitBook site using Auth0 and adaptive content
 
 {% hint style="info" %}

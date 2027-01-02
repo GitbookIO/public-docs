@@ -1,3 +1,7 @@
+---
+description: Cancel a GitBook subscription, renew a canceled plan, and learn what happens when a subscription lapses
+---
+
 # Subscription cancellations
 
 {% hint style="warning" %}
@@ -41,8 +45,8 @@ To restore access, the primary administrator can:
 2. If a payment failed, update the payment details in the billing flow, then complete the renewal.
 3. If the new plan has fewer member seats, remove members who no longer need access before selecting the plan. Removing a member doesn't delete content they previously contributed.
 
-### **Renew a cancelled plan**
+### **Renew a canceled plan**
 
-If you cancelled your plan and your billing period hasn't ended, you can renew. Click **Renew plan**, then click it again on the next page to confirm. Your subscription renews automatically.
+If you canceled your plan and your billing period hasn't ended, you can renew. Click **Renew plan**, then click it again on the next page to confirm. Your subscription renews automatically.
 
 If your billing period has already ended, you can purchase a new plan.
