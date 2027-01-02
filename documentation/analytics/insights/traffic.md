@@ -16,7 +16,7 @@ At the top, you’ll find page views, visitors, sessions, and searches for the p
 
 ## Pages and feedback
 
-**Top pages** ranks the pages your readers open, so you can see what your site is used for.
+**Top pages** ranks the pages your readers open, so you can see what your site is used for. URLs that returned a 404 are grouped in one **Page not found** row, which opens the **Analyze** view in [Broken links](../broken-links.md). A deleted page keeps its URL in the list, marked as deleted.
 
 To see how readers rate your content, turn on [page ratings](../../manage-your-site/customization/extra-configuration.md#page-ratings) in **Customize → Page features**, then open **Analyze → Engagement** and look at **Page feedback**. Low-rated pages, read together with their comments, are usually the fastest place to start improving your docs.
 

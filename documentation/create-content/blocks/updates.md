@@ -10,7 +10,7 @@ An updates block lets you add a changelog to any page. Each update has a date, o
 
 Insert an updates block on any page. Once it's on the page, hover above or below an existing update to add another in sequence.
 
-To change the date format, click the date in the block. You can display the full date, a shortened version, or numbers only (for example, 12/25/2025).
+To change the date format, click the date in the block. You can display the full date, a shortened version, or numbers only (for example, 12/25/2025). On your published site, dates are written in the language of the space.
 
 To hide the dates on your published site, click the date and turn off **Show date**. Each update keeps its date, so the order of updates and the RSS feed still work.
 

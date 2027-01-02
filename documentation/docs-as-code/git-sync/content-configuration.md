@@ -193,6 +193,20 @@ Use level-two headings for page groups and nested links for child pages. Every t
 ```
 {% endcode %}
 
+To collapse a page group by default in the published table of contents, add a `yaml` code block with `collapsed: true` directly under the group’s heading:
+
+{% code title="SUMMARY.md" %}
+````markdown
+## Reference
+
+```yaml
+collapsed: true
+```
+
+* [API reference](api.md)
+````
+{% endcode %}
+
 Each Markdown file can appear once in `SUMMARY.md`. A page can only have one URL in a space.
 
 #### Set navigation labels

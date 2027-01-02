@@ -10,6 +10,8 @@ GitBook’s **Quick find** palette lets you search for content in your current o
 
 You can open the **Quick find** palette by hitting the **Ask or search** <picture><source srcset="../../.gitbook/assets/25_07_16_quick_find_1.svg" media="(prefers-color-scheme: dark)"><img src="../../.gitbook/assets/25_07_16_quick_find.svg" alt=""></picture> button at the top of the sidebar or by pressing **⌘ + K** on Mac or **Ctrl + K** on PC.
 
+Quick find also lists matching pages of the GitBook app, such as site settings, customization, and insights reports, under **Go to**.
+
 ### Search results <a href="#display-of-results" id="display-of-results"></a>
 
 Results from the section you're currently in appear at the top, followed by results from elsewhere in your organization.

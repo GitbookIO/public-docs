@@ -21,7 +21,7 @@ Open **Customize** in the site sidebar. Its settings are split into six pages:
 * **Social** – The [image shown when your pages are shared, and your social accounts](sharing-and-social.md). Its preview shows how a link to a page looks when it’s shared.
 * **AI Assistant** – [AI Assistant](../../ai-for-your-readers/gitbook-ai-assistant.md) settings, which always apply to the whole site.
 
-Each page shows its settings in a panel next to a live preview of your site. Use the toolbar above the preview to show drafts, switch between light and dark mode, and switch between desktop and mobile. Click **Save** at the bottom of the panel to apply your changes, or **Discard** to undo them.
+Each page shows its settings in a panel next to a live preview of your site. Use the toolbar above the preview to show drafts, switch between light and dark mode, and switch between desktop and mobile. The address above the preview shows your site’s URL and audience. Click it to copy the URL, change the audience, or visit the site. Click **Save** at the bottom of the panel to apply your changes, or **Discard** to undo them.
 
 ### Customizing sites with multiple sections or variants
 

@@ -20,6 +20,8 @@ After enabling adaptive content, you’ll need to define a schema for the types 
 
 The visitor schema should reflect how these claims are structured when sent to GitBook.
 
+You can add and edit claims in the **Claims** table in your site’s **Audience** settings, or click **Edit JSON schema** to write the schema directly. The table shows each claim’s type, allowed values, and the sections, variants, and links whose conditions use it. Before you delete a claim that a condition uses, or change its type or allowed values, GitBook shows what the change affects.
+
 For example, if you expect a visitor to potentially be a beta user in your product, you would set a visitor schema similar to:
 
 ```json

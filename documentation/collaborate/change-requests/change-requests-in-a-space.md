@@ -125,6 +125,8 @@ Once you press **Update**, all content from the main branch is pulled into your 
 
 If the main branch changes again, your change request will again be out-of-date and the Update button will appear.
 
+If you revert a change request to a version from before an update, the content that the update brought in from main is removed from the change request, and merging then removes it from main too. GitBook warns you before you confirm the revert.
+
 Asking editors to have their change requests up-to-date before merging is a good quality control — it helps authors check the exact content that will go into the main branch once their change request is merged. You can enforce this with a [merge rule](../merge-rules.md).
 
 ### Resolving merge conflicts

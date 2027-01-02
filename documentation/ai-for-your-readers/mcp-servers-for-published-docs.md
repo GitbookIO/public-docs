@@ -173,7 +173,7 @@ To use an MCP server:
 
 ### Turn on the MCP server
 
-Open your site’s **Extend → MCP access**. This screen shows your site’s **MCP endpoint** and **Authenticated MCP endpoint**, plus setup instructions for Claude, ChatGPT, and VS Code.
+Open your site’s **Extend → MCP access**. This screen shows your site’s **MCP endpoint** and **Authenticated MCP endpoint**, plus setup instructions for Claude, ChatGPT, Cursor, and VS Code. To point readers to the server, turn on **Connect button**, which adds a button at the bottom of your site’s sidebar with the server URL and setup steps.
 
 Then, in [Site customization](../manage-your-site/customization/), open **Page features** and find [Page actions](../manage-your-site/customization/extra-configuration.md#page-actions). Make sure **Page actions** is turned on. If **Connect with MCP server** is under **Available actions**, drag it to **Enabled actions**.
 

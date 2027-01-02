@@ -1,9 +1,9 @@
 ---
+keywords:
+  - swagger
 description: >-
   Learn how to add and update an OpenAPI specification in the GitBook app or
   from the CLI
-keywords:
-  - swagger
 ---
 
 # Add an OpenAPI specification
@@ -45,9 +45,12 @@ In the OpenAPI panel:
 * If your spec is linked to a URL:
   * GitBook checks for updates automatically **every 6 hours**.
   * To fetch updates immediately, click **Check for updates**.
+  * The line under the specification’s name shows when GitBook last checked the URL.
 * If your spec was uploaded as a file:
   * Click **Update** to upload a new version.
 * You can switch from a File to a URL source by clicking **Edit** in the breadcrumb actions menu.
+
+If GitBook finds problems in a specification, a link such as **2 anomalies** appears under its name. Click it to list each problem with its line number, then click a problem to jump to that line.
 
 #### Using the CLI
 

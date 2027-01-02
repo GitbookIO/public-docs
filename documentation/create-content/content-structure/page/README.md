@@ -111,6 +111,8 @@ Page groups bring related pages together within a section's table of contents. Y
 
 Page groups can be collapsed and expanded in the table of contents, in both the GitBook app and your published site. Click the chevron to the right of a page group's title to collapse or expand it.
 
+To have a page group start collapsed on your published site, open the group’s actions menu and turn on **Collapse by default**.
+
 If you’re using Git Sync, add a new line and a level-two heading in `SUMMARY.md`:
 
 {% code title="" lineNumbers="true" expandable="true" %}

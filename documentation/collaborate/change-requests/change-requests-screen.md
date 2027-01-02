@@ -13,7 +13,7 @@ The change requests screen lets you view and manage active change requests acros
 
 ### Navigating the change request screen
 
-All change requests in your site appear in the change requests screen. You can filter by status or filter to show only change requests created by GitBook Agent.
+All change requests in your site appear in the change requests screen. You can filter by status or filter to show only change requests created by GitBook Agent. Under **More filters**, use **Attached** to show only change requests with a link to a pull request or to a tool such as Linear, Jira, or Slack. A change request with no content changes shows **No changes** in the list.
 
 Click a change request to open it in an expanded view. From there you can review, edit, and merge the change request, or continue working on it with GitBook Agent. The expanded view also shows the participants and reviewers, the description, and a diff view of the changes.
 

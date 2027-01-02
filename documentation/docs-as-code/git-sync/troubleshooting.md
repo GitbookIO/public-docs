@@ -80,6 +80,8 @@ Note that uninstalling the Git Sync integration will require reconfiguring the i
 
 Git Sync limits individual file sizes to a maximum of 100MB. To improve performance and synchronization speed, optimize the size of files and assets in your repository.
 
+GitLab projects can set a lower limit in their push rules. When GitLab rejects a push for this reason, the sync error lists the files over the limit. Make them smaller, track them with Git LFS, or raise the limit.
+
 </details>
 
 <details>

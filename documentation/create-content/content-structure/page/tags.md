@@ -35,7 +35,7 @@ This structure keeps large tag libraries scannable. Tags without a parent appear
 
 To view, create, and manage tags for your space, open **Library → Tags**. You can also click **Tags** above the page title and select **Open Tag Library**.
 
-The Library lists categories and tags as a tree. Each category shows the number of tags it contains. Use the arrow next to a category or parent tag to expand or collapse it.
+The Library lists categories and tags as a tree. Each category shows the number of tags it contains, and each tag shows the number of pages that use it. Click a tag’s page count to see those pages in the table of contents. Use **Sort** to order the list by name or by last update. Use the arrow next to a category or parent tag to expand or collapse it.
 
 #### Create a category or tag
 
@@ -54,6 +54,11 @@ Each tag has:
 * A slug, which is its stable identifier.
 * An optional icon or emoji.
 * A color.
+* An optional note for editors on when to use the tag. The note appears in the tag picker and is never published.
+
+#### Keep a tag internal
+
+To hide a tag from readers, turn on **Internal** when you create or edit it. Your team still sees an internal tag in the editor, but it isn’t shown on your published site, matched by search, or available to AI Assistant. Making a category or parent tag internal also makes everything nested under it internal.
 
 #### Move, reorder, or delete a tag
 
@@ -75,7 +80,7 @@ To add tags to a page:
 2. Hover over the page title and click **Page options**.
 3. In the **Layout** tab, under **Tags**, click **+**, then search for or select one or more tags.
 
-You can also click **Tags** next to **Page options** to open the tag picker directly. The picker lists tags and nested tags. It does not list categories. Drag applied tags to change their display order.
+You can also click **Tags** next to **Page options** to open the tag picker directly. The picker lists tags and nested tags. It does not list categories. When you search, each result shows its parent tag or category, and you can include a parent’s name in your search. Drag applied tags to change their display order.
 
 #### Show or hide tags on a page
 
@@ -125,7 +130,7 @@ integrations:
   parent: product-area
 ```
 
-Categories can contain nested categories. A tag can have one parent, which is either a category or another tag. The `parent` value is a slug, not a label.
+Categories can contain nested categories. A tag can have one parent, which is either a category or another tag. The `parent` value is a slug, not a label. Set `internal: true` to keep a tag internal, and use `note` for its editor note.
 
 Git Sync stores page tags in the page frontmatter:
 
@@ -195,7 +200,7 @@ POST /spaces/{spaceId}/change-requests/{changeRequestId}/content
 }
 ```
 
-Tags in one request apply in order, so list each parent before its children.
+Tags in one request apply in order, so list each parent before its children. Each tag also accepts `internal` and `note`.
 
 Use a personal access token for API requests. In GitBook MCP, ask the agent to list tags, find the pages for a tag, or update the tag library in a change request. See [gitbook-mcp.md](../../../docs-as-code/gitbook-mcp.md "mention") for connection options.
 

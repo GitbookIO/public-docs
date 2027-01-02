@@ -42,7 +42,19 @@ As you use the autocomplete, you'll notice that [variables](../../create-content
 2. Then, configure a claim that shows which version of your product is being used by a visitor to your docs
 3. Finally, write an expression to only show certain pages when a user is on the latest version of your docs
 
-You can write many different kinds of expressions, as long as they are written in valid JavaScript. For instance, you can combine multiple claims into the condition editor to match specific users by using the `&&` or `||` operator. You can read more about operators [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators#binary_logical_operators).
+Conditions are written as JavaScript expressions. For instance, you can combine multiple claims into the condition editor to match specific users by using the `&&` or `||` operator. You can read more about operators [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators#binary_logical_operators).
+
+#### Condition checks
+
+The condition editor checks your condition as you type and underlines the part that needs attention. When it suggests a fix, click **Use** to apply it.
+
+You can’t save a condition that has an error. The API and Git Sync reject the same conditions. Errors include:
+
+* A comma-separated list of values, such as `visitor.claims.plan === 'a', 'b'`. Use `['a', 'b'].includes(visitor.claims.plan)` instead.
+* A value that isn’t compared to anything, such as `|| 'enterprise'`.
+* A name that doesn’t exist, such as a misspelled `visitor` property.
+
+Warnings don’t stop you from saving. The editor warns you when visitors with no claims would also see the content, when a claim isn’t in your visitor schema, and when a claim can never equal the value you compare it to.
 
 ### Target human visitors and AI agents
 

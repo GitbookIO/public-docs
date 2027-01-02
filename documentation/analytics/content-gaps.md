@@ -117,7 +117,7 @@ Source records only appear for sources you have connected. A gap drawn from supp
 
 When a gap can be fixed automatically, a banner states that the finding can be resolved in change requests, and offers two actions.
 
-Click **Create change request(s)** to hand the gap to GitBook Agent. The Agent reads the finding and the pages it names, then drafts the change. One gap can produce more than one change request when the fix spans several pages.
+Click **Create change request(s)** to hand the gap to GitBook Agent. The Agent reads the finding and the pages it names, checks the rest of your site for existing coverage, then drafts the change. One gap can produce more than one change request when the fix spans more than one space.
 
 The screen reports progress while the Agent works, then lists what it produced with a link to review each one. From there they behave like any other [change request](../collaborate/change-requests/) — you see exactly what content changed, and your usual review and merge rules apply. See [review-change-requests-with-gitbook-agent.md](../gitbook-agent/review-change-requests-with-gitbook-agent.md "mention") for how the Agent can help review it.
 

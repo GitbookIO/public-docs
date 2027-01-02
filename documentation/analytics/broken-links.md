@@ -144,23 +144,27 @@ Unlike inbound broken links, you don’t fix an outbound broken link with a redi
 
 ## Fixing broken links automatically
 
-GitBook can fix the broken links it finds after each audit, so you don’t have to review every finding yourself. Automatic fixes are off by default, and a site admin turns them on for each site.
+GitBook can fix the broken links it finds after each audit, so you don’t have to review every finding yourself. Both settings start at **Suggest only**, and a site admin changes them for each site.
 
 ### Turning on automatic fixes
 
 1. In **Broken links**, click **Settings** at the top of the screen.
-2. Turn on **Fix broken links automatically**.
-3. Choose an autonomy level. **Fix clear matches** is selected by default.
+2. Under **Inbound redirects**, choose how GitBook handles broken links that point to your site.
+3. Under **Outbound link fixes**, choose how GitBook handles broken links in your content.
 
-The autonomy level sets how many redirects GitBook applies on its own:
+| Inbound redirects     | What GitBook does                                                                                                             |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **Suggest only**      | Suggests redirects, and you decide which ones to create.                                                                      |
+| **Draft for review**  | Drafts redirects for you to approve, and applies none on its own.                                                             |
+| **Fix automatically** | Applies redirects from a single path to a page in the same space when it’s confident, and drafts the rest for you to approve. |
 
-| Autonomy level        | What GitBook does                                                                                         |
-| --------------------- | --------------------------------------------------------------------------------------------------------- |
-| **Suggest fixes**     | Drafts redirects for you to approve, and applies none on its own.                                         |
-| **Fix clear matches** | Applies redirects from a single path to a page in the same space, and drafts the rest for you to approve. |
-| **Fix close matches** | Also applies redirects that cover a whole section or a link with heavy traffic.                           |
+| Outbound link fixes   | What GitBook does                                                                   |
+| --------------------- | ----------------------------------------------------------------------------------- |
+| **Suggest only**      | Lists the broken links, and you decide which ones to fix.                           |
+| **Draft for review**  | Drafts change requests for you to review, and never merges them on its own.         |
+| **Merge on approval** | Drafts change requests, and merges each one once someone who can merge approves it. |
 
-At every level, GitBook never redirects a link it isn’t sure about.
+With every option, GitBook never redirects a link it isn’t sure about.
 
 {% hint style="info" %}
 Only site admins can change these settings. Other members see the settings with the controls disabled.
@@ -168,16 +172,16 @@ Only site admins can change these settings. Other members see the settings with 
 
 ### What GitBook does after each audit
 
-For inbound broken links, GitBook either applies a redirect or drafts one, depending on the autonomy level:
+With **Draft for review** or **Fix automatically**, GitBook either drafts or applies a redirect for each inbound broken link:
 
 * An applied redirect is live immediately, and the finding moves to **Resolved**. The finding’s details say that GitBook Agent fixed the link.
 * A drafted redirect isn’t live until an admin approves it. The finding moves to **Awaiting approval**.
 
 GitBook skips any path that already has a redirect, so it never overwrites a redirect or a draft you created.
 
-For outbound broken links, GitBook Agent drafts change requests that update or remove the failing links, grouping the links in the same space into one change request. These findings also move to **Awaiting approval**, and nothing changes in your content until the change request is approved and merged.
+With **Draft for review** or **Merge on approval**, GitBook Agent drafts change requests that update or remove the failing outbound links, grouping the links in the same space into one change request. These findings also move to **Awaiting approval**, and nothing changes in your content until the change request is approved and merged.
 
-At **Fix clear matches** and **Fix close matches**, these change requests arrive with [auto-merge](../collaborate/change-requests/#turn-on-auto-merge) turned on. Once someone who can merge in the space approves one, GitBook merges it. The space’s merge rules still apply, and auto-merge turns off if someone edits the change request. At **Suggest fixes**, someone has to merge it.
+With **Merge on approval**, these change requests arrive with [auto-merge](../collaborate/change-requests/#turn-on-auto-merge) turned on. Once someone who can merge in the space approves one, GitBook merges it. The space’s merge rules still apply, and auto-merge turns off if someone edits the change request. With **Draft for review**, someone has to merge it.
 
 ### Reviewing automatic fixes
 

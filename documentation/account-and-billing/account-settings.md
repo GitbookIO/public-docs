@@ -49,7 +49,7 @@ Optionally, you can enable the recording of advanced logs. These advanced logs h
 
 **Account actions**
 
-From this section you can sign out, or delete your account. **Note: there is no turning back if you delete your account.** All associated data will be deleted as well.
+From this section you can sign out, sign out everywhere, or delete your account. **Sign out everywhere** signs you out of every device, deletes your API tokens, and revokes access for the apps you authorized. **Note: there is no turning back if you delete your account.** All associated data will be deleted as well.
 
 </details>
 
